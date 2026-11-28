@@ -3,11 +3,11 @@ import { cx } from "@/components/ui";
 
 // A small Markdown reader for the presentation copy in src/content/. It knows only what the
 // copy uses: paragraphs, "## " headings, "- " lists, "| a | b |" tables (the first row is the header,
-// the "|---|" row is skipped), **bold**, *italics*, `code` and "quotes".
+// the "|---|" row is skipped), **bold**, *italics*, `code`, "quotes" and [links](https://…) to other sites.
 
 function inline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
-  const re = /\*\*(.+?)\*\*|\*(.+?)\*|`(.+?)`/g;
+  const re = /\*\*(.+?)\*\*|\*(.+?)\*|`(.+?)`|\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text))) {
@@ -19,10 +19,14 @@ function inline(text: string): ReactNode[] {
         </strong>
       ) : m[2] !== undefined ? (
         <em key={m.index}>{m[2]}</em>
-      ) : (
+      ) : m[3] !== undefined ? (
         <code key={m.index} className="font-mono text-[0.9em] text-foreground">
           {m[3]}
         </code>
+      ) : (
+        <a key={m.index} href={m[5]} target="_blank" rel="noreferrer" className="text-foreground underline underline-offset-4">
+          {m[4]}
+        </a>
       ),
     );
     last = m.index + m[0].length;
