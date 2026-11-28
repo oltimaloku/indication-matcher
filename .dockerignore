@@ -1,0 +1,24 @@
+# Keep the build context small and secret-free. `railway up` also skips what .gitignore lists.
+.git
+.env
+.env.*
+**/.DS_Store
+**/__pycache__
+**/*.pyc
+.claude
+.railway
+docs
+research
+integrations
+
+frontend/node_modules
+frontend/.next
+frontend/out
+frontend/tsconfig.tsbuildinfo
+
+backend/.venv
+backend/tests
+backend/data/runtime
+backend/data/audit
+backend/data/eval_runs
+backend/app/system_one/spend.jsonl

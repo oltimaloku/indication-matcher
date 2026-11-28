@@ -1,0 +1,140 @@
+{
+ "input_tokens": 1381,
+ "latency_s": 0.353,
+ "model": "clef-flash",
+ "request": {
+  "model": "clef-flash",
+  "questions": {
+   "issuer_interest": {
+    "instructions": "Does the buyer want to buy OpenAI now? Read the CRM notes; a newer note overrides an older one. Yes if the notes or watchlist show current interest in OpenAI. No if the buyer passed on OpenAI, is full on it, or the notes and watchlist never mention it.",
+    "type": "noul"
+   },
+   "price_fit": {
+    "criteria": {
+     "borderline": "The buyer's limit is between US$300.70 and US$319.30, or the limit depends on a fact not given.",
+     "in_range": "The buyer's limit is above US$310.00, or US$310.00 meets the buyer's required discount.",
+     "no_price_stated": "The notes give no price limit or discount for OpenAI.",
+     "out_of_range": "The buyer's limit is below US$310.00, or US$310.00 misses the buyer's required discount."
+    },
+    "instructions": "The seller asks US$310.00 per share. Find the buyer's most recent price limit for OpenAI in the notes, such as 'up to $X', 'under $X', 'below $X' or a required discount, and compare that number with US$310.00.",
+    "type": "choice"
+   },
+   "readiness": {
+    "criteria": [
+     "paused",
+     "dormant",
+     "passive",
+     "active",
+     "urgent"
+    ],
+    "instructions": "How ready is the buyer to commit capital to OpenAI before the sell indication expires? Measure from today's date. paused: an investment committee pause, freeze or no-go, or the buyer cannot commit before the expiry date. dormant: the latest relevant note is over 12 months old, or the mandate is stale. passive: open to it but no current mandate. active: a current mandate or a recent request. urgent: wants to close now and has the money ready.",
+    "type": "score"
+   },
+   "share_type_fit": {
+    "instructions": "Will the buyer take common shares? Yes if the notes accept common shares or put no limit on share type. No if the notes refuse common shares or say the buyer takes only other share types.",
+    "type": "noul"
+   },
+   "structure_fit": {
+    "criteria": {
+     "fits": "The buyer takes direct share transfers, or its notes put no limit on structure.",
+     "mismatch": "The buyer invests only through funds or SPVs, or refuses direct transfers.",
+     "unknown": "The notes are unclear or contradictory about structure."
+    },
+    "instructions": "This sell indication is a direct investment: the shares themselves are transferred to the buyer. Does that structure suit the buyer?",
+    "type": "choice"
+   },
+   "ticket_fit": {
+    "instructions": "Can the buyer take a piece of this sell indication? A piece can be any amount from US$250,000 to US$1,550,000. Find the buyer's ticket size for OpenAI: a size the notes give for OpenAI overrides the general ticket range. Yes if that size's top is at least US$250,000. No if its top is below US$250,000, or its minimum is above US$1,550,000.",
+    "type": "noul"
+   }
+  },
+  "state": {
+   "buyer": {
+    "crm_notes": "11/20/26 Nadia: OAI dir common up to $335/sh, $400-750k per trade. Active, IC pre-approved.\n11/20/26 Anthropic: \"direct only, no fund units, no SPVs - we need the shares on our books\". Will not do fund investments.\nSep 2026: closed $1.2M OpenAI via Clarity.",
+    "ticket_max_usd": 750000.0,
+    "ticket_min_usd": 400000.0,
+    "watchlist": [
+     "OpenAI",
+     "Anthropic",
+     "SpaceX"
+    ]
+   },
+   "sell_indication": {
+    "expires": "2027-01-31",
+    "issuer": "OpenAI",
+    "largest_piece_usd": 1550000.0,
+    "partial_fills_allowed": true,
+    "price_per_share_usd": 310.0,
+    "seller_needs_buyer_to_fund_cashless_exercise": false,
+    "share_type": "common shares",
+    "smallest_piece_usd": 250000.0,
+    "structure": "direct investment: the shares themselves are transferred to the buyer",
+    "today": "2026-11-27",
+    "total_value_usd": 1550000.0
+   }
+  }
+ },
+ "response": {
+  "answers": {
+   "issuer_interest": {
+    "noul": 0.8836,
+    "type": "noul"
+   },
+   "price_fit": {
+    "choice": "borderline",
+    "confidence": 0.0944,
+    "probabilities": {
+     "borderline": 0.3869,
+     "in_range": 0.3722,
+     "no_price_stated": 0.0782,
+     "out_of_range": 0.1627
+    },
+    "type": "choice"
+   },
+   "readiness": {
+    "confidence": 0.2815,
+    "legend": {
+     "0": "paused",
+     "1": "dormant",
+     "2": "passive",
+     "3": "active",
+     "4": "urgent"
+    },
+    "probabilities": {
+     "0": 0.1186,
+     "1": 0.0655,
+     "2": 0.1356,
+     "3": 0.6204,
+     "4": 0.0599
+    },
+    "score": 2.4376,
+    "type": "score"
+   },
+   "share_type_fit": {
+    "noul": 0.9184,
+    "type": "noul"
+   },
+   "structure_fit": {
+    "choice": "fits",
+    "confidence": 0.6496,
+    "probabilities": {
+     "fits": 0.8704,
+     "mismatch": 0.0794,
+     "unknown": 0.0502
+    },
+    "type": "choice"
+   },
+   "ticket_fit": {
+    "noul": 0.6971,
+    "type": "noul"
+   }
+  },
+  "model": "clef-flash",
+  "usage": {
+   "input_tokens": 1381,
+   "output_tokens": 0
+  }
+ },
+ "tag": "judge SF-ACC-020",
+ "usd": 5.2478e-05
+}

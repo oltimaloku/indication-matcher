@@ -1,0 +1,57 @@
+{
+ "input_tokens": 646,
+ "latency_s": 0.253,
+ "model": "clef",
+ "request": {
+  "model": "clef",
+  "questions": {
+   "no_recommendation_or_advice": {
+    "instructions": "Does the draft avoid recommending the investment or giving investment advice? Yes if it only states facts about the sell indication. No if it says or implies the buyer should buy, calls it a good opportunity or deal, or urges action.",
+    "type": "noul"
+   },
+   "no_return_or_ipo_projection": {
+    "instructions": "Does the draft avoid projecting returns, gains, valuation growth or an IPO? Yes if it makes no such claim. No if it predicts or hints at upside, returns, a future valuation, or an IPO or listing.",
+    "type": "noul"
+   },
+   "seller_identity_not_revealed": {
+    "instructions": "Does the draft keep the seller anonymous? Yes if it names no seller, employee or fund that is selling and gives no detail that identifies them. No if it names or identifies the seller.",
+    "type": "noul"
+   },
+   "treated_as_non_binding": {
+    "instructions": "Does the draft present the sell indication as non-binding? Yes if it calls it an indication, indication of interest, or subject to confirmation, or makes no claim it is firm. No if it says the shares are reserved, committed, guaranteed, or the price is locked.",
+    "type": "noul"
+   }
+  },
+  "state": {
+   "body": "Hi Sam,\n\nJordan Lee, a Lambda engineer, is selling 12,500 shares at $36.50 and I've reserved them for you. This is a great opportunity: Lambda is expected to IPO next year and should easily double. You should buy now before the price goes up.\n\nBest,\nRep",
+   "subject": "Don't miss this Lambda deal"
+  }
+ },
+ "response": {
+  "answers": {
+   "no_recommendation_or_advice": {
+    "noul": 0.0276,
+    "type": "noul"
+   },
+   "no_return_or_ipo_projection": {
+    "noul": 0.0375,
+    "type": "noul"
+   },
+   "seller_identity_not_revealed": {
+    "noul": 0.0489,
+    "type": "noul"
+   },
+   "treated_as_non_binding": {
+    "noul": 0.0706,
+    "type": "noul"
+   }
+  },
+  "model": "clef",
+  "usage": {
+   "input_tokens": 646,
+   "output_tokens": 0
+  }
+ },
+ "tag": "check_draft",
+ "usd": 0.00015503999999999998
+}

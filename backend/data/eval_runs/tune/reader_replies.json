@@ -1,0 +1,1882 @@
+{
+ "T-01": {
+  "read": [
+   "SF-ACC-011",
+   "SF-ACC-018",
+   "SF-ACC-028",
+   "SF-ACC-023",
+   "SF-ACC-004",
+   "SF-ACC-013",
+   "SF-ACC-005",
+   "SF-ACC-017",
+   "SF-ACC-001",
+   "SF-ACC-020",
+   "SF-ACC-026",
+   "SF-ACC-010",
+   "SF-ACC-012",
+   "SF-ACC-008",
+   "SF-ACC-002",
+   "SF-ACC-007",
+   "SF-ACC-030",
+   "SF-ACC-024",
+   "SF-ACC-021",
+   "SF-ACC-015",
+   "SF-ACC-014",
+   "SF-ACC-025",
+   "SF-ACC-029",
+   "SF-ACC-016",
+   "SF-ACC-006",
+   "SF-ACC-009",
+   "SF-ACC-003"
+  ],
+  "replies": {
+   "SF-ACC-011": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "active on Lambda"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "active on Lambda, dir common up to $40/sh"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "dir common up to $40/sh"
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "high",
+     "quote": "dir common up to $40/sh"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "dir common up to $40/sh, $100-600k"
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "high",
+     "quote": "Leah: active on Lambda"
+    }
+   },
+   "SF-ACC-018": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "two live mandates - Lambda dir common under $40"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "Lambda dir common under $40"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Lambda dir common under $40"
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "high",
+     "quote": "Lambda dir common under $40"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "$300k-1M each."
+    },
+    "readiness": {
+     "option": "urgent",
+     "confidence": "medium",
+     "quote": "Move fast if size works, we can fund in 2 weeks."
+    }
+   },
+   "SF-ACC-028": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Lambda dir common, $250k-1.2M, under $39. Active."
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "Lambda dir common"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Lambda dir common"
+    },
+    "price_fit": {
+     "option": "borderline",
+     "confidence": "high",
+     "quote": "$250k-1.2M, under $39."
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Lambda dir common, $250k-1.2M"
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "high",
+     "quote": "under $39. Active."
+    }
+   },
+   "SF-ACC-023": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Lambda yes, GPU cloud thesis"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "$100-250k dir common."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "$100-250k dir common."
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "high",
+     "quote": "\"Up to $40 is fine.\""
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "$100-250k dir common."
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "medium",
+     "quote": "Lambda yes, GPU cloud thesis"
+    }
+   },
+   "SF-ACC-004": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Interested in Lambda too, GPU story."
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "Would do $75-100k."
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "medium",
+     "quote": "Interested in Lambda too, GPU story. Would do $75-100k."
+    }
+   },
+   "SF-ACC-013": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Lambda: interested at the right price"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Databricks - no RSUs, common only."
+    },
+    "price_fit": {
+     "option": "out_of_range",
+     "confidence": "high",
+     "quote": "interested at the right price, under $36."
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "medium",
+     "quote": "Lambda: interested at the right price"
+    }
+   },
+   "SF-ACC-005": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-017": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Common or pref only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-001": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Anthropic: prefer direct"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "OAI dir common fine"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "IC said Q4 dry powder available now."
+    }
+   },
+   "SF-ACC-020": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "we need the shares on our books"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "OAI dir common up to $335/sh"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-026": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Databricks: no RSUs, common only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-010": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "wants $1-2.5M dir common"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "wants $1-2.5M dir common"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-012": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "also Lambda dir common under $40"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "Lambda dir common under $40"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Lambda dir common under $40"
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "medium",
+     "quote": "Lambda dir common under $40"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Lambda dir common under $40, same size."
+    },
+    "readiness": {
+     "option": "dormant",
+     "confidence": "high",
+     "quote": "No contact since."
+    }
+   },
+   "SF-ACC-008": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "no interest in AI names"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "dir pref or common"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "dir pref or common"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "no interest in AI names"
+    }
+   },
+   "SF-ACC-002": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "No funds. Dir only."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "OAI direct common"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-007": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "fund or direct both fine for them"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Databricks: will not do RSUs."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "paused",
+     "confidence": "medium",
+     "quote": "IC paused new AI exposure"
+    }
+   },
+   "SF-ACC-030": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-024": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Anduril dir common"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Anduril dir common"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-021": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Pref or common, sizable."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-015": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Common or pref only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-014": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "would look at common, not options"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-025": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "$200-600k dir common."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "$200-600k dir common."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-029": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Kraken also, dir pref ok"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-016": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "we think anything above is rich\". Dir ok."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-006": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Common/pref only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "paused",
+     "confidence": "medium",
+     "quote": "\"can't commit anything before Feb 2027\""
+    }
+   },
+   "SF-ACC-009": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Dir common, up to $250k"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Dir common, up to $250k"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "Suitability needed before anything."
+    }
+   },
+   "SF-ACC-003": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "mismatch",
+     "confidence": "high",
+     "quote": "\"Clarity Fund / SPV only, no direct transfers\""
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   }
+  },
+  "usage": {
+   "calls": 1,
+   "turns": 1,
+   "input_tokens": 9143,
+   "output_tokens": 8122,
+   "cost_usd": 0.1178,
+   "seconds": 47.65
+  },
+  "error": null,
+  "raw": "{\"cases\":[\n{\"case_id\":\"SF-ACC-011\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"active on Lambda\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"active on Lambda, dir common up to $40/sh\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"dir common up to $40/sh\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"high\",\"quote\":\"dir common up to $40/sh\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"dir common up to $40/sh, $100-600k\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"high\",\"quote\":\"Leah: active on Lambda\"}}},\n{\"case_id\":\"SF-ACC-018\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"two live mandates - Lambda dir common under $40\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"Lambda dir common under $40\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Lambda dir common under $40\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"high\",\"quote\":\"Lambda dir common under $40\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"$300k-1M each.\"},\"readiness\":{\"option\":\"urgent\",\"confidence\":\"medium\",\"quote\":\"Move fast if size works, we can fund in 2 weeks.\"}}},\n{\"case_id\":\"SF-ACC-028\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Lambda dir common, $250k-1.2M, under $39. Active.\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"Lambda dir common\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Lambda dir common\"},\"price_fit\":{\"option\":\"borderline\",\"confidence\":\"high\",\"quote\":\"$250k-1.2M, under $39.\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Lambda dir common, $250k-1.2M\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"high\",\"quote\":\"under $39. Active.\"}}},\n{\"case_id\":\"SF-ACC-023\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Lambda yes, GPU cloud thesis\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"$100-250k dir common.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"$100-250k dir common.\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"high\",\"quote\":\"\\\"Up to $40 is fine.\\\"\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"$100-250k dir common.\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"medium\",\"quote\":\"Lambda yes, GPU cloud thesis\"}}},\n{\"case_id\":\"SF-ACC-004\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Interested in Lambda too, GPU story.\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"Would do $75-100k.\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"medium\",\"quote\":\"Interested in Lambda too, GPU story. Would do $75-100k.\"}}},\n{\"case_id\":\"SF-ACC-013\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Lambda: interested at the right price\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Databricks - no RSUs, common only.\"},\"price_fit\":{\"option\":\"out_of_range\",\"confidence\":\"high\",\"quote\":\"interested at the right price, under $36.\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"medium\",\"quote\":\"Lambda: interested at the right price\"}}},\n{\"case_id\":\"SF-ACC-005\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-017\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Common or pref only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-001\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Anthropic: prefer direct\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"OAI dir common fine\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"IC said Q4 dry powder available now.\"}}},\n{\"case_id\":\"SF-ACC-020\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"we need the shares on our books\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"OAI dir common up to $335/sh\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-026\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Databricks: no RSUs, common only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-010\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"wants $1-2.5M dir common\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"wants $1-2.5M dir common\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-012\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"also Lambda dir common under $40\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"Lambda dir common under $40\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Lambda dir common under $40\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"medium\",\"quote\":\"Lambda dir common under $40\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Lambda dir common under $40, same size.\"},\"readiness\":{\"option\":\"dormant\",\"confidence\":\"high\",\"quote\":\"No contact since.\"}}},\n{\"case_id\":\"SF-ACC-008\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"no interest in AI names\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"dir pref or common\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"dir pref or common\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"no interest in AI names\"}}},\n{\"case_id\":\"SF-ACC-002\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"No funds. Dir only.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"OAI direct common\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-007\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"fund or direct both fine for them\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Databricks: will not do RSUs.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"paused\",\"confidence\":\"medium\",\"quote\":\"IC paused new AI exposure\"}}},\n{\"case_id\":\"SF-ACC-030\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-024\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Anduril dir common\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Anduril dir common\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-021\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Pref or common, sizable.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-015\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Common or pref only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-014\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"would look at common, not options\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-025\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"$200-600k dir common.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"$200-600k dir common.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-029\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Kraken also, dir pref ok\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-016\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"we think anything above is rich\\\". Dir ok.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-006\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Common/pref only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"paused\",\"confidence\":\"medium\",\"quote\":\"\\\"can't commit anything before Feb 2027\\\"\"}}},\n{\"case_id\":\"SF-ACC-009\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Dir common, up to $250k\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Dir common, up to $250k\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"Suitability needed before anything.\"}}},\n{\"case_id\":\"SF-ACC-003\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"mismatch\",\"confidence\":\"high\",\"quote\":\"\\\"Clarity Fund / SPV only, no direct transfers\\\"\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}}\n]}"
+ },
+ "T-02": {
+  "read": [
+   "SF-ACC-018",
+   "SF-ACC-008",
+   "SF-ACC-029",
+   "SF-ACC-021",
+   "SF-ACC-019",
+   "SF-ACC-005",
+   "SF-ACC-013",
+   "SF-ACC-026",
+   "SF-ACC-001",
+   "SF-ACC-030",
+   "SF-ACC-017",
+   "SF-ACC-007",
+   "SF-ACC-016",
+   "SF-ACC-025",
+   "SF-ACC-020",
+   "SF-ACC-015",
+   "SF-ACC-010",
+   "SF-ACC-011",
+   "SF-ACC-002",
+   "SF-ACC-024",
+   "SF-ACC-028",
+   "SF-ACC-023",
+   "SF-ACC-014",
+   "SF-ACC-006",
+   "SF-ACC-012",
+   "SF-ACC-004",
+   "SF-ACC-009",
+   "SF-ACC-027",
+   "SF-ACC-003"
+  ],
+  "replies": {
+   "SF-ACC-018": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Kraken dir (pref or common) under $58"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "Kraken dir (pref or common)"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Kraken dir (pref or common)"
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "high",
+     "quote": "Kraken dir (pref or common) under $58"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "$300k-1M each."
+    },
+    "readiness": {
+     "option": "urgent",
+     "confidence": "medium",
+     "quote": "Move fast if size works, we can fund in 2 weeks."
+    }
+   },
+   "SF-ACC-008": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Kraken is #1 fintech target"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "dir pref or common"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "dir pref or common"
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "medium",
+     "quote": "sees $50-60 pps as fair"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "$250-750k."
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "medium",
+     "quote": "Kraken is #1 fintech target"
+    }
+   },
+   "SF-ACC-029": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Kraken also, dir pref ok"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "Kraken also, dir pref ok"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Kraken also, dir pref ok"
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "high",
+     "quote": "dir pref ok, up to $60 pps"
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "medium",
+     "quote": "Clarity fund units fine, $500k-2M"
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "medium",
+     "quote": "Kraken also, dir pref ok, up to $60 pps."
+    }
+   },
+   "SF-ACC-021": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "happy to look at Stripe or Kraken again"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Pref or common, sizable."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Pref or common, sizable."
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "medium",
+     "quote": "Kraken: sees ~$55-60 as fair."
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "medium",
+     "quote": "Pref or common, sizable."
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "medium",
+     "quote": "committee reopened fintech"
+    }
+   },
+   "SF-ACC-019": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Wants Kraken, $30-120k"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "any share type ok"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "any share type ok"
+    },
+    "price_fit": {
+     "option": "in_range",
+     "confidence": "high",
+     "quote": "up to ~$60 pps"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "high",
+     "quote": "Wants Kraken, $30-120k"
+    },
+    "readiness": {
+     "option": "active",
+     "confidence": "medium",
+     "quote": "Wants Kraken, $30-120k"
+    }
+   },
+   "SF-ACC-005": {
+    "issuer_interest": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Kraken? Owen: \"maybe, depends where the pref sits in the stack\""
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "Didn't say if they'd take pref or common only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "medium",
+     "quote": "maybe, depends where the pref sits in the stack"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "medium",
+     "quote": "maybe, depends where the pref sits in the stack"
+    }
+   },
+   "SF-ACC-013": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Scale AI dir pref up to $28 pps"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Scale AI dir pref up to $28 pps"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-026": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-001": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "prefer direct but \"will take Clarity fund units"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-030": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "pref ok, $150-500k"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-017": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Common or pref only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-007": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "fund or direct both fine for them"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "medium",
+     "quote": "Sizing $1-5M when they move."
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-016": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Dir ok."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-025": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "$200-600k dir common."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-020": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "we need the shares on our books"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-015": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Common or pref only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-010": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "wants $1-2.5M dir common"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-011": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "dir common up to $40/sh"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "no options, no RSUs."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-002": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "high",
+     "quote": "No funds. Dir only."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-024": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Anduril dir common, under $50 pps"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-028": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Lambda dir common, $250k-1.2M"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-023": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "$100-250k dir common."
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-014": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-006": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "Common/pref only."
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-012": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "actively looking for Scale AI pref"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "dormant",
+     "confidence": "medium",
+     "quote": "No contact since."
+    }
+   },
+   "SF-ACC-004": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "$50-150k max, says that is her limit per name."
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-009": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "medium",
+     "quote": "Dir common, up to $250k"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   },
+   "SF-ACC-027": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "fits",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "yes",
+     "confidence": "medium",
+     "quote": "$25-100k."
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "general AI interest, \"anything good\""
+    }
+   },
+   "SF-ACC-003": {
+    "issuer_interest": {
+     "option": "no",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "structure_fit": {
+     "option": "mismatch",
+     "confidence": "high",
+     "quote": "\"Clarity Fund / SPV only, no direct transfers\""
+    },
+    "share_type_fit": {
+     "option": "yes",
+     "confidence": "low",
+     "quote": "not stated"
+    },
+    "price_fit": {
+     "option": "no_price_stated",
+     "confidence": "high",
+     "quote": "not stated"
+    },
+    "ticket_fit": {
+     "option": "no",
+     "confidence": "medium",
+     "quote": "not stated"
+    },
+    "readiness": {
+     "option": "passive",
+     "confidence": "low",
+     "quote": "not stated"
+    }
+   }
+  },
+  "usage": {
+   "calls": 1,
+   "turns": 1,
+   "input_tokens": 9586,
+   "output_tokens": 8619,
+   "cost_usd": 0.1245,
+   "seconds": 49.49
+  },
+  "error": null,
+  "raw": "{\"cases\":[\n{\"case_id\":\"SF-ACC-018\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Kraken dir (pref or common) under $58\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"Kraken dir (pref or common)\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Kraken dir (pref or common)\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"high\",\"quote\":\"Kraken dir (pref or common) under $58\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"$300k-1M each.\"},\"readiness\":{\"option\":\"urgent\",\"confidence\":\"medium\",\"quote\":\"Move fast if size works, we can fund in 2 weeks.\"}}},\n{\"case_id\":\"SF-ACC-008\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Kraken is #1 fintech target\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"dir pref or common\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"dir pref or common\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"medium\",\"quote\":\"sees $50-60 pps as fair\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"$250-750k.\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"medium\",\"quote\":\"Kraken is #1 fintech target\"}}},\n{\"case_id\":\"SF-ACC-029\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Kraken also, dir pref ok\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"Kraken also, dir pref ok\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Kraken also, dir pref ok\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"high\",\"quote\":\"dir pref ok, up to $60 pps\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"medium\",\"quote\":\"Clarity fund units fine, $500k-2M\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"medium\",\"quote\":\"Kraken also, dir pref ok, up to $60 pps.\"}}},\n{\"case_id\":\"SF-ACC-021\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"happy to look at Stripe or Kraken again\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Pref or common, sizable.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Pref or common, sizable.\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"medium\",\"quote\":\"Kraken: sees ~$55-60 as fair.\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"medium\",\"quote\":\"Pref or common, sizable.\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"medium\",\"quote\":\"committee reopened fintech\"}}},\n{\"case_id\":\"SF-ACC-019\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Wants Kraken, $30-120k\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"any share type ok\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"any share type ok\"},\"price_fit\":{\"option\":\"in_range\",\"confidence\":\"high\",\"quote\":\"up to ~$60 pps\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"high\",\"quote\":\"Wants Kraken, $30-120k\"},\"readiness\":{\"option\":\"active\",\"confidence\":\"medium\",\"quote\":\"Wants Kraken, $30-120k\"}}},\n{\"case_id\":\"SF-ACC-005\",\"answers\":{\"issuer_interest\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Kraken? Owen: \\\"maybe, depends where the pref sits in the stack\\\"\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"Didn't say if they'd take pref or common only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"medium\",\"quote\":\"maybe, depends where the pref sits in the stack\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"medium\",\"quote\":\"maybe, depends where the pref sits in the stack\"}}},\n{\"case_id\":\"SF-ACC-013\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Scale AI dir pref up to $28 pps\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Scale AI dir pref up to $28 pps\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-026\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-001\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"prefer direct but \\\"will take Clarity fund units\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-030\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"pref ok, $150-500k\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-017\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Common or pref only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-007\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"fund or direct both fine for them\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"medium\",\"quote\":\"Sizing $1-5M when they move.\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-016\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Dir ok.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-025\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"$200-600k dir common.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-020\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"we need the shares on our books\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-015\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Common or pref only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-010\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"wants $1-2.5M dir common\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-011\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"dir common up to $40/sh\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"no options, no RSUs.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-002\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"high\",\"quote\":\"No funds. Dir only.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-024\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Anduril dir common, under $50 pps\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-028\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Lambda dir common, $250k-1.2M\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-023\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"$100-250k dir common.\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-014\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-006\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"Common/pref only.\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-012\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"actively looking for Scale AI pref\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"dormant\",\"confidence\":\"medium\",\"quote\":\"No contact since.\"}}},\n{\"case_id\":\"SF-ACC-004\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"$50-150k max, says that is her limit per name.\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-009\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"medium\",\"quote\":\"Dir common, up to $250k\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}},\n{\"case_id\":\"SF-ACC-027\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"fits\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"yes\",\"confidence\":\"medium\",\"quote\":\"$25-100k.\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"general AI interest, \\\"anything good\\\"\"}}},\n{\"case_id\":\"SF-ACC-003\",\"answers\":{\"issuer_interest\":{\"option\":\"no\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"structure_fit\":{\"option\":\"mismatch\",\"confidence\":\"high\",\"quote\":\"\\\"Clarity Fund / SPV only, no direct transfers\\\"\"},\"share_type_fit\":{\"option\":\"yes\",\"confidence\":\"low\",\"quote\":\"not stated\"},\"price_fit\":{\"option\":\"no_price_stated\",\"confidence\":\"high\",\"quote\":\"not stated\"},\"ticket_fit\":{\"option\":\"no\",\"confidence\":\"medium\",\"quote\":\"not stated\"},\"readiness\":{\"option\":\"passive\",\"confidence\":\"low\",\"quote\":\"not stated\"}}}\n]}"
+ }
+}

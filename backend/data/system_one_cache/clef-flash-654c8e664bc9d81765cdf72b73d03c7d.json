@@ -1,0 +1,139 @@
+{
+ "input_tokens": 1391,
+ "latency_s": 0.284,
+ "model": "clef-flash",
+ "request": {
+  "model": "clef-flash",
+  "questions": {
+   "issuer_interest": {
+    "instructions": "Does the buyer want to buy Anthropic now? Read the CRM notes; a newer note overrides an older one. Yes if the notes or watchlist show current interest in Anthropic. No if the buyer passed on Anthropic, is full on it, or the notes and watchlist never mention it.",
+    "type": "noul"
+   },
+   "price_fit": {
+    "criteria": {
+     "borderline": "The buyer's limit is between US$203.70 and US$216.30, or the limit depends on a fact not given.",
+     "in_range": "The buyer's limit is above US$210.00, or US$210.00 meets the buyer's required discount.",
+     "no_price_stated": "The notes give no price limit or discount for Anthropic.",
+     "out_of_range": "The buyer's limit is below US$210.00, or US$210.00 misses the buyer's required discount."
+    },
+    "instructions": "The seller asks US$210.00 per share. Find the buyer's most recent price limit for Anthropic in the notes, such as 'up to $X', 'under $X', 'below $X' or a required discount, and compare that number with US$210.00.",
+    "type": "choice"
+   },
+   "readiness": {
+    "criteria": [
+     "paused",
+     "dormant",
+     "passive",
+     "active",
+     "urgent"
+    ],
+    "instructions": "How ready is the buyer to commit capital to Anthropic before the sell indication expires? Measure from today's date. paused: an investment committee pause, freeze or no-go, or the buyer cannot commit before the expiry date. dormant: the latest relevant note is over 12 months old, or the mandate is stale. passive: open to it but no current mandate. active: a current mandate or a recent request. urgent: wants to close now and has the money ready.",
+    "type": "score"
+   },
+   "share_type_fit": {
+    "instructions": "Will the buyer take preferred shares? Yes if the notes accept preferred shares or put no limit on share type. No if the notes refuse preferred shares or say the buyer takes only other share types.",
+    "type": "noul"
+   },
+   "structure_fit": {
+    "criteria": {
+     "fits": "The buyer invests through funds or SPVs, or its notes put no limit on structure.",
+     "mismatch": "The buyer takes only direct share transfers, or refuses funds and SPVs.",
+     "unknown": "The notes are unclear or contradictory about structure."
+    },
+    "instructions": "This sell indication is a fund investment: the buyer gets an interest in a fund or SPV that holds the shares. Does that structure suit the buyer?",
+    "type": "choice"
+   },
+   "ticket_fit": {
+    "instructions": "Can the buyer take a piece of this sell indication? A piece can be any amount from US$250,000 to US$2,205,000. Find the buyer's ticket size for Anthropic: a size the notes give for Anthropic overrides the general ticket range. Yes if that size's top is at least US$250,000. No if its top is below US$250,000, or its minimum is above US$2,205,000.",
+    "type": "noul"
+   }
+  },
+  "state": {
+   "buyer": {
+    "crm_notes": "6/04/26 Simon: \"no fintech this year, committee wants AI only\".\nFWD email from Simon 10/30/26: \"happy to look at Stripe or Kraken again, committee reopened fintech. Pref or common, sizable.\"\n10/30/26 no options or RSUs, they don't fund exercise.\nKraken: sees ~$55-60 as fair.",
+    "ticket_max_usd": 2000000.0,
+    "ticket_min_usd": 500000.0,
+    "watchlist": [
+     "Kraken",
+     "Stripe"
+    ]
+   },
+   "sell_indication": {
+    "expires": "2027-01-20",
+    "issuer": "Anthropic",
+    "largest_piece_usd": 2205000.0,
+    "partial_fills_allowed": true,
+    "price_per_share_usd": 210.0,
+    "seller_needs_buyer_to_fund_cashless_exercise": false,
+    "share_type": "preferred shares",
+    "smallest_piece_usd": 250000.0,
+    "structure": "fund investment: the buyer gets an interest in a fund or SPV that holds the shares",
+    "today": "2026-11-27",
+    "total_value_usd": 2205000.0
+   }
+  }
+ },
+ "response": {
+  "answers": {
+   "issuer_interest": {
+    "noul": 0.1123,
+    "type": "noul"
+   },
+   "price_fit": {
+    "choice": "no_price_stated",
+    "confidence": 0.5688,
+    "probabilities": {
+     "borderline": 0.0703,
+     "in_range": 0.0534,
+     "no_price_stated": 0.8155,
+     "out_of_range": 0.0608
+    },
+    "type": "choice"
+   },
+   "readiness": {
+    "confidence": 0.0391,
+    "legend": {
+     "0": "paused",
+     "1": "dormant",
+     "2": "passive",
+     "3": "active",
+     "4": "urgent"
+    },
+    "probabilities": {
+     "0": 0.1679,
+     "1": 0.1492,
+     "2": 0.2977,
+     "3": 0.2875,
+     "4": 0.0977
+    },
+    "score": 1.998,
+    "type": "score"
+   },
+   "share_type_fit": {
+    "noul": 0.8782,
+    "type": "noul"
+   },
+   "structure_fit": {
+    "choice": "fits",
+    "confidence": 0.1614,
+    "probabilities": {
+     "fits": 0.5997,
+     "mismatch": 0.1759,
+     "unknown": 0.2244
+    },
+    "type": "choice"
+   },
+   "ticket_fit": {
+    "noul": 0.9222,
+    "type": "noul"
+   }
+  },
+  "model": "clef-flash",
+  "usage": {
+   "input_tokens": 1391,
+   "output_tokens": 0
+  }
+ },
+ "tag": "judge SF-ACC-021",
+ "usd": 5.2858e-05
+}

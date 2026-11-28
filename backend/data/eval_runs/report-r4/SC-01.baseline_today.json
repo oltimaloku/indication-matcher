@@ -1,0 +1,934 @@
+{
+ "meta": {
+  "scenario_id": "SC-01",
+  "split": "report",
+  "system": "baseline_today",
+  "rules": "today",
+  "round": 4,
+  "modes": {
+   "system_one": "none",
+   "system_two": "one Claude call"
+  },
+  "git_head": "b9c1ecb1069ef3c86ea5214fe5c8945b3a5a916a",
+  "tree_dirty": false,
+  "config_hash": "7d18beb2bfb8",
+  "config": {
+   "min_transaction_usd": 25000.0,
+   "structure_mismatch_p": 0.75,
+   "share_type_refusal_p": 0.75,
+   "no_interest_p": 0.8,
+   "price_out_of_range_p": 0.75,
+   "ticket_mismatch_p": 0.8,
+   "weight_issuer_interest": 30.0,
+   "weight_structure_fit": 18.0,
+   "weight_price_fit": 20.0,
+   "weight_share_type_fit": 8.0,
+   "weight_ticket_fit": 8.0,
+   "weight_readiness": 13.0,
+   "clarity_plus_bonus": 3.0,
+   "price_credit": {
+    "in_range": 1.0,
+    "no_price_stated": 0.65,
+    "borderline": 0.45,
+    "out_of_range": 0.0
+   },
+   "structure_unknown_credit": 0.5,
+   "suggest_min_score": 70.0,
+   "not_ready_p": 0.6,
+   "large_buyer_ticket_usd": 500000.0,
+   "needs_look_min_interest": 0.45,
+   "low_confidence": 0.7,
+   "confidence_source": "top_probability",
+   "critical_questions": [
+    "issuer_interest",
+    "structure_fit",
+    "share_type_fit",
+    "price_fit"
+   ],
+   "max_rep_questions": 3
+  },
+  "started_at": "2026-11-28T20:36:50+00:00",
+  "wall_seconds": 20.96,
+  "working_seconds": 20.96,
+  "working_seconds_before": 20.96,
+  "rounds": 0,
+  "raw_reply": "{\"indication\":{\"issuer\":\"OpenAI\",\"pps\":310,\"quantity\":5000,\"share_type\":\"common\",\"transaction_type\":\"direct\",\"needs_cashless_exercise\":false,\"partial_fill_allowed\":true,\"min_partial_usd\":250000,\"expiry_date\":\"2027-01-31\"},\"buyers\":[\n{\"account_id\":\"SF-ACC-020\",\"status\":\"suggested\",\"rank\":1,\"flags\":[],\"reason\":\"OpenAI direct common up to $335, $400-750k per trade; active with IC pre-approval (11/20/26). The direct-only note on Anthropic is consistent with this direct trade.\"},\n{\"account_id\":\"SF-ACC-001\",\"status\":\"suggested\",\"rank\":2,\"flags\":[],\"reason\":\"OpenAI direct common fine up to about $330, sizing $500k-1.5M (11/18/26); Q4 capital available now. The no-options note does not apply to common.\"},\n{\"account_id\":\"SF-ACC-002\",\"status\":\"suggested\",\"rank\":3,\"flags\":[],\"reason\":\"Wants $300-500k of OpenAI direct common under $325 (11/12/26).\"},\n{\"account_id\":\"SF-ACC-003\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"OpenAI only through a Clarity fund or SPV; compliance will not approve direct transfers.\"},\n{\"account_id\":\"SF-ACC-004\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket of $150k is below the $250k minimum piece.\"},\n{\"account_id\":\"SF-ACC-005\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-006\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-007\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Already overweight OpenAI and asked not to be sent more.\"},\n{\"account_id\":\"SF-ACC-008\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No interest in AI names.\"},\n{\"account_id\":\"SF-ACC-009\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"No OpenAI interest; Canadian buyer who is not a permitted client.\"},\n{\"account_id\":\"SF-ACC-010\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-011\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-012\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest; mandate is also over 12 months old.\"},\n{\"account_id\":\"SF-ACC-013\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-014\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-015\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-016\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Will buy OpenAI only under $280; the ask is $310.\"},\n{\"account_id\":\"SF-ACC-017\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-018\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest; live mandates are Lambda and Kraken.\"},\n{\"account_id\":\"SF-ACC-019\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"Top ticket of $120k is below the $250k minimum piece, and no OpenAI interest; Canadian buyer who is not a permitted client.\"},\n{\"account_id\":\"SF-ACC-021\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No current OpenAI interest; the latest notes concern Stripe and Kraken.\"},\n{\"account_id\":\"SF-ACC-022\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Flagged by KYC as not accredited while re-verification is pending.\"},\n{\"account_id\":\"SF-ACC-023\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-024\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-025\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-026\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-027\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket of $100k is below the $250k minimum piece.\"},\n{\"account_id\":\"SF-ACC-028\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"},\n{\"account_id\":\"SF-ACC-029\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest; mandates are Anthropic and Kraken.\"},\n{\"account_id\":\"SF-ACC-030\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No OpenAI interest on watchlist or in notes.\"}\n]}"
+ },
+ "before": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "OpenAI",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 310,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 5000,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "common",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 250000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-31",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "OpenAI direct common up to $335, $400-750k per trade; active with IC pre-approval (11/20/26). The direct-only note on Anthropic is consistent with this direct trade."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "suggested",
+    "rank": 2,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "OpenAI direct common fine up to about $330, sizing $500k-1.5M (11/18/26); Q4 capital available now. The no-options note does not apply to common."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "suggested",
+    "rank": 3,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Wants $300-500k of OpenAI direct common under $325 (11/12/26)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "OpenAI only through a Clarity fund or SPV; compliance will not approve direct transfers."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket of $150k is below the $250k minimum piece."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Already overweight OpenAI and asked not to be sent more."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No interest in AI names."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "No OpenAI interest; Canadian buyer who is not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest; mandate is also over 12 months old."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Will buy OpenAI only under $280; the ask is $310."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Top ticket of $120k is below the $250k minimum piece, and no OpenAI interest; Canadian buyer who is not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No current OpenAI interest; the latest notes concern Stripe and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Flagged by KYC as not accredited while re-verification is pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket of $100k is below the $250k minimum piece."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest; mandates are Anthropic and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11781,
+    "output_tokens": 3308,
+    "cost_usd": 0.0802,
+    "seconds": 21.0
+   }
+  }
+ },
+ "after": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "OpenAI",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 310,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 5000,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "common",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 250000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-31",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "OpenAI direct common up to $335, $400-750k per trade; active with IC pre-approval (11/20/26). The direct-only note on Anthropic is consistent with this direct trade."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "suggested",
+    "rank": 2,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "OpenAI direct common fine up to about $330, sizing $500k-1.5M (11/18/26); Q4 capital available now. The no-options note does not apply to common."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "suggested",
+    "rank": 3,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Wants $300-500k of OpenAI direct common under $325 (11/12/26)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "OpenAI only through a Clarity fund or SPV; compliance will not approve direct transfers."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket of $150k is below the $250k minimum piece."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Already overweight OpenAI and asked not to be sent more."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No interest in AI names."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "No OpenAI interest; Canadian buyer who is not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest; mandate is also over 12 months old."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Will buy OpenAI only under $280; the ask is $310."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Top ticket of $120k is below the $250k minimum piece, and no OpenAI interest; Canadian buyer who is not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No current OpenAI interest; the latest notes concern Stripe and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Flagged by KYC as not accredited while re-verification is pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket of $100k is below the $250k minimum piece."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest; mandates are Anthropic and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No OpenAI interest on watchlist or in notes."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11781,
+    "output_tokens": 3308,
+    "cost_usd": 0.0802,
+    "seconds": 21.0
+   }
+  }
+ },
+ "rep": [],
+ "audit": [],
+ "system_one_calls": []
+}

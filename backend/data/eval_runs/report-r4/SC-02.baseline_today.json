@@ -1,0 +1,934 @@
+{
+ "meta": {
+  "scenario_id": "SC-02",
+  "split": "report",
+  "system": "baseline_today",
+  "rules": "today",
+  "round": 4,
+  "modes": {
+   "system_one": "none",
+   "system_two": "one Claude call"
+  },
+  "git_head": "b9c1ecb1069ef3c86ea5214fe5c8945b3a5a916a",
+  "tree_dirty": true,
+  "config_hash": "7d18beb2bfb8",
+  "config": {
+   "min_transaction_usd": 25000.0,
+   "structure_mismatch_p": 0.75,
+   "share_type_refusal_p": 0.75,
+   "no_interest_p": 0.8,
+   "price_out_of_range_p": 0.75,
+   "ticket_mismatch_p": 0.8,
+   "weight_issuer_interest": 30.0,
+   "weight_structure_fit": 18.0,
+   "weight_price_fit": 20.0,
+   "weight_share_type_fit": 8.0,
+   "weight_ticket_fit": 8.0,
+   "weight_readiness": 13.0,
+   "clarity_plus_bonus": 3.0,
+   "price_credit": {
+    "in_range": 1.0,
+    "no_price_stated": 0.65,
+    "borderline": 0.45,
+    "out_of_range": 0.0
+   },
+   "structure_unknown_credit": 0.5,
+   "suggest_min_score": 70.0,
+   "not_ready_p": 0.6,
+   "large_buyer_ticket_usd": 500000.0,
+   "needs_look_min_interest": 0.45,
+   "low_confidence": 0.7,
+   "confidence_source": "top_probability",
+   "critical_questions": [
+    "issuer_interest",
+    "structure_fit",
+    "share_type_fit",
+    "price_fit"
+   ],
+   "max_rep_questions": 3
+  },
+  "started_at": "2026-11-28T20:37:11+00:00",
+  "wall_seconds": 18.32,
+  "working_seconds": 18.32,
+  "working_seconds_before": 18.32,
+  "rounds": 0,
+  "raw_reply": "{\"indication\":{\"issuer\":\"Stripe\",\"pps\":42,\"quantity\":19000,\"share_type\":\"vested_options\",\"transaction_type\":\"direct\",\"needs_cashless_exercise\":true,\"partial_fill_allowed\":true,\"min_partial_usd\":100000,\"expiry_date\":\"2027-02-15\"},\"buyers\":[\n{\"account_id\":\"SF-ACC-005\",\"status\":\"suggested\",\"rank\":1,\"flags\":[],\"reason\":\"Stripe is top priority (11/20). Takes vested options and funds cashless exercise and withholding, price under $45 covers $42, and $200k-1M fits the $798k block.\"},\n{\"account_id\":\"SF-ACC-026\",\"status\":\"suggested\",\"rank\":2,\"flags\":[],\"reason\":\"11/19: takes vested options with cashless exercise, price under $44 covers $42, and $500k-3M overlaps the $798k block.\"},\n{\"account_id\":\"SF-ACC-001\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded, and will not take options that require fronting exercise cash.\"},\n{\"account_id\":\"SF-ACC-002\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-003\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest, and only buys through fund or SPV units, not direct transfers.\"},\n{\"account_id\":\"SF-ACC-004\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-006\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Likes Stripe but will not buy options or fund exercise (11/3).\"},\n{\"account_id\":\"SF-ACC-007\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-008\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded; fintech focus is Kraken and Revolut.\"},\n{\"account_id\":\"SF-ACC-009\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"No Stripe interest recorded; focus is defence. Canadian, not a permitted client.\"},\n{\"account_id\":\"SF-ACC-010\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-011\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest, and does not buy options.\"},\n{\"account_id\":\"SF-ACC-012\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded, and the mandate is stale.\"},\n{\"account_id\":\"SF-ACC-013\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-014\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Would look at Stripe common only, not options, and will not fund exercise (11/8).\"},\n{\"account_id\":\"SF-ACC-015\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-016\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-017\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Wants Stripe but will not take vested options or cashless exercise (11/14).\"},\n{\"account_id\":\"SF-ACC-018\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded; live mandates are Lambda and Kraken.\"},\n{\"account_id\":\"SF-ACC-019\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"No Stripe interest recorded. Canadian, not a permitted client.\"},\n{\"account_id\":\"SF-ACC-020\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-021\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Reopened to Stripe, but takes no options or RSUs and does not fund exercise (10/30).\"},\n{\"account_id\":\"SF-ACC-022\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Non-accredited: accreditation expired and re-verification is still pending.\"},\n{\"account_id\":\"SF-ACC-023\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-024\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded; focus is defence.\"},\n{\"account_id\":\"SF-ACC-025\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-027\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"General AI interest only; no Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-028\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-029\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"},\n{\"account_id\":\"SF-ACC-030\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Stripe interest recorded.\"}\n]}"
+ },
+ "before": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Stripe",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 42,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 19000,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "vested_options",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 100000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-02-15",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Stripe is top priority (11/20). Takes vested options and funds cashless exercise and withholding, price under $45 covers $42, and $200k-1M fits the $798k block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "suggested",
+    "rank": 2,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "11/19: takes vested options with cashless exercise, price under $44 covers $42, and $500k-3M overlaps the $798k block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded, and will not take options that require fronting exercise cash."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest, and only buys through fund or SPV units, not direct transfers."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Likes Stripe but will not buy options or fund exercise (11/3)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded; fintech focus is Kraken and Revolut."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "No Stripe interest recorded; focus is defence. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest, and does not buy options."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded, and the mandate is stale."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Would look at Stripe common only, not options, and will not fund exercise (11/8)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Wants Stripe but will not take vested options or cashless exercise (11/14)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "No Stripe interest recorded. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Reopened to Stripe, but takes no options or RSUs and does not fund exercise (10/30)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Non-accredited: accreditation expired and re-verification is still pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded; focus is defence."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "General AI interest only; no Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11786,
+    "output_tokens": 2900,
+    "cost_usd": 0.0725,
+    "seconds": 18.3
+   }
+  }
+ },
+ "after": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Stripe",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 42,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 19000,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "vested_options",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 100000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-02-15",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Stripe is top priority (11/20). Takes vested options and funds cashless exercise and withholding, price under $45 covers $42, and $200k-1M fits the $798k block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "suggested",
+    "rank": 2,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "11/19: takes vested options with cashless exercise, price under $44 covers $42, and $500k-3M overlaps the $798k block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded, and will not take options that require fronting exercise cash."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest, and only buys through fund or SPV units, not direct transfers."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Likes Stripe but will not buy options or fund exercise (11/3)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded; fintech focus is Kraken and Revolut."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "No Stripe interest recorded; focus is defence. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest, and does not buy options."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded, and the mandate is stale."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Would look at Stripe common only, not options, and will not fund exercise (11/8)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Wants Stripe but will not take vested options or cashless exercise (11/14)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "No Stripe interest recorded. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Reopened to Stripe, but takes no options or RSUs and does not fund exercise (10/30)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Non-accredited: accreditation expired and re-verification is still pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded; focus is defence."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "General AI interest only; no Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Stripe interest recorded."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11786,
+    "output_tokens": 2900,
+    "cost_usd": 0.0725,
+    "seconds": 18.3
+   }
+  }
+ },
+ "rep": [],
+ "audit": [],
+ "system_one_calls": []
+}

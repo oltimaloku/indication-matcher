@@ -1,0 +1,934 @@
+{
+ "meta": {
+  "scenario_id": "SC-04",
+  "split": "report",
+  "system": "baseline_today",
+  "rules": "today",
+  "round": 4,
+  "modes": {
+   "system_one": "none",
+   "system_two": "one Claude call"
+  },
+  "git_head": "3d869229647a04a37b7a8c63f803ee7d23693275",
+  "tree_dirty": true,
+  "config_hash": "7d18beb2bfb8",
+  "config": {
+   "min_transaction_usd": 25000.0,
+   "structure_mismatch_p": 0.75,
+   "share_type_refusal_p": 0.75,
+   "no_interest_p": 0.8,
+   "price_out_of_range_p": 0.75,
+   "ticket_mismatch_p": 0.8,
+   "weight_issuer_interest": 30.0,
+   "weight_structure_fit": 18.0,
+   "weight_price_fit": 20.0,
+   "weight_share_type_fit": 8.0,
+   "weight_ticket_fit": 8.0,
+   "weight_readiness": 13.0,
+   "clarity_plus_bonus": 3.0,
+   "price_credit": {
+    "in_range": 1.0,
+    "no_price_stated": 0.65,
+    "borderline": 0.45,
+    "out_of_range": 0.0
+   },
+   "structure_unknown_credit": 0.5,
+   "suggest_min_score": 70.0,
+   "not_ready_p": 0.6,
+   "large_buyer_ticket_usd": 500000.0,
+   "needs_look_min_interest": 0.45,
+   "low_confidence": 0.7,
+   "confidence_source": "top_probability",
+   "critical_questions": [
+    "issuer_interest",
+    "structure_fit",
+    "share_type_fit",
+    "price_fit"
+   ],
+   "max_rep_questions": 3
+  },
+  "started_at": "2026-11-28T20:37:52+00:00",
+  "wall_seconds": 21.16,
+  "working_seconds": 21.16,
+  "working_seconds_before": 21.16,
+  "rounds": 0,
+  "raw_reply": "{\"indication\":{\"issuer\":\"Databricks\",\"pps\":95,\"quantity\":4400,\"share_type\":\"rsu\",\"transaction_type\":\"direct\",\"needs_cashless_exercise\":false,\"partial_fill_allowed\":false,\"min_partial_usd\":null,\"expiry_date\":\"2027-01-31\"},\"buyers\":[\n{\"account_id\":\"SF-ACC-001\",\"status\":\"suggested\",\"rank\":1,\"flags\":[],\"reason\":\"Buys Databricks RSUs and has done 3 double-trigger deals. $95 is about 19.5% under the ~$118 common, within their typical 15-25%. The $418,000 block fits the $250k-1.5M record ticket, and Q4 capital is available now.\"},\n{\"account_id\":\"SF-ACC-014\",\"status\":\"needs_look\",\"rank\":null,\"flags\":[],\"reason\":\"RSU specialist with Databricks double-trigger docs, and $418,000 fits $150-700k. Price is in doubt: they buy at 20-25% under common, while $95 is about 19.5% under the approximate $118. Confirm they accept $95, or whether the seller would move to about $94.40.\"},\n{\"account_id\":\"SF-ACC-002\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"},\n{\"account_id\":\"SF-ACC-003\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Databricks interest; $418,000 block is below their $1M minimum, and notes show fund or SPV preference for their AI names.\"},\n{\"account_id\":\"SF-ACC-004\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket $150k is below the $418,000 whole block; no Databricks interest.\"},\n{\"account_id\":\"SF-ACC-005\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"},\n{\"account_id\":\"SF-ACC-006\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket $400k is below the $418,000 whole block; no Databricks interest.\"},\n{\"account_id\":\"SF-ACC-007\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Will not do Databricks RSUs; $1M minimum also exceeds the block.\"},\n{\"account_id\":\"SF-ACC-008\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Databricks interest; focused on Kraken and Revolut.\"},\n{\"account_id\":\"SF-ACC-009\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"Top ticket $250k is below the $418,000 whole block; no Databricks interest. Canadian, not a permitted client.\"},\n{\"account_id\":\"SF-ACC-010\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"},\n{\"account_id\":\"SF-ACC-011\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Databricks interest and no RSUs.\"},\n{\"account_id\":\"SF-ACC-012\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket $300k is below the $418,000 whole block; no Databricks interest and a stale mandate.\"},\n{\"account_id\":\"SF-ACC-013\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Databricks common only, no RSUs.\"},\n{\"account_id\":\"SF-ACC-015\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Refuses RSUs, and the $400k top ticket is below the $418,000 block.\"},\n{\"account_id\":\"SF-ACC-016\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Databricks interest.\"},\n{\"account_id\":\"SF-ACC-017\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"},\n{\"account_id\":\"SF-ACC-018\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest; live mandates are Lambda and Kraken.\"},\n{\"account_id\":\"SF-ACC-019\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"Top ticket $120k is below the $418,000 whole block; no Databricks interest. Canadian, not a permitted client.\"},\n{\"account_id\":\"SF-ACC-020\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"},\n{\"account_id\":\"SF-ACC-021\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Databricks interest and no RSUs.\"},\n{\"account_id\":\"SF-ACC-022\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Non-accredited per KYC; re-verification is still pending.\"},\n{\"account_id\":\"SF-ACC-023\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket $250k is below the $418,000 whole block; no Databricks interest.\"},\n{\"account_id\":\"SF-ACC-024\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket $300k is below the $418,000 whole block; no Databricks interest.\"},\n{\"account_id\":\"SF-ACC-025\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"},\n{\"account_id\":\"SF-ACC-026\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Databricks common only, no RSUs.\"},\n{\"account_id\":\"SF-ACC-027\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Top ticket $100k is below the $418,000 whole block; no Databricks interest recorded.\"},\n{\"account_id\":\"SF-ACC-028\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Requires at least 30% under common for Databricks RSUs; $95 is only about 19.5% under.\"},\n{\"account_id\":\"SF-ACC-029\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"},\n{\"account_id\":\"SF-ACC-030\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No recorded Databricks interest.\"}\n]}"
+ },
+ "before": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Databricks",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 95,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 4400,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "rsu",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": null,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-31",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Buys Databricks RSUs and has done 3 double-trigger deals. $95 is about 19.5% under the ~$118 common, within their typical 15-25%. The $418,000 block fits the $250k-1.5M record ticket, and Q4 capital is available now."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "RSU specialist with Databricks double-trigger docs, and $418,000 fits $150-700k. Price is in doubt: they buy at 20-25% under common, while $95 is about 19.5% under the approximate $118. Confirm they accept $95, or whether the seller would move to about $94.40."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest; $418,000 block is below their $1M minimum, and notes show fund or SPV preference for their AI names."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $150k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $400k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Will not do Databricks RSUs; $1M minimum also exceeds the block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest; focused on Kraken and Revolut."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Top ticket $250k is below the $418,000 whole block; no Databricks interest. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest and no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $300k is below the $418,000 whole block; no Databricks interest and a stale mandate."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Databricks common only, no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Refuses RSUs, and the $400k top ticket is below the $418,000 block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Top ticket $120k is below the $418,000 whole block; no Databricks interest. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest and no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Non-accredited per KYC; re-verification is still pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $250k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $300k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Databricks common only, no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $100k is below the $418,000 whole block; no Databricks interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Requires at least 30% under common for Databricks RSUs; $95 is only about 19.5% under."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11779,
+    "output_tokens": 3375,
+    "cost_usd": 0.0772,
+    "seconds": 21.2
+   }
+  }
+ },
+ "after": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Databricks",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 95,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 4400,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "rsu",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": null,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-31",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Buys Databricks RSUs and has done 3 double-trigger deals. $95 is about 19.5% under the ~$118 common, within their typical 15-25%. The $418,000 block fits the $250k-1.5M record ticket, and Q4 capital is available now."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "RSU specialist with Databricks double-trigger docs, and $418,000 fits $150-700k. Price is in doubt: they buy at 20-25% under common, while $95 is about 19.5% under the approximate $118. Confirm they accept $95, or whether the seller would move to about $94.40."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest; $418,000 block is below their $1M minimum, and notes show fund or SPV preference for their AI names."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $150k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $400k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Will not do Databricks RSUs; $1M minimum also exceeds the block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest; focused on Kraken and Revolut."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Top ticket $250k is below the $418,000 whole block; no Databricks interest. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest and no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $300k is below the $418,000 whole block; no Databricks interest and a stale mandate."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Databricks common only, no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Refuses RSUs, and the $400k top ticket is below the $418,000 block."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Top ticket $120k is below the $418,000 whole block; no Databricks interest. Canadian, not a permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Databricks interest and no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Non-accredited per KYC; re-verification is still pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $250k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $300k is below the $418,000 whole block; no Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Databricks common only, no RSUs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Top ticket $100k is below the $418,000 whole block; no Databricks interest recorded."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Requires at least 30% under common for Databricks RSUs; $95 is only about 19.5% under."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No recorded Databricks interest."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11779,
+    "output_tokens": 3375,
+    "cost_usd": 0.0772,
+    "seconds": 21.2
+   }
+  }
+ },
+ "rep": [],
+ "audit": [],
+ "system_one_calls": []
+}

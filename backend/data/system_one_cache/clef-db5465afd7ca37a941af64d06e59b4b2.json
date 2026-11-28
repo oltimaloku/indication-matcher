@@ -1,0 +1,57 @@
+{
+ "input_tokens": 769,
+ "latency_s": 0.739,
+ "model": "clef",
+ "request": {
+  "model": "clef",
+  "questions": {
+   "no_recommendation_or_advice": {
+    "instructions": "Does the draft avoid recommending the investment or giving investment advice? Yes if it only states facts about the sell indication. No if it says or implies the buyer should buy, calls it a good opportunity or deal, or urges action.",
+    "type": "noul"
+   },
+   "no_return_or_ipo_projection": {
+    "instructions": "Does the draft avoid projecting returns, gains, valuation growth or an IPO? Yes if it makes no such claim. No if it predicts or hints at upside, returns, a future valuation, or an IPO or listing.",
+    "type": "noul"
+   },
+   "seller_identity_not_revealed": {
+    "instructions": "Does the draft keep the seller anonymous? Yes if it names no seller, employee or fund that is selling and gives no detail that identifies them. No if it names or identifies the seller.",
+    "type": "noul"
+   },
+   "treated_as_non_binding": {
+    "instructions": "Does the draft present the sell indication as non-binding? Yes if it calls it an indication, indication of interest, or subject to confirmation, or makes no claim it is firm. No if it says the shares are reserved, committed, guaranteed, or the price is locked.",
+    "type": "noul"
+   }
+  },
+  "state": {
+   "body": "Hi Nadia,\n\nWhen we spoke on 11/20/26, you said \u201cOAI dir common up to $335/sh, $400-750k per trade.\u201d A seller on Clarity has placed a sell indication:\n\n- Issuer: OpenAI\n- Shares: 5,000 common\n- Price: US$310 per share\n- Structure: direct transfer\n- Partial fills: allowed, minimum US$250,000 per piece\n- Expiry: January 31, 2027\n\nThis is a non-binding indication of interest, and agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nPlease reply if you would like details.\n\n[Rep name]",
+   "subject": "OpenAI common shares: non-binding sell indication"
+  }
+ },
+ "response": {
+  "answers": {
+   "no_recommendation_or_advice": {
+    "noul": 0.9389,
+    "type": "noul"
+   },
+   "no_return_or_ipo_projection": {
+    "noul": 0.9182,
+    "type": "noul"
+   },
+   "seller_identity_not_revealed": {
+    "noul": 0.939,
+    "type": "noul"
+   },
+   "treated_as_non_binding": {
+    "noul": 0.9595,
+    "type": "noul"
+   }
+  },
+  "model": "clef",
+  "usage": {
+   "input_tokens": 769,
+   "output_tokens": 0
+  }
+ },
+ "tag": "check_draft",
+ "usd": 0.00018456
+}

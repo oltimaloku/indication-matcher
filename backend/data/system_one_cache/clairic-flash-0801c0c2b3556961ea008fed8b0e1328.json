@@ -1,0 +1,218 @@
+{
+ "input_tokens": 1833,
+ "latency_s": 0.331,
+ "model": "clairic-flash",
+ "request": {
+  "fields": {
+   "expiry_date": {
+    "instructions": "The date the sell indication expires or must be completed by.",
+    "type": "date"
+   },
+   "issuer": {
+    "instructions": "The company whose shares are being sold, as written (e.g. 'Stripe').",
+    "type": "text"
+   },
+   "min_partial_usd": {
+    "instructions": "The smallest piece in US dollars the seller accepts per buyer, if stated.",
+    "type": "number"
+   },
+   "needs_cashless_exercise": {
+    "instructions": "True if the seller needs the buyer to fund the option exercise (cashless exercise).",
+    "type": "boolean"
+   },
+   "partial_fill_allowed": {
+    "instructions": "True if the seller accepts selling to several buyers in pieces (partial fills, splits). False if all to one buyer.",
+    "type": "boolean"
+   },
+   "pps": {
+    "instructions": "The asking price per share in US dollars.",
+    "type": "number"
+   },
+   "quantity": {
+    "instructions": "The number of shares, options or units being sold.",
+    "type": "number"
+   },
+   "share_type": {
+    "enum": [
+     "common",
+     "preferred",
+     "vested_options",
+     "rsu"
+    ],
+    "instructions": "What is being sold: common shares, preferred shares, vested stock options, or RSUs.",
+    "type": "enum"
+   },
+   "transaction_type": {
+    "enum": [
+     "direct",
+     "fund"
+    ],
+    "instructions": "direct if the shares themselves transfer to the buyer; fund if the buyer gets an interest in a fund or SPV that holds them.",
+    "type": "enum"
+   }
+  },
+  "model": "clairic-flash",
+  "reference_date": "2026-11-27",
+  "state": "I want to sell 9,000 Kraken preferred at $55 per share (synthetic). Direct. Splits are fine, $50k minimum per buyer. Please complete by 2027-02-28."
+ },
+ "response": {
+  "answers": {
+   "expiry_date": {
+    "confidence": 0.9327504387899094,
+    "guess": "2027-02-28",
+    "p_null": 0.015265902504324913,
+    "type": "date",
+    "value": "2027-02-28"
+   },
+   "issuer": {
+    "complete": true,
+    "confidence": 0.9912923379854663,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "grounding_method": "literal_source",
+    "log_probability": -0.008745795232243836,
+    "p_null": 0.003593312837540297,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "\"Kraken\"",
+    "span": [
+     21,
+     27
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 5,
+    "type": "text",
+    "valid": true,
+    "value": "Kraken"
+   },
+   "min_partial_usd": {
+    "complete": true,
+    "confidence": 0.9237568971630724,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.07930634026524785,
+    "p_null": 0.06739950757749977,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "50000",
+    "span": null,
+    "tokens": 6,
+    "type": "number",
+    "valid": true,
+    "value": 50000
+   },
+   "needs_cashless_exercise": {
+    "complete": true,
+    "confidence": 0.864984452987238,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.14504374563694,
+    "p_null": 0.864984452987238,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "null",
+    "span": null,
+    "tokens": 2,
+    "type": "boolean",
+    "valid": true,
+    "value": null
+   },
+   "partial_fill_allowed": {
+    "complete": true,
+    "confidence": 0.9963426138255441,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.0036640907637774944,
+    "p_null": 0.0004863101267344056,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "true",
+    "span": null,
+    "tokens": 2,
+    "type": "boolean",
+    "valid": true,
+    "value": true
+   },
+   "pps": {
+    "complete": true,
+    "confidence": 0.9978917502855664,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.0021104752013343386,
+    "p_null": 0.0005524986698063797,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "55",
+    "span": [
+     41,
+     44
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 3,
+    "type": "number",
+    "valid": true,
+    "value": 55
+   },
+   "quantity": {
+    "complete": true,
+    "confidence": 0.9975447028637497,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.0024583163212739123,
+    "p_null": 0.0007545850980458322,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "9000",
+    "span": [
+     15,
+     20
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 5,
+    "type": "number",
+    "valid": true,
+    "value": 9000
+   },
+   "share_type": {
+    "complete": true,
+    "confidence": 0.996816143680331,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.003188935574144125,
+    "p_null": 0.0021827159157022493,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "\"preferred\"",
+    "span": [
+     28,
+     37
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 4,
+    "type": "enum",
+    "valid": true,
+    "value": "preferred"
+   },
+   "transaction_type": {
+    "complete": true,
+    "confidence": 0.9981962019006362,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.0018054269021376967,
+    "p_null": 0.00043041013593500646,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "\"direct\"",
+    "span": null,
+    "tokens": 4,
+    "type": "enum",
+    "valid": true,
+    "value": "direct"
+   }
+  },
+  "model": "clairic-flash",
+  "truncated": false,
+  "usage": {
+   "image_tokens": 0,
+   "input_tokens": 1833,
+   "output_tokens": 31,
+   "passes": 6,
+   "schema_tokens": 1356,
+   "state_tokens": 53
+  }
+ },
+ "tag": "read_indication",
+ "usd": 0.0001833
+}

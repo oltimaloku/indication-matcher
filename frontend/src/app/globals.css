@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "../styles/clarity-tokens.css";
+
+@layer base {
+  html {
+    background: var(--color-ivory);
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    letter-spacing: var(--text-body--letter-spacing);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--cl-focus-outline);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-cobalt);
+    color: var(--color-onyx);
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}

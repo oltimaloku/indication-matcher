@@ -1,0 +1,649 @@
+{
+  "_note": "SYNTHETIC DATA. Every firm, person and note below is invented for this take-home. No record describes a real Clarity customer.",
+  "as_of": "2026-11-27",
+  "buyers": [
+    {
+      "account_id": "SF-ACC-001",
+      "account_name": "Halvard Peak Partners",
+      "contact": {
+        "name": "Ines Calder",
+        "title": "Partner"
+      },
+      "segment": "secondary_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": true,
+      "closed_volume_12m_usd": 4200000,
+      "ticket_min_usd": 250000,
+      "ticket_max_usd": 1500000,
+      "watchlist": [
+        "OpenAI",
+        "Anthropic",
+        "Databricks"
+      ],
+      "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now."
+    },
+    {
+      "account_id": "SF-ACC-002",
+      "account_name": "Northlake Family Office",
+      "contact": {
+        "name": "Graham Ostby",
+        "title": "CIO"
+      },
+      "segment": "family_office",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 420000,
+      "ticket_min_usd": 300000,
+      "ticket_max_usd": 500000,
+      "watchlist": [
+        "OpenAI",
+        "Anduril",
+        "SpaceX"
+      ],
+      "crm_notes": "Nov 12 2026: spoke w/ Graham. Looking for $300-500k OAI direct common, wants it on the cap table, under $325/sh.\nNov 12: Anduril also on list - \"defense is a theme for the family\", dir common under $52 pps ok.\nAug 2026: passed on SpaceX tender, price.\nNo SPVs w/ carry. No funds. Dir only."
+    },
+    {
+      "account_id": "SF-ACC-003",
+      "account_name": "Cobalt Ridge Capital",
+      "contact": {
+        "name": "Priya Natarajan",
+        "title": "Head of Private Markets"
+      },
+      "segment": "hedge_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 300000,
+      "ticket_min_usd": 1000000,
+      "ticket_max_usd": 3000000,
+      "watchlist": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "crm_notes": "11/05/26 Priya: wants $1-3M OpenAI exposure BUT \"Clarity Fund / SPV only, no direct transfers\" - compliance won't approve direct cap table positions after the 2025 audit.\n11/05/26 same for Anthropic: fund units fine, prefer Clarity-managed vehicle. Price-sensitive, wants at or under last round.\nOct: confirmed QP status, sub docs signed for fund platform."
+    },
+    {
+      "account_id": "SF-ACC-004",
+      "account_name": "Tamsin Ord",
+      "contact": {
+        "name": "Tamsin Ord",
+        "title": "Individual investor"
+      },
+      "segment": "uhnw",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 60000,
+      "ticket_min_usd": 50000,
+      "ticket_max_usd": 150000,
+      "watchlist": [
+        "OpenAI",
+        "Lambda",
+        "Perplexity"
+      ],
+      "crm_notes": "10/28/26 Tamsin called, wants \"a bit of OpenAI\" - $50-150k max, says that is her limit per name.\nInterested in Lambda too, GPU story. Would do $75-100k.\nAccredited (income). Not QP."
+    },
+    {
+      "account_id": "SF-ACC-005",
+      "account_name": "Brightwater Secondaries LP",
+      "contact": {
+        "name": "Owen Achebe",
+        "title": "Managing Director"
+      },
+      "segment": "secondary_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": true,
+      "closed_volume_12m_usd": 2800000,
+      "ticket_min_usd": 200000,
+      "ticket_max_usd": 1000000,
+      "watchlist": [
+        "Stripe",
+        "Scale AI",
+        "Ramp",
+        "Kraken"
+      ],
+      "crm_notes": "11/20/26 Owen: Stripe top priority. Comfortable funding cashless exercise + withholding, \"done it 6x, have the escrow docs\". Vested options fine. $200k-1M.\nNov 20: price - happy anywhere under $45 pps for Stripe.\nScale AI: looked in summer, passed on pref pricing. Might revisit 2027.\nNov 20: Kraken? Owen: \"maybe, depends where the pref sits in the stack\". Didn't say if they'd take pref or common only. Follow up."
+    },
+    {
+      "account_id": "SF-ACC-006",
+      "account_name": "Kestrel Lane Ventures",
+      "contact": {
+        "name": "Dana Whitfield",
+        "title": "Principal"
+      },
+      "segment": "vc_fund",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 150000,
+      "ticket_min_usd": 100000,
+      "ticket_max_usd": 400000,
+      "watchlist": [
+        "Stripe",
+        "Anduril"
+      ],
+      "crm_notes": "Nov 3 2026 - Dana: likes Stripe but NO options. \"IC said no after the Chime exercise mess, we won't fund exercise again.\" Common/pref only.\nNov 3 - Anduril: interested in principle but IC doesn't meet until Q1 - \"can't commit anything before Feb 2027\". pps ceiling not set.\nSept 26: fund is accredited entity, not QP."
+    },
+    {
+      "account_id": "SF-ACC-007",
+      "account_name": "Aldermoor Capital Partners",
+      "contact": {
+        "name": "Felix Brandt",
+        "title": "Portfolio Manager"
+      },
+      "segment": "crossover_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": true,
+      "closed_volume_12m_usd": 6500000,
+      "ticket_min_usd": 1000000,
+      "ticket_max_usd": 5000000,
+      "watchlist": [
+        "Anthropic",
+        "Databricks",
+        "SpaceX"
+      ],
+      "crm_notes": "11/04/26 Felix: IC paused new AI exposure \"unless priced at least 15% below last round\". Not a hard no.\n11/04/26 Anthropic still on the watchlist per his DM, fund or direct both fine for them. Sizing $1-5M when they move.\nOpenAI: \"already overweight from the 2024 tender, no more OAI, don't send\".\nDatabricks: will not do RSUs.\nAug 2026: closed $2.1M SpaceX via Clarity."
+    },
+    {
+      "account_id": "SF-ACC-008",
+      "account_name": "Pinecrest Hollow Family Office",
+      "contact": {
+        "name": "Margaux Leclerc",
+        "title": "Director of Investments"
+      },
+      "segment": "family_office",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "CA",
+      "canadian_permitted_client": true,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 350000,
+      "ticket_min_usd": 250000,
+      "ticket_max_usd": 750000,
+      "watchlist": [
+        "Kraken",
+        "Revolut"
+      ],
+      "crm_notes": "Nov 15 2026: Margaux (Toronto). Kraken is #1 fintech target, dir pref or common, sees $50-60 pps as fair. $250-750k.\nPermitted client confirmed (entity >C$25M).\nOct: no interest in AI names, \"too crowded\"."
+    },
+    {
+      "account_id": "SF-ACC-009",
+      "account_name": "Mireille Beaulac",
+      "contact": {
+        "name": "Mireille Beaulac",
+        "title": "Individual investor"
+      },
+      "segment": "uhnw",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "CA",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 90000,
+      "ticket_min_usd": 100000,
+      "ticket_max_usd": 250000,
+      "watchlist": [
+        "Anduril",
+        "Shield AI"
+      ],
+      "crm_notes": "11/10/26 Mireille (Montreal): big on defence names, Anduril top of list. Dir common, up to $250k, fine under $50/sh.\n11/10/26 Not a permitted client per KYC - net financial assets below threshold. Suitability needed before anything.\nSep: asked about Shield AI, nothing available."
+    },
+    {
+      "account_id": "SF-ACC-010",
+      "account_name": "Ostrander Growth Equity",
+      "contact": {
+        "name": "Ravi Mehta",
+        "title": "Partner"
+      },
+      "segment": "hedge_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": true,
+      "closed_volume_12m_usd": 2000000,
+      "ticket_min_usd": 500000,
+      "ticket_max_usd": 2500000,
+      "watchlist": [
+        "Anduril",
+        "Scale AI",
+        "Saronic"
+      ],
+      "crm_notes": "11/19/26 Ravi: Anduril - wants $1-2.5M dir common, will pay up to $50. Very active.\nFWD from Anduril IR (11/21): \"issuer will not approve transfers to Ostrander-affiliated vehicles\" - check before any Anduril intro.\nScale AI: \"pref only sub-$24, not paying 2024 marks\". Firm on this."
+    },
+    {
+      "account_id": "SF-ACC-011",
+      "account_name": "Vantage Row Capital",
+      "contact": {
+        "name": "Leah Sorensen",
+        "title": "VP"
+      },
+      "segment": "secondary_fund",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 200000,
+      "ticket_min_usd": 100000,
+      "ticket_max_usd": 600000,
+      "watchlist": [
+        "Lambda",
+        "CoreWeave"
+      ],
+      "crm_notes": "Nov 17 2026 - Leah: active on Lambda, dir common up to $40/sh, $100-600k. \"GPU cloud is our 2026-27 theme.\"\nNov 17 - no options, no RSUs.\nJul: missed out on a Lambda allocation elsewhere, keen."
+    },
+    {
+      "account_id": "SF-ACC-012",
+      "account_name": "Larkspur Ventures",
+      "contact": {
+        "name": "Tom Becker",
+        "title": "Associate"
+      },
+      "segment": "vc_fund",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 0,
+      "ticket_min_usd": 50000,
+      "ticket_max_usd": 300000,
+      "watchlist": [
+        "Scale AI",
+        "Lambda"
+      ],
+      "crm_notes": "9/18/25: Tom - actively looking for Scale AI pref, up to $300k, \"sub $30 works\". Q4 2025 deployment.\n9/18/25: also Lambda dir common under $40, same size.\n1/2026: emailed twice re Scale, no reply.\n4/2026: Tom's LinkedIn shows new firm? unconfirmed. No contact since."
+    },
+    {
+      "account_id": "SF-ACC-013",
+      "account_name": "Greywater Opportunities Fund",
+      "contact": {
+        "name": "Sasha Okoro",
+        "title": "Managing Partner"
+      },
+      "segment": "hedge_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": true,
+      "closed_volume_12m_usd": 3000000,
+      "ticket_min_usd": 500000,
+      "ticket_max_usd": 2000000,
+      "watchlist": [
+        "Scale AI",
+        "Lambda",
+        "Databricks"
+      ],
+      "crm_notes": "11/21/26 Sasha: Q4 deployment, Scale AI dir pref up to $28 pps, $500k-1M. \"We want it before year end.\"\n11/21/26 Lambda: interested at the right price, under $36.\nOct 2026: Databricks - no RSUs, common only."
+    },
+    {
+      "account_id": "SF-ACC-014",
+      "account_name": "Sorrel Bay Capital",
+      "contact": {
+        "name": "Hannah Kirby",
+        "title": "Partner"
+      },
+      "segment": "secondary_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 400000,
+      "ticket_min_usd": 150000,
+      "ticket_max_usd": 700000,
+      "watchlist": [
+        "Databricks",
+        "Stripe"
+      ],
+      "crm_notes": "11/08/26 Hannah: RSU specialists. \"Buy RSUs at 20-25% disc to common, have the docs for Databricks double-trigger.\" $150-700k.\n11/08/26 Stripe: would look at common, not options (no exercise funding).\nNote: prior Databricks RSU deal closed Mar 2026 smoothly."
+    },
+    {
+      "account_id": "SF-ACC-015",
+      "account_name": "Juniper Arc Partners",
+      "contact": {
+        "name": "Marcus Lee",
+        "title": "GP"
+      },
+      "segment": "vc_fund",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 120000,
+      "ticket_min_usd": 100000,
+      "ticket_max_usd": 400000,
+      "watchlist": [
+        "Databricks",
+        "Anthropic"
+      ],
+      "crm_notes": "Nov 2026: Marcus wants Databricks but \"no RSUs ever, the tax and transfer mess isn't worth it\". Common or pref only.\nAnthropic: interested, but entity is accredited only, not QP."
+    },
+    {
+      "account_id": "SF-ACC-016",
+      "account_name": "Whitcombe Family Trust",
+      "contact": {
+        "name": "Eleanor Whitcombe",
+        "title": "Trustee"
+      },
+      "segment": "family_office",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 250000,
+      "ticket_min_usd": 100000,
+      "ticket_max_usd": 500000,
+      "watchlist": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "crm_notes": "11/13/26 Eleanor: very keen on Anthropic, $250-500k. Trust is accredited, not QP (asked twice, confirmed no).\n11/13/26 OpenAI: \"OAI under $280 only, we think anything above is rich\". Dir ok."
+    },
+    {
+      "account_id": "SF-ACC-017",
+      "account_name": "Corvid Hill Capital",
+      "contact": {
+        "name": "Ben Adeyemi",
+        "title": "CIO"
+      },
+      "segment": "hedge_fund",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 450000,
+      "ticket_min_usd": 250000,
+      "ticket_max_usd": 1000000,
+      "watchlist": [
+        "Stripe",
+        "Ramp",
+        "Plaid"
+      ],
+      "crm_notes": "11/14/26 Ben: Stripe yes, $250k-1M, BUT will NOT do vested options - \"no exercise funding, no cashless, we've been burned on timing\". Common or pref only.\nRamp: active. Plaid: maybe 2027."
+    },
+    {
+      "account_id": "SF-ACC-018",
+      "account_name": "Elm & Ostrow Holdings",
+      "contact": {
+        "name": "Julia Ostrow",
+        "title": "Principal"
+      },
+      "segment": "family_office",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 380000,
+      "ticket_min_usd": 300000,
+      "ticket_max_usd": 1000000,
+      "watchlist": [
+        "Lambda",
+        "Kraken",
+        "Figma"
+      ],
+      "crm_notes": "11/22/26 Julia: two live mandates - Lambda dir common under $40 and Kraken dir (pref or common) under $58. $300k-1M each.\n11/22/26 \"Move fast if size works, we can fund in 2 weeks.\"\nJun 2026: closed Figma pre-IPO elsewhere."
+    },
+    {
+      "account_id": "SF-ACC-019",
+      "account_name": "Rowan Tessier",
+      "contact": {
+        "name": "Rowan Tessier",
+        "title": "Individual investor"
+      },
+      "segment": "uhnw",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "CA",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 40000,
+      "ticket_min_usd": 30000,
+      "ticket_max_usd": 120000,
+      "watchlist": [
+        "Kraken",
+        "Anduril"
+      ],
+      "crm_notes": "Nov 16 2026: Rowan (Vancouver). Wants Kraken, $30-120k, any share type ok, up to ~$60 pps.\nNot a permitted client. Suitability determination required.\nAnduril: interested but small cheque, \"$50k max\"."
+    },
+    {
+      "account_id": "SF-ACC-020",
+      "account_name": "Quillfeather Capital",
+      "contact": {
+        "name": "Nadia Petrov",
+        "title": "Head of Secondaries"
+      },
+      "segment": "crossover_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": true,
+      "closed_volume_12m_usd": 5000000,
+      "ticket_min_usd": 400000,
+      "ticket_max_usd": 750000,
+      "watchlist": [
+        "OpenAI",
+        "Anthropic",
+        "SpaceX"
+      ],
+      "crm_notes": "11/20/26 Nadia: OAI dir common up to $335/sh, $400-750k per trade. Active, IC pre-approved.\n11/20/26 Anthropic: \"direct only, no fund units, no SPVs - we need the shares on our books\". Will not do fund investments.\nSep 2026: closed $1.2M OpenAI via Clarity."
+    },
+    {
+      "account_id": "SF-ACC-021",
+      "account_name": "Ashgrove Endowment Partners",
+      "contact": {
+        "name": "Simon Hale",
+        "title": "Director"
+      },
+      "segment": "secondary_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 300000,
+      "ticket_min_usd": 500000,
+      "ticket_max_usd": 2000000,
+      "watchlist": [
+        "Kraken",
+        "Stripe"
+      ],
+      "crm_notes": "6/04/26 Simon: \"no fintech this year, committee wants AI only\".\nFWD email from Simon 10/30/26: \"happy to look at Stripe or Kraken again, committee reopened fintech. Pref or common, sizable.\"\n10/30/26 no options or RSUs, they don't fund exercise.\nKraken: sees ~$55-60 as fair."
+    },
+    {
+      "account_id": "SF-ACC-022",
+      "account_name": "Dex Halloran",
+      "contact": {
+        "name": "Dex Halloran",
+        "title": "Individual investor"
+      },
+      "segment": "uhnw",
+      "eligibility": "non_accredited",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 0,
+      "ticket_min_usd": 50000,
+      "ticket_max_usd": 500000,
+      "watchlist": [
+        "OpenAI",
+        "Anthropic",
+        "Stripe"
+      ],
+      "crm_notes": "11/11/26 Dex: wants OpenAI badly, $100-500k, \"any structure\". Also Anthropic, Stripe.\n11/11/26 Accreditation letter expired Aug 2026, re-verification pending - KYC flagged as not accredited until docs back.\nChased CPA letter 11/19, nothing yet."
+    },
+    {
+      "account_id": "SF-ACC-023",
+      "account_name": "Tidewell Capital",
+      "contact": {
+        "name": "Ana Ruiz",
+        "title": "Partner"
+      },
+      "segment": "vc_fund",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 90000,
+      "ticket_min_usd": 100000,
+      "ticket_max_usd": 250000,
+      "watchlist": [
+        "Lambda",
+        "Cerebras"
+      ],
+      "crm_notes": "11/09/26 Ana: Lambda yes, GPU cloud thesis, $100-250k dir common. \"Up to $40 is fine.\"\nCerebras - waiting."
+    },
+    {
+      "account_id": "SF-ACC-024",
+      "account_name": "Bramblecote Partners",
+      "contact": {
+        "name": "Hugh Penrose",
+        "title": "Managing Partner"
+      },
+      "segment": "family_office",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 150000,
+      "ticket_min_usd": 100000,
+      "ticket_max_usd": 300000,
+      "watchlist": [
+        "Anduril",
+        "Shield AI"
+      ],
+      "crm_notes": "11/18/26 Hugh: defense. Anduril dir common, under $50 pps, $100-300k. Ready now.\nShield AI - no supply. Keep him posted."
+    },
+    {
+      "account_id": "SF-ACC-025",
+      "account_name": "Saltmarsh Ventures",
+      "contact": {
+        "name": "Clara Nguyen",
+        "title": "GP"
+      },
+      "segment": "vc_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 200000,
+      "ticket_min_usd": 200000,
+      "ticket_max_usd": 600000,
+      "watchlist": [
+        "Anduril",
+        "Scale AI"
+      ],
+      "crm_notes": "11/12/26 Clara: Anduril in range up to $49, IC approved Q4. $200-600k dir common.\n11/12/26 Scale AI: passed - \"too much customer concentration risk for us\". Not interested at any price."
+    },
+    {
+      "account_id": "SF-ACC-026",
+      "account_name": "Harrow Point Capital",
+      "contact": {
+        "name": "Victor Lindqvist",
+        "title": "Partner"
+      },
+      "segment": "hedge_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": true,
+      "closed_volume_12m_usd": 1500000,
+      "ticket_min_usd": 500000,
+      "ticket_max_usd": 3000000,
+      "watchlist": [
+        "Stripe",
+        "Databricks",
+        "Ramp"
+      ],
+      "crm_notes": "11/19/26 Victor: Stripe - comfortable w/ cashless exercise, did it on Ramp in Q2. Vested options fine. $500k-3M, under $44.\nDatabricks: no RSUs, common only."
+    },
+    {
+      "account_id": "SF-ACC-027",
+      "account_name": "Fenwick Lowe",
+      "contact": {
+        "name": "Fenwick Lowe",
+        "title": "Individual investor"
+      },
+      "segment": "uhnw",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 25000,
+      "ticket_min_usd": 25000,
+      "ticket_max_usd": 100000,
+      "watchlist": [
+        "OpenAI",
+        "Anthropic",
+        "Lambda"
+      ],
+      "crm_notes": "10/20/26 Fenwick: general AI interest, \"anything good\". $25-100k.\n10/20/26 Lambda maybe, OpenAI maybe, no strong view on price."
+    },
+    {
+      "account_id": "SF-ACC-028",
+      "account_name": "Ironbark Secondary Partners",
+      "contact": {
+        "name": "Grace Mbeki",
+        "title": "Principal"
+      },
+      "segment": "secondary_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 450000,
+      "ticket_min_usd": 250000,
+      "ticket_max_usd": 1200000,
+      "watchlist": [
+        "Lambda",
+        "Databricks"
+      ],
+      "crm_notes": "11/16/26 Grace: Lambda dir common, $250k-1.2M, under $39. Active.\n11/16/26 Databricks: RSUs only at 30%+ disc to common - \"nothing less, the RSU discount has to pay for the hassle\"."
+    },
+    {
+      "account_id": "SF-ACC-029",
+      "account_name": "Calloway Crest Fund",
+      "contact": {
+        "name": "Daniel Roy",
+        "title": "CIO"
+      },
+      "segment": "crossover_fund",
+      "eligibility": "qualified_purchaser",
+      "jurisdiction": "CA",
+      "canadian_permitted_client": true,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 350000,
+      "ticket_min_usd": 500000,
+      "ticket_max_usd": 2000000,
+      "watchlist": [
+        "Anthropic",
+        "Kraken"
+      ],
+      "crm_notes": "Nov 14 2026: Daniel (Calgary). Anthropic - Clarity fund units fine, $500k-2M, at or below last round. Permitted client (entity).\nNov 14: Kraken also, dir pref ok, up to $60 pps."
+    },
+    {
+      "account_id": "SF-ACC-030",
+      "account_name": "Duskfield Capital",
+      "contact": {
+        "name": "Iris Moreau",
+        "title": "Principal"
+      },
+      "segment": "vc_fund",
+      "eligibility": "accredited_investor",
+      "jurisdiction": "US",
+      "canadian_permitted_client": false,
+      "is_clarity_plus": false,
+      "closed_volume_12m_usd": 180000,
+      "ticket_min_usd": 150000,
+      "ticket_max_usd": 500000,
+      "watchlist": [
+        "Scale AI"
+      ],
+      "crm_notes": "11/17/26 Iris: would look at Scale AI around $25-27, pref ok, $150-500k. \"27 is the top, could stretch a hair.\"\n11/17/26 Active, wants to close by Feb."
+    }
+  ]
+}

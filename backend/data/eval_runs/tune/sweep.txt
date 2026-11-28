@@ -1,0 +1,25 @@
+T-01: System One {'calls': 0, 'input_tokens': 0, 'output_tokens': 0, 'cost_usd': 0.0, 'seconds': 0.0, 'turns': 0}
+T-02: System One {'calls': 0, 'input_tokens': 0, 'output_tokens': 0, 'cost_usd': 0.0, 'seconds': 0.0, 'turns': 0}
+
+source           low   agree   needs-look (expected/size)   gate share (low-conf / large pool)   misses
+clef             0.40   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.50   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.55   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.62   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.70   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.75   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.80   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.85   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+clef             0.90   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+top_probability  0.40   58/60   0/0                        0/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: SF-ACC-005 needs_look->not_a_fit (67)
+top_probability  0.50   58/60   0/0                        0/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: SF-ACC-005 needs_look->not_a_fit (67)
+top_probability  0.55   58/60   0/0                        0/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: SF-ACC-005 needs_look->not_a_fit (67)
+top_probability  0.62   58/60   0/0                        0/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: SF-ACC-005 needs_look->not_a_fit (67)
+top_probability  0.70   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+top_probability  0.75   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+top_probability  0.80   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+top_probability  0.85   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+top_probability  0.90   59/60   1/1                        1/1                                  T-01: SF-ACC-004 not_a_fit->suggested (72); T-02: none
+
+Large pool per scenario at the current config:
+  T-02 SF-ACC-005 expected needs_look: issuer_interest: clef 0.63 / top 0.63 (True), structure_fit: clef 0.60 / top 0.85 (fits), share_type_fit: clef 0.64 / top 0.64 (True), price_fit: clef 0.30 / top 0.66 (no_price_stated)

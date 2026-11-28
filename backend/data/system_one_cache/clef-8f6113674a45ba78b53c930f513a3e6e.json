@@ -1,0 +1,57 @@
+{
+ "input_tokens": 760,
+ "latency_s": 0.64,
+ "model": "clef",
+ "request": {
+  "model": "clef",
+  "questions": {
+   "no_recommendation_or_advice": {
+    "instructions": "Does the draft avoid recommending the investment or giving investment advice? Yes if it only states facts about the sell indication. No if it says or implies the buyer should buy, calls it a good opportunity or deal, or urges action.",
+    "type": "noul"
+   },
+   "no_return_or_ipo_projection": {
+    "instructions": "Does the draft avoid projecting returns, gains, valuation growth or an IPO? Yes if it makes no such claim. No if it predicts or hints at upside, returns, a future valuation, or an IPO or listing.",
+    "type": "noul"
+   },
+   "seller_identity_not_revealed": {
+    "instructions": "Does the draft keep the seller anonymous? Yes if it names no seller, employee or fund that is selling and gives no detail that identifies them. No if it names or identifies the seller.",
+    "type": "noul"
+   },
+   "treated_as_non_binding": {
+    "instructions": "Does the draft present the sell indication as non-binding? Yes if it calls it an indication, indication of interest, or subject to confirmation, or makes no claim it is firm. No if it says the shares are reserved, committed, guaranteed, or the price is locked.",
+    "type": "noul"
+   }
+  },
+  "state": {
+   "body": "Hi Owen,\n\nWhen we spoke on 11/20/26 you said Stripe was \u201ctop priority\u201d and that vested options were fine.\n\nA seller on Clarity has placed this sell indication:\n- Issuer: Stripe\n- Quantity: 19,000 vested options\n- Price: US$42 per share\n- Structure: direct\n- Buyer funds a cashless exercise\n- Partial fills allowed, minimum US$100,000 each\n- Expiry: 2027-02-15\n\nThis is a non-binding indication of interest, and agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nReply if you would like details.\n\n[Rep name]",
+   "subject": "Stripe vested options: non-binding sell indication"
+  }
+ },
+ "response": {
+  "answers": {
+   "no_recommendation_or_advice": {
+    "noul": 0.9172,
+    "type": "noul"
+   },
+   "no_return_or_ipo_projection": {
+    "noul": 0.8879,
+    "type": "noul"
+   },
+   "seller_identity_not_revealed": {
+    "noul": 0.9365,
+    "type": "noul"
+   },
+   "treated_as_non_binding": {
+    "noul": 0.9379,
+    "type": "noul"
+   }
+  },
+  "model": "clef",
+  "usage": {
+   "input_tokens": 760,
+   "output_tokens": 0
+  }
+ },
+ "tag": "check_draft",
+ "usd": 0.00018240000000000002
+}

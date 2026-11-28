@@ -1,0 +1,68 @@
+T-01 stage one only: 29/30 agree; misses: ['SF-ACC-004 want not_a_fit got suggested (72)']
+T-02 stage one only: 30/30 agree; misses: []
+
+score_margin large_min_interest weights(high,medium,low) -> agree per scenario, read per scenario
+   0   0.2 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   0   0.2 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   0   0.2 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   0   0.2 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+   0   0.3 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   0   0.3 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   0   0.3 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   0   0.3 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+   0   0.5 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   0   0.5 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   0   0.5 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   0   0.5 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+   0  1.01 (0.9, 0.72, 0.55) -> T-01 30/30 read 5  T-02 30/30 read 6  | misses: 
+   0  1.01 (0.95, 0.8, 0.6) -> T-01 30/30 read 5  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   0  1.01 (0.85, 0.72, 0.5) -> T-01 30/30 read 5  T-02 30/30 read 6  | misses: 
+   0  1.01 (0.9, 0.75, 0.65) -> T-01 30/30 read 5  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+   5   0.2 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5   0.2 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   5   0.2 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5   0.2 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+   5   0.3 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5   0.3 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   5   0.3 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5   0.3 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+   5   0.5 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5   0.5 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   5   0.5 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5   0.5 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+   5  1.01 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5  1.01 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+   5  1.01 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+   5  1.01 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  10   0.2 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10   0.2 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  10   0.2 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10   0.2 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  10   0.3 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10   0.3 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  10   0.3 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10   0.3 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  10   0.5 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10   0.5 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  10   0.5 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10   0.5 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  10  1.01 (0.9, 0.72, 0.55) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10  1.01 (0.95, 0.8, 0.6) -> T-01 30/30 read 6  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  10  1.01 (0.85, 0.72, 0.5) -> T-01 30/30 read 6  T-02 30/30 read 6  | misses: 
+  10  1.01 (0.9, 0.75, 0.65) -> T-01 30/30 read 6  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  15   0.2 (0.9, 0.72, 0.55) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15   0.2 (0.95, 0.8, 0.6) -> T-01 30/30 read 8  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  15   0.2 (0.85, 0.72, 0.5) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15   0.2 (0.9, 0.75, 0.65) -> T-01 30/30 read 8  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  15   0.3 (0.9, 0.72, 0.55) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15   0.3 (0.95, 0.8, 0.6) -> T-01 30/30 read 8  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  15   0.3 (0.85, 0.72, 0.5) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15   0.3 (0.9, 0.75, 0.65) -> T-01 30/30 read 8  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  15   0.5 (0.9, 0.72, 0.55) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15   0.5 (0.95, 0.8, 0.6) -> T-01 30/30 read 8  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  15   0.5 (0.85, 0.72, 0.5) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15   0.5 (0.9, 0.75, 0.65) -> T-01 30/30 read 8  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)
+  15  1.01 (0.9, 0.72, 0.55) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15  1.01 (0.95, 0.8, 0.6) -> T-01 30/30 read 8  T-02 27/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (73); SF-ACC-029 want suggested got not_a_fit (84); SF-ACC-021 want suggested got not_a_fit (80)
+  15  1.01 (0.85, 0.72, 0.5) -> T-01 30/30 read 8  T-02 30/30 read 6  | misses: 
+  15  1.01 (0.9, 0.75, 0.65) -> T-01 30/30 read 8  T-02 29/30 read 6  | misses: SF-ACC-005 want needs_look got suggested (72)

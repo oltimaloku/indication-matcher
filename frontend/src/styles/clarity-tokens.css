@@ -1,0 +1,256 @@
+/*
+ * Clarity design tokens.
+ * Values were measured on clarity.com on 27 Nov 2026 (its `--ds-*` custom
+ * properties and computed styles). Sources for each value: frontend/DESIGN.md.
+ * Rule: components use these tokens through Tailwind utilities. No raw colours.
+ */
+
+:root {
+  /* ── Surfaces ─────────────────────────────────────────── */
+  --cl-ivory: #fffaf4; /* page canvas (body background) */
+  --cl-background: #fffdfa; /* app surface, cards, table cells */
+  --cl-parchment: #f5eee2; /* quiet band / background-dark */
+  --cl-platinum: #f0f0f0; /* hover wash for outline/secondary */
+  --cl-silver: #e3e3e3; /* muted fill, tag fill, segmented track */
+
+  /* ── Ink ──────────────────────────────────────────────── */
+  --cl-onyx: #282424; /* foreground, primary, inverse surface */
+  --cl-mid-black: #575757; /* muted text, primary hover */
+  --cl-nickel: #909090; /* inactive text, table row rules, input border */
+  --cl-zinc: #bababa; /* hairline border */
+
+  /* ── Feedback (bg / fg pairs) ─────────────────────────── */
+  --cl-destructive: #c3311d;
+  --cl-destructive-hover: #9a2513;
+  --cl-error-bg: #f7d5cf;
+  --cl-success-bg: #e4ffed;
+  --cl-success-fg: #09532e;
+  --cl-warning-bg: #fff7c5;
+  --cl-warning-fg: #856300;
+  --cl-info-bg: #dbf8ff;
+  --cl-info-fg: #295a65;
+
+  /* ── Brand accents (used sparingly, mostly as fills) ──── */
+  --cl-jade: #aaf0c0;
+  --cl-jade-dark: #0f9251; /* the one coloured number on a company page */
+  --cl-jade-bg: #09532e;
+  --cl-cobalt: #9ddfee;
+  --cl-cobalt-bg: #295a65;
+  --cl-gold: #ffe56f;
+  --cl-gold-bg: #856300;
+  --cl-copper: #f29a68;
+  --cl-copper-bg: #6b2c00;
+  --cl-chart-blue: #0ea8cc;
+  /* chart green ramp, light to dark (--ds-color-chart-green-1..4) */
+  --cl-chart-green-1: #aaf0c0;
+  --cl-chart-green-2: #85b394;
+  --cl-chart-green-3: #597863;
+  --cl-chart-green-4: #3b5142;
+  --cl-chart-green-5: #282424; /* --ds-color-chart-green-5 (onyx) */
+  /* price gradient: --ds-color-chart-price-start / -mid / -end */
+  --cl-chart-price-start: #026232;
+  --cl-chart-price-mid: #ffe56f;
+  --cl-chart-price-end: #f29a68;
+  /* brand dark / light steps (--ds-color-branded-*-dark, *-light) */
+  --cl-cobalt-dark: #5facbe;
+  --cl-gold-dark: #dbb300;
+  --cl-copper-dark: #a65416;
+  --cl-copper-light: #ffdbbf;
+  /* tag fills (--ds-color-tag-*); gray, red, blue, green, amber, orange and
+     teal reuse values above, purple is the only new one */
+  --cl-tag-purple: #ede9fe;
+
+  /* ── Focus ────────────────────────────────────────────── */
+  --cl-focus-outline: var(--cl-onyx); /* 2px solid, offset 2px */
+  --cl-focus-ring: #a3a3a380; /* 3px ring on inputs; 3px inset outline on sortable table headers */
+  --cl-destructive-focus-ring: #dc262633; /* --ds-color-destructive-focus-ring */
+  --cl-input: #909090; /* --ds-color-input: input border (= nickel) */
+  --cl-input-hover: #f0f0f0; /* --ds-color-input-hover: input and row hover wash (= platinum) */
+  --cl-scrim: #0003; /* --ds-color-scrim: modal backdrop */
+
+  /* ── Type families: Clarity's commercial faces named first ── */
+  --cl-font-sans: "Roobert", var(--font-manrope), ui-sans-serif, system-ui,
+    sans-serif;
+  --cl-font-mono: "Roobert SemiMono", var(--font-plex-mono), ui-monospace,
+    SFMono-Regular, Menlo, monospace;
+  --cl-font-serif: "Bureau Serif", var(--font-newsreader), ui-serif, Georgia,
+    serif;
+
+  /* ── Motion ───────────────────────────────────────────── */
+  --cl-cta-hover-grow: 4px; /* label padding grows this much per side on hover */
+  --cl-cta-duration: 744ms; /* CTA hover transition (duration-[744ms]) */
+  --cl-section-gap: 3.375rem; /* 54px: rule-to-heading and heading-to-rule */
+}
+
+@theme inline {
+  /* Only Clarity colours exist: Tailwind's default palette is removed. */
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --color-ivory: var(--cl-ivory);
+  --color-background: var(--cl-background);
+  --color-parchment: var(--cl-parchment);
+  --color-platinum: var(--cl-platinum);
+  --color-silver: var(--cl-silver);
+
+  --color-onyx: var(--cl-onyx);
+  --color-mid-black: var(--cl-mid-black);
+  --color-nickel: var(--cl-nickel);
+  --color-zinc: var(--cl-zinc);
+
+  /* semantic aliases (Clarity's own names) */
+  --color-foreground: var(--cl-onyx);
+  --color-muted-fg: var(--cl-mid-black);
+  --color-inactive: var(--cl-nickel);
+  --color-border: var(--cl-zinc);
+  --color-rule: var(--cl-nickel);
+  --color-muted: var(--cl-silver);
+  --color-primary: var(--cl-onyx);
+  --color-primary-fg: var(--cl-background);
+  --color-primary-hover: var(--cl-mid-black);
+  --color-inverse: var(--cl-onyx);
+  --color-inverse-fg: var(--cl-background);
+
+  --color-destructive: var(--cl-destructive);
+  --color-destructive-hover: var(--cl-destructive-hover);
+  --color-error: var(--cl-error-bg);
+  --color-error-fg: var(--cl-destructive);
+  --color-success: var(--cl-success-bg);
+  --color-success-fg: var(--cl-success-fg);
+  --color-warning: var(--cl-warning-bg);
+  --color-warning-fg: var(--cl-warning-fg);
+  --color-info: var(--cl-info-bg);
+  --color-info-fg: var(--cl-info-fg);
+
+  --color-jade: var(--cl-jade);
+  --color-jade-dark: var(--cl-jade-dark);
+  --color-jade-bg: var(--cl-jade-bg);
+  --color-cobalt: var(--cl-cobalt);
+  --color-cobalt-bg: var(--cl-cobalt-bg);
+  --color-gold: var(--cl-gold);
+  --color-gold-bg: var(--cl-gold-bg);
+  --color-copper: var(--cl-copper);
+  --color-copper-bg: var(--cl-copper-bg);
+  --color-chart-blue: var(--cl-chart-blue);
+  --color-chart-green-1: var(--cl-chart-green-1);
+  --color-chart-green-2: var(--cl-chart-green-2);
+  --color-chart-green-3: var(--cl-chart-green-3);
+  --color-chart-green-4: var(--cl-chart-green-4);
+  --color-chart-green-5: var(--cl-chart-green-5);
+  --color-chart-price-start: var(--cl-chart-price-start);
+  --color-chart-price-mid: var(--cl-chart-price-mid);
+  --color-chart-price-end: var(--cl-chart-price-end);
+  --color-cobalt-dark: var(--cl-cobalt-dark);
+  --color-gold-dark: var(--cl-gold-dark);
+  --color-copper-dark: var(--cl-copper-dark);
+  --color-copper-light: var(--cl-copper-light);
+  --color-tag-gray: var(--cl-silver);
+  --color-tag-red: var(--cl-error-bg);
+  --color-tag-blue: var(--cl-cobalt);
+  --color-tag-green: var(--cl-jade);
+  --color-tag-amber: var(--cl-gold);
+  --color-tag-orange: var(--cl-copper);
+  --color-tag-teal: var(--cl-info-bg);
+  --color-tag-purple: var(--cl-tag-purple);
+  --color-focus-ring: var(--cl-focus-ring);
+  --color-destructive-focus-ring: var(--cl-destructive-focus-ring);
+  --color-input: var(--cl-input);
+  --color-input-hover: var(--cl-input-hover);
+  --color-scrim: var(--cl-scrim);
+
+  --spacing-gutter: 1.25rem; /* --spacing-gutter and --spacing-margin, both 20px */
+  --spacing-margin: 1.25rem;
+  --spacing-section: var(--cl-section-gap);
+
+  /* Families */
+  --font-sans: var(--cl-font-sans);
+  --font-mono: var(--cl-font-mono);
+  --font-serif: var(--cl-font-serif);
+
+  /* Radii: Clarity is square. CTAs 0, controls 2px, tags 4px. */
+  --radius-*: initial;
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+
+  /* No drop shadows anywhere on clarity.com. */
+  --shadow-*: initial;
+  --shadow-none: none;
+
+  /* Type scale (Clarity's named tokens + measured app sizes) */
+  --text-display: 4.5625rem;
+  --text-display--line-height: 0.94;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 300;
+
+  --text-title: 4rem; /* company-page h1, 64px */
+  --text-title--line-height: 1.02;
+  --text-title--letter-spacing: -0.04em;
+  --text-title--font-weight: 400;
+
+  --text-h1: 2.8125rem;
+  --text-h1--line-height: 0.94;
+  --text-h1--letter-spacing: -0.04em;
+  --text-h1--font-weight: 300;
+
+  --text-h2: 2.5rem;
+  --text-h2--line-height: 1.06;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 400;
+
+  --text-h3: 1.75rem;
+  --text-h3--line-height: 1.1;
+  --text-h3--letter-spacing: -0.03em;
+  --text-h3--font-weight: 400;
+
+  --text-section: 1.5rem; /* "Lambda stock price", 24px semibold */
+  --text-section--line-height: 1.1;
+  --text-section--letter-spacing: -0.03em;
+  --text-section--font-weight: 600;
+
+  --text-kpi: 2.25rem; /* Clarity Price value, 36px medium */
+  --text-kpi--line-height: 1.25;
+  --text-kpi--letter-spacing: -0.28px;
+  --text-kpi--font-weight: 500;
+
+  --text-data: 1rem; /* table cells, 16px/24px medium */
+  --text-data--line-height: 1.5;
+  --text-data--letter-spacing: -0.0175em;
+  --text-data--font-weight: 500;
+
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.3;
+  --text-body--letter-spacing: -0.02em;
+  --text-body--font-weight: 400;
+
+  --text-eyebrow: 0.875rem;
+  --text-eyebrow--line-height: 1.1;
+  --text-eyebrow--letter-spacing: -0.02em;
+  --text-eyebrow--font-weight: 700;
+
+  --text-cta: 0.875rem;
+  --text-cta--line-height: 1.1;
+  --text-cta--letter-spacing: -0.02em;
+  --text-cta--font-weight: 500;
+
+  --text-label: 0.75rem; /* mono uppercase labels + table headers */
+  --text-label--line-height: 1.333;
+  --text-label--letter-spacing: -0.0233em;
+  --text-label--font-weight: 500;
+
+  --text-tag: 0.75rem;
+  --text-tag--line-height: 1.1;
+  --text-tag--letter-spacing: -0.02em;
+  --text-tag--font-weight: 600;
+
+  --text-fine-print: 0.75rem;
+  --text-fine-print--line-height: 1.5;
+  --text-fine-print--letter-spacing: -0.02em;
+  --text-fine-print--font-weight: 400;
+
+  /* Clarity's own spring, read from its --ease-cta-spring (a linear() curve) */
+  --ease-cta-spring: linear(0, 0.03, 0.1077, 0.2165, 0.342, 0.4728, 0.6001, 0.7175, 0.8208, 0.9077, 0.9776, 1.0307, 1.0684, 1.0925, 1.1051, 1.1084, 1.1047, 1.096, 1.084, 1.0703, 1.0561, 1.0424, 1.0297, 1.0187, 1.0094, 1.0019, 0.9963, 0.9923, 0.9898, 0.9885, 0.9882, 0.9887, 0.9897, 0.991, 0.9925, 0.994, 0.9955, 0.9969, 0.9981, 0.9991, 0.9998, 1.0004, 1.0009, 1.0011, 1.0012, 1.0013, 1.0012, 1.0011, 1.001, 1.0008, 1.0006);
+}

@@ -1,0 +1,218 @@
+{
+ "input_tokens": 2040,
+ "latency_s": 0.573,
+ "model": "clairic-flash",
+ "request": {
+  "fields": {
+   "expiry_date": {
+    "instructions": "The date the sell indication expires or must be completed by.",
+    "type": "date"
+   },
+   "issuer": {
+    "instructions": "The company whose shares are being sold, as written (e.g. 'Stripe').",
+    "type": "text"
+   },
+   "min_partial_usd": {
+    "instructions": "The smallest piece in US dollars the seller accepts per buyer, if stated.",
+    "type": "number"
+   },
+   "needs_cashless_exercise": {
+    "instructions": "True if the seller needs the buyer to fund the option exercise (cashless exercise).",
+    "type": "boolean"
+   },
+   "partial_fill_allowed": {
+    "instructions": "True if the seller accepts selling to several buyers in pieces (partial fills, splits). False if all to one buyer.",
+    "type": "boolean"
+   },
+   "pps": {
+    "instructions": "The asking price per share in US dollars.",
+    "type": "number"
+   },
+   "quantity": {
+    "instructions": "The number of shares, options or units being sold.",
+    "type": "number"
+   },
+   "share_type": {
+    "enum": [
+     "common",
+     "preferred",
+     "vested_options",
+     "rsu"
+    ],
+    "instructions": "What is being sold: common shares, preferred shares, vested stock options, or RSUs.",
+    "type": "enum"
+   },
+   "transaction_type": {
+    "enum": [
+     "direct",
+     "fund"
+    ],
+    "instructions": "direct if the shares themselves transfer to the buyer; fund if the buyer gets an interest in a fund or SPV that holds them.",
+    "type": "enum"
+   }
+  },
+  "model": "clairic-flash",
+  "reference_date": "2026-11-27",
+  "state": "Selling 19,000 vested Stripe options, asking $42 per share (synthetic). I can't cover the exercise cost and taxes myself, so I need the buyer to fund a cashless exercise. Partial fills are ok, minimum $100,000 each. Open until 2027-02-15."
+ },
+ "response": {
+  "answers": {
+   "expiry_date": {
+    "confidence": 0.9547552742362793,
+    "guess": "2027-02-15",
+    "p_null": 0.014772542752325535,
+    "type": "date",
+    "value": "2027-02-15"
+   },
+   "issuer": {
+    "complete": true,
+    "confidence": 0.971581209323089,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "grounding_method": "literal_source",
+    "log_probability": -0.028830421972088516,
+    "p_null": 0.02290349195814396,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "\"Stripe\"",
+    "span": [
+     22,
+     28
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 4,
+    "type": "text",
+    "valid": true,
+    "value": "Stripe"
+   },
+   "min_partial_usd": {
+    "complete": true,
+    "confidence": 0.9856331144955622,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.014471088456048165,
+    "p_null": 0.006254271884590258,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "100000",
+    "span": [
+     201,
+     209
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 7,
+    "type": "number",
+    "valid": true,
+    "value": 100000
+   },
+   "needs_cashless_exercise": {
+    "complete": true,
+    "confidence": 0.9936223497671506,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.0063980743288993835,
+    "p_null": 0.0011634120127473732,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "true",
+    "span": null,
+    "tokens": 2,
+    "type": "boolean",
+    "valid": true,
+    "value": true
+   },
+   "partial_fill_allowed": {
+    "complete": true,
+    "confidence": 0.9973316060007974,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.0026719605084508657,
+    "p_null": 0.00048679269874422464,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "true",
+    "span": null,
+    "tokens": 2,
+    "type": "boolean",
+    "valid": true,
+    "value": true
+   },
+   "pps": {
+    "complete": true,
+    "confidence": 0.9963178977058926,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.0036888979193463456,
+    "p_null": 0.0024702978755162617,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "42",
+    "span": [
+     45,
+     48
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 3,
+    "type": "number",
+    "valid": true,
+    "value": 42
+   },
+   "quantity": {
+    "complete": true,
+    "confidence": 0.9966167200902776,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.003389016143039214,
+    "p_null": 0.0008038723881550735,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "19000",
+    "span": [
+     8,
+     14
+    ],
+    "span_method": "unique_literal_match",
+    "tokens": 6,
+    "type": "number",
+    "valid": true,
+    "value": 19000
+   },
+   "share_type": {
+    "complete": true,
+    "confidence": 0.9996873979120031,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.00031265095821453315,
+    "p_null": 0.0002611902975925828,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "\"vested_options\"",
+    "span": null,
+    "tokens": 6,
+    "type": "enum",
+    "valid": true,
+    "value": "vested_options"
+   },
+   "transaction_type": {
+    "complete": true,
+    "confidence": 0.8559504763676158,
+    "confidence_method": "ar_sequence_probability",
+    "decoder": "parallel-ar-json-scalar-v1",
+    "log_probability": -0.15554275922477245,
+    "p_null": 0.003560487113046892,
+    "p_null_method": "ar_first_token_null_probability",
+    "raw": "\"direct\"",
+    "span": null,
+    "tokens": 4,
+    "type": "enum",
+    "valid": true,
+    "value": "direct"
+   }
+  },
+  "model": "clairic-flash",
+  "truncated": false,
+  "usage": {
+   "image_tokens": 0,
+   "input_tokens": 2040,
+   "output_tokens": 34,
+   "passes": 7,
+   "schema_tokens": 1356,
+   "state_tokens": 76
+  }
+ },
+ "tag": "read_indication",
+ "usd": 0.00020400000000000003
+}

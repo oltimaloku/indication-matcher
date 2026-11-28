@@ -1,0 +1,5504 @@
+{
+ "meta": {
+  "client": null,
+  "buyer": {
+   "account_id": "SF-ACC-001",
+   "account_name": "Halvard Peak Partners"
+  },
+  "direction": "buyer",
+  "mode": "interactive",
+  "recorded_at": "2026-11-28T20:46:14.013Z",
+  "models": {
+   "system_one": {
+    "reader": "clairic-flash",
+    "judge": "clef-flash",
+    "checker": "clef",
+    "mode": "live"
+   },
+   "system_two": "claude-sonnet-5-5"
+  },
+  "scenario_id": null,
+  "run_id": "run-f274d0a7d4",
+  "git_head": "9fb71673de6c25a5da1ba78a59e67fea756f4039",
+  "synthetic": true,
+  "fallbacks": []
+ },
+ "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+ "steps": [
+  {
+   "t": 2.982,
+   "status": "judging",
+   "state": {
+    "run_id": "run-f274d0a7d4",
+    "scenario_id": null,
+    "message": null,
+    "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+    "mode": "interactive",
+    "client": null,
+    "assumptions": [],
+    "agent_readings": [],
+    "doubts_settled": false,
+    "status": "judging",
+    "error": null,
+    "created_at": "2026-11-28T20:45:22.652Z",
+    "modes": {
+     "system_one": "live",
+     "system_two": "agent"
+    },
+    "indication": null,
+    "buyers": [],
+    "questions": [],
+    "drafts": {},
+    "summary": null,
+    "usage": {
+     "system_one": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "seconds": 0.0,
+      "turns": 0
+     },
+     "system_two": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "seconds": 0.0,
+      "turns": 0
+     }
+    },
+    "notes": [],
+    "direction": "buyer",
+    "messages": [],
+    "what_ifs": [],
+    "rep_facts": [
+     {
+      "id": "F-1",
+      "account_id": "SF-ACC-001",
+      "account_name": "Halvard Peak Partners",
+      "text": "Halvard Peak Partners just told me they have $2M to put into AI names.",
+      "rep": null,
+      "at": "2026-11-28T20:45:24.927Z",
+      "message_id": "opening"
+     }
+    ],
+    "outcomes": [],
+    "reopened": 0,
+    "updated_at": "2026-11-28T20:45:25.634Z",
+    "failure": null,
+    "buyer": {
+     "account_id": "SF-ACC-001",
+     "account_name": "Halvard Peak Partners",
+     "contact": {
+      "name": "Ines Calder",
+      "title": "Partner"
+     },
+     "segment": "secondary_fund",
+     "eligibility": "qualified_purchaser",
+     "jurisdiction": "US",
+     "canadian_permitted_client": false,
+     "is_clarity_plus": true,
+     "closed_volume_12m_usd": 4200000.0,
+     "ticket_min_usd": 250000.0,
+     "ticket_max_usd": 1500000.0,
+     "watchlist": [
+      "OpenAI",
+      "Anthropic",
+      "Databricks"
+     ],
+     "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now.",
+     "rep_notes": [],
+     "synthetic": true
+    },
+    "indications": []
+   }
+  },
+  {
+   "t": 18.964,
+   "status": "ruling",
+   "state": {
+    "run_id": "run-f274d0a7d4",
+    "scenario_id": null,
+    "message": null,
+    "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+    "mode": "interactive",
+    "client": null,
+    "assumptions": [],
+    "agent_readings": [],
+    "doubts_settled": false,
+    "status": "ruling",
+    "error": null,
+    "created_at": "2026-11-28T20:45:22.652Z",
+    "modes": {
+     "system_one": "live",
+     "system_two": "agent"
+    },
+    "indication": null,
+    "buyers": [],
+    "questions": [],
+    "drafts": {},
+    "summary": null,
+    "usage": {
+     "system_one": {
+      "calls": 8,
+      "input_tokens": 12075,
+      "output_tokens": 0,
+      "cost_usd": 0.0005,
+      "seconds": 1.8,
+      "turns": 0
+     },
+     "system_two": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "seconds": 0.0,
+      "turns": 0
+     },
+     "reader": {
+      "calls": 1,
+      "input_tokens": 6417,
+      "output_tokens": 2028,
+      "cost_usd": 0.0459,
+      "seconds": 14.2,
+      "turns": 1
+     }
+    },
+    "notes": [],
+    "direction": "buyer",
+    "messages": [],
+    "what_ifs": [],
+    "rep_facts": [
+     {
+      "id": "F-1",
+      "account_id": "SF-ACC-001",
+      "account_name": "Halvard Peak Partners",
+      "text": "Halvard Peak Partners just told me they have $2M to put into AI names.",
+      "rep": null,
+      "at": "2026-11-28T20:45:24.927Z",
+      "message_id": "opening"
+     }
+    ],
+    "outcomes": [],
+    "reopened": 0,
+    "updated_at": "2026-11-28T20:45:41.616Z",
+    "failure": null,
+    "reader_reads": [
+     {
+      "where": "buyer run",
+      "at": "2026-11-28T20:45:41.616Z",
+      "read": 3,
+      "of": 8,
+      "answers_used": 17,
+      "answers_dropped": 0,
+      "changed": [
+       {
+        "key": "SI-SC-04",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "no_price_stated",
+        "to": "borderline",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common"
+       },
+       {
+        "key": "SI-SC-01",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "borderline",
+        "to": "in_range",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps"
+       }
+      ],
+      "usage": {
+       "calls": 1,
+       "turns": 1,
+       "input_tokens": 6417,
+       "output_tokens": 2028,
+       "cost_usd": 0.0459,
+       "seconds": 14.18
+      }
+     }
+    ],
+    "buyer": {
+     "account_id": "SF-ACC-001",
+     "account_name": "Halvard Peak Partners",
+     "contact": {
+      "name": "Ines Calder",
+      "title": "Partner"
+     },
+     "segment": "secondary_fund",
+     "eligibility": "qualified_purchaser",
+     "jurisdiction": "US",
+     "canadian_permitted_client": false,
+     "is_clarity_plus": true,
+     "closed_volume_12m_usd": 4200000.0,
+     "ticket_min_usd": 250000.0,
+     "ticket_max_usd": 1500000.0,
+     "watchlist": [
+      "OpenAI",
+      "Anthropic",
+      "Databricks"
+     ],
+     "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now.",
+     "rep_notes": [],
+     "synthetic": true
+    },
+    "indications": []
+   }
+  },
+  {
+   "t": 24.295,
+   "status": "asking",
+   "state": {
+    "run_id": "run-f274d0a7d4",
+    "scenario_id": null,
+    "message": null,
+    "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+    "mode": "interactive",
+    "client": null,
+    "assumptions": [],
+    "agent_readings": [],
+    "doubts_settled": false,
+    "status": "asking",
+    "error": null,
+    "created_at": "2026-11-28T20:45:22.652Z",
+    "modes": {
+     "system_one": "live",
+     "system_two": "agent"
+    },
+    "indication": null,
+    "buyers": [],
+    "questions": [
+     {
+      "id": "Q-SI-SC-03-share_type_fit",
+      "account_id": "SI-SC-03",
+      "text": "Will Halvard Peak take Anthropic preferred (US$210, via Clarity fund)? Their notes accept fund units for AI names but don't say anything about preferred shares.",
+      "quote": "10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.",
+      "changes": "Now suggested, share type fit confidence 0.68. Will take this share type: suggested (score 82); Will not: not a fit (score 74)",
+      "options": [
+       "Will take this share type",
+       "Will not"
+      ],
+      "answer": null,
+      "asked_by": "agent",
+      "mapped_to": null,
+      "kind": "buyer",
+      "outcomes": null,
+      "indication_id": "SI-SC-03"
+     }
+    ],
+    "drafts": {},
+    "summary": null,
+    "usage": {
+     "system_one": {
+      "calls": 8,
+      "input_tokens": 12075,
+      "output_tokens": 0,
+      "cost_usd": 0.0005,
+      "seconds": 1.8,
+      "turns": 0
+     },
+     "system_two": {
+      "calls": 1,
+      "input_tokens": 57842,
+      "output_tokens": 828,
+      "cost_usd": 0.0361,
+      "seconds": 24.3,
+      "turns": 5
+     },
+     "reader": {
+      "calls": 1,
+      "input_tokens": 6417,
+      "output_tokens": 2028,
+      "cost_usd": 0.0459,
+      "seconds": 14.2,
+      "turns": 1
+     }
+    },
+    "notes": [],
+    "direction": "buyer",
+    "messages": [],
+    "what_ifs": [],
+    "rep_facts": [
+     {
+      "id": "F-1",
+      "account_id": "SF-ACC-001",
+      "account_name": "Halvard Peak Partners",
+      "text": "Halvard Peak Partners just told me they have $2M to put into AI names.",
+      "rep": null,
+      "at": "2026-11-28T20:45:24.927Z",
+      "message_id": "opening"
+     }
+    ],
+    "outcomes": [],
+    "reopened": 0,
+    "updated_at": "2026-11-28T20:45:46.947Z",
+    "failure": null,
+    "reader_reads": [
+     {
+      "where": "buyer run",
+      "at": "2026-11-28T20:45:41.616Z",
+      "read": 3,
+      "of": 8,
+      "answers_used": 17,
+      "answers_dropped": 0,
+      "changed": [
+       {
+        "key": "SI-SC-04",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "no_price_stated",
+        "to": "borderline",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common"
+       },
+       {
+        "key": "SI-SC-01",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "borderline",
+        "to": "in_range",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps"
+       }
+      ],
+      "usage": {
+       "calls": 1,
+       "turns": 1,
+       "input_tokens": 6417,
+       "output_tokens": 2028,
+       "cost_usd": 0.0459,
+       "seconds": 14.18
+      }
+     }
+    ],
+    "buyer": {
+     "account_id": "SF-ACC-001",
+     "account_name": "Halvard Peak Partners",
+     "contact": {
+      "name": "Ines Calder",
+      "title": "Partner"
+     },
+     "segment": "secondary_fund",
+     "eligibility": "qualified_purchaser",
+     "jurisdiction": "US",
+     "canadian_permitted_client": false,
+     "is_clarity_plus": true,
+     "closed_volume_12m_usd": 4200000.0,
+     "ticket_min_usd": 250000.0,
+     "ticket_max_usd": 1500000.0,
+     "watchlist": [
+      "OpenAI",
+      "Anthropic",
+      "Databricks"
+     ],
+     "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now.",
+     "rep_notes": [],
+     "synthetic": true
+    },
+    "indications": [
+     {
+      "indication_id": "SI-SC-01",
+      "issuer": "OpenAI",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 310.0,
+      "quantity": 5000,
+      "total_value_usd": 1550000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Still building AI sleeve. OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.047755,
+         "unknown": 0.052245
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "in_range",
+        "probabilities": {
+         "in_range": 0.9,
+         "borderline": 0.066151,
+         "out_of_range": 0.016905,
+         "no_price_stated": 0.016944
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "sizing $500k-1.5M.",
+        "top_probability": 0.9
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.061318,
+         "1": 0.04063,
+         "2": 0.108161,
+         "4": 0.069891
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Still building AI sleeve.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 88.65,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.67,
+       "price_fit": 18.82,
+       "share_type_fit": 7.2,
+       "ticket_fit": 7.2,
+       "readiness": 8.76,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 89 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1299830.0,
+      "rejudged_at": null,
+      "rank": 1
+     },
+     {
+      "indication_id": "SI-SC-03",
+      "issuer": "Anthropic",
+      "share_type": "preferred",
+      "transaction_type": "fund",
+      "pps": 210.0,
+      "quantity": 10500,
+      "total_value_usd": 2205000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-20",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.04644,
+         "unknown": 0.05356
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "\"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6815,
+         "no": 0.3185
+        },
+        "confidence": 0.6815,
+        "top_probability": 0.6815
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "no_price_stated": 0.9,
+         "in_range": 0.035215,
+         "borderline": 0.037298,
+         "out_of_range": 0.027487
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "not stated",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.065071,
+         "1": 0.030064,
+         "2": 0.147617,
+         "4": 0.037249
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 79.19,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.68,
+       "price_fit": 12.74,
+       "share_type_fit": 5.45,
+       "ticket_fit": 5.76,
+       "readiness": 8.56,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 79 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1499820.0,
+      "rejudged_at": null,
+      "rank": 2
+     },
+     {
+      "indication_id": "SI-SC-04",
+      "issuer": "Databricks",
+      "share_type": "rsu",
+      "transaction_type": "direct",
+      "pps": 95.0,
+      "quantity": 4400,
+      "total_value_usd": 418000.0,
+      "partial_fill_allowed": false,
+      "min_partial_usd": null,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.72
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.72,
+         "mismatch": 0.122927,
+         "unknown": 0.157073
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.72
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "borderline",
+        "probabilities": {
+         "borderline": 0.72,
+         "in_range": 0.017882,
+         "out_of_range": 0.022405,
+         "no_price_stated": 0.239713
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common",
+        "top_probability": 0.72
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.054938,
+         "1": 0.053168,
+         "2": 0.137345,
+         "4": 0.03455
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 70.41,
+      "score_parts": {
+       "issuer_interest": 21.6,
+       "structure_fit": 14.37,
+       "price_fit": 9.95,
+       "share_type_fit": 7.2,
+       "ticket_fit": 5.76,
+       "readiness": 8.53,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 70 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 418000.0,
+      "rejudged_at": null,
+      "rank": 3
+     },
+     {
+      "indication_id": "SI-T-01",
+      "issuer": "Lambda",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 38.0,
+      "quantity": 20000,
+      "total_value_usd": 760000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0891,
+         "no": 0.9109
+        },
+        "confidence": 0.9109,
+        "top_probability": 0.9109
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8409,
+         "mismatch": 0.0641,
+         "unknown": 0.095
+        },
+        "confidence": 0.5804,
+        "top_probability": 0.8409
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8508,
+         "no": 0.1492
+        },
+        "confidence": 0.8508,
+        "top_probability": 0.8508
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0593,
+         "borderline": 0.0781,
+         "out_of_range": 0.0473,
+         "no_price_stated": 0.8153
+        },
+        "confidence": 0.5688,
+        "top_probability": 0.8153
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8197,
+         "no": 0.1803
+        },
+        "confidence": 0.8197,
+        "top_probability": 0.8197
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1268,
+         "1": 0.0881,
+         "2": 0.3204,
+         "3": 0.3837,
+         "4": 0.081
+        },
+        "confidence": 0.1004,
+        "top_probability": 0.3837
+       }
+      },
+      "score": 54.68,
+      "score_parts": {
+       "issuer_interest": 2.67,
+       "structure_fit": 15.99,
+       "price_fit": 12.49,
+       "share_type_fit": 6.81,
+       "ticket_fit": 6.56,
+       "readiness": 7.16,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-05",
+      "issuer": "Anduril",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 48.0,
+      "quantity": 25000,
+      "total_value_usd": 1200000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 200000.0,
+      "expiry_date": "2027-01-10",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0861,
+         "no": 0.9139
+        },
+        "confidence": 0.9139,
+        "top_probability": 0.9139
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8267,
+         "mismatch": 0.0729,
+         "unknown": 0.1004
+        },
+        "confidence": 0.5482,
+        "top_probability": 0.8267
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8577,
+         "no": 0.1423
+        },
+        "confidence": 0.8577,
+        "top_probability": 0.8577
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0629,
+         "borderline": 0.0697,
+         "out_of_range": 0.065,
+         "no_price_stated": 0.8024
+        },
+        "confidence": 0.5425,
+        "top_probability": 0.8024
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8821,
+         "no": 0.1179
+        },
+        "confidence": 0.8821,
+        "top_probability": 0.8821
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1356,
+         "1": 0.1367,
+         "2": 0.3247,
+         "3": 0.3078,
+         "4": 0.0952
+        },
+        "confidence": 0.0578,
+        "top_probability": 0.3247
+       }
+      },
+      "score": 54.39,
+      "score_parts": {
+       "issuer_interest": 2.58,
+       "structure_fit": 15.78,
+       "price_fit": 12.32,
+       "share_type_fit": 6.86,
+       "ticket_fit": 7.06,
+       "readiness": 6.79,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-06",
+      "issuer": "Scale AI",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 27.0,
+      "quantity": 33300,
+      "total_value_usd": 899100.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-02-01",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.122,
+         "no": 0.878
+        },
+        "confidence": 0.878,
+        "top_probability": 0.878
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8548,
+         "mismatch": 0.0635,
+         "unknown": 0.0817
+        },
+        "confidence": 0.6121,
+        "top_probability": 0.8548
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6596,
+         "no": 0.3404
+        },
+        "confidence": 0.6596,
+        "top_probability": 0.6596
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0469,
+         "borderline": 0.053,
+         "out_of_range": 0.0511,
+         "no_price_stated": 0.849
+        },
+        "confidence": 0.6379,
+        "top_probability": 0.849
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.7918,
+         "no": 0.2082
+        },
+        "confidence": 0.7918,
+        "top_probability": 0.7918
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1293,
+         "1": 0.1824,
+         "2": 0.3329,
+         "3": 0.2792,
+         "4": 0.0762
+        },
+        "confidence": 0.0557,
+        "top_probability": 0.3329
+       }
+      },
+      "score": 53.31,
+      "score_parts": {
+       "issuer_interest": 3.66,
+       "structure_fit": 16.12,
+       "price_fit": 12.45,
+       "share_type_fit": 5.28,
+       "ticket_fit": 6.33,
+       "readiness": 6.47,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.88)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-T-02",
+      "issuer": "Kraken",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 55.0,
+      "quantity": 9000,
+      "total_value_usd": 495000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 50000.0,
+      "expiry_date": "2027-02-28",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0645,
+         "no": 0.9355
+        },
+        "confidence": 0.9355,
+        "top_probability": 0.9355
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8091,
+         "mismatch": 0.0876,
+         "unknown": 0.1033
+        },
+        "confidence": 0.5094,
+        "top_probability": 0.8091
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6056,
+         "no": 0.3944
+        },
+        "confidence": 0.6056,
+        "top_probability": 0.6056
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.058,
+         "borderline": 0.0657,
+         "out_of_range": 0.0519,
+         "no_price_stated": 0.8244
+        },
+        "confidence": 0.5866,
+        "top_probability": 0.8244
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8627,
+         "no": 0.1373
+        },
+        "confidence": 0.8627,
+        "top_probability": 0.8627
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1262,
+         "1": 0.1232,
+         "2": 0.307,
+         "3": 0.3492,
+         "4": 0.0944
+        },
+        "confidence": 0.0703,
+        "top_probability": 0.3492
+       }
+      },
+      "score": 51.67,
+      "score_parts": {
+       "issuer_interest": 1.94,
+       "structure_fit": 15.49,
+       "price_fit": 12.47,
+       "share_type_fit": 4.84,
+       "ticket_fit": 6.9,
+       "readiness": 7.03,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.94)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-02",
+      "issuer": "Stripe",
+      "share_type": "vested_options",
+      "transaction_type": "direct",
+      "pps": 42.0,
+      "quantity": 19000,
+      "total_value_usd": 798000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 100000.0,
+      "expiry_date": "2027-02-15",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0463,
+         "no": 0.9537
+        },
+        "confidence": 0.9537,
+        "top_probability": 0.9537
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.7179,
+         "mismatch": 0.1414,
+         "unknown": 0.1407
+        },
+        "confidence": 0.3328,
+        "top_probability": 0.7179
+       },
+       "share_type_fit": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.1911,
+         "no": 0.8089
+        },
+        "confidence": 0.8089,
+        "top_probability": 0.8089
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0513,
+         "borderline": 0.0612,
+         "out_of_range": 0.0492,
+         "no_price_stated": 0.8383
+        },
+        "confidence": 0.6155,
+        "top_probability": 0.8383
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.807,
+         "no": 0.193
+        },
+        "confidence": 0.807,
+        "top_probability": 0.807
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1818,
+         "1": 0.113,
+         "2": 0.4656,
+         "3": 0.1729,
+         "4": 0.0667
+        },
+        "confidence": 0.1212,
+        "top_probability": 0.4656
+       }
+      },
+      "score": 44.99,
+      "score_parts": {
+       "issuer_interest": 1.39,
+       "structure_fit": 14.19,
+       "price_fit": 12.47,
+       "share_type_fit": 1.53,
+       "ticket_fit": 6.46,
+       "readiness": 5.95,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "Will not take this share type (model probability 0.81)",
+       "No interest in this issuer (model probability 0.95)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     }
+    ]
+   }
+  },
+  {
+   "t": 25.667,
+   "status": "ruling",
+   "state": {
+    "run_id": "run-f274d0a7d4",
+    "scenario_id": null,
+    "message": null,
+    "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+    "mode": "interactive",
+    "client": null,
+    "assumptions": [],
+    "agent_readings": [],
+    "doubts_settled": false,
+    "status": "ruling",
+    "error": null,
+    "created_at": "2026-11-28T20:45:22.652Z",
+    "modes": {
+     "system_one": "live",
+     "system_two": "agent"
+    },
+    "indication": null,
+    "buyers": [],
+    "questions": [
+     {
+      "id": "Q-SI-SC-03-share_type_fit",
+      "account_id": "SI-SC-03",
+      "text": "Will Halvard Peak take Anthropic preferred (US$210, via Clarity fund)? Their notes accept fund units for AI names but don't say anything about preferred shares.",
+      "quote": "10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.",
+      "changes": "Now suggested, share type fit confidence 0.68. Will take this share type: suggested (score 82); Will not: not a fit (score 74)",
+      "options": [
+       "Will take this share type",
+       "Will not"
+      ],
+      "answer": "Will take this share type",
+      "asked_by": "agent",
+      "mapped_to": "Will take this share type",
+      "kind": "buyer",
+      "outcomes": null,
+      "indication_id": "SI-SC-03"
+     }
+    ],
+    "drafts": {},
+    "summary": null,
+    "usage": {
+     "system_one": {
+      "calls": 8,
+      "input_tokens": 12075,
+      "output_tokens": 0,
+      "cost_usd": 0.0005,
+      "seconds": 1.8,
+      "turns": 0
+     },
+     "system_two": {
+      "calls": 1,
+      "input_tokens": 57842,
+      "output_tokens": 828,
+      "cost_usd": 0.0361,
+      "seconds": 24.3,
+      "turns": 5
+     },
+     "reader": {
+      "calls": 1,
+      "input_tokens": 6417,
+      "output_tokens": 2028,
+      "cost_usd": 0.0459,
+      "seconds": 14.2,
+      "turns": 1
+     }
+    },
+    "notes": [],
+    "direction": "buyer",
+    "messages": [],
+    "what_ifs": [],
+    "rep_facts": [
+     {
+      "id": "F-1",
+      "account_id": "SF-ACC-001",
+      "account_name": "Halvard Peak Partners",
+      "text": "Halvard Peak Partners just told me they have $2M to put into AI names.",
+      "rep": null,
+      "at": "2026-11-28T20:45:24.927Z",
+      "message_id": "opening"
+     }
+    ],
+    "outcomes": [],
+    "reopened": 0,
+    "updated_at": "2026-11-28T20:45:48.319Z",
+    "failure": null,
+    "reader_reads": [
+     {
+      "where": "buyer run",
+      "at": "2026-11-28T20:45:41.616Z",
+      "read": 3,
+      "of": 8,
+      "answers_used": 17,
+      "answers_dropped": 0,
+      "changed": [
+       {
+        "key": "SI-SC-04",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "no_price_stated",
+        "to": "borderline",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common"
+       },
+       {
+        "key": "SI-SC-01",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "borderline",
+        "to": "in_range",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps"
+       }
+      ],
+      "usage": {
+       "calls": 1,
+       "turns": 1,
+       "input_tokens": 6417,
+       "output_tokens": 2028,
+       "cost_usd": 0.0459,
+       "seconds": 14.18
+      }
+     }
+    ],
+    "buyer": {
+     "account_id": "SF-ACC-001",
+     "account_name": "Halvard Peak Partners",
+     "contact": {
+      "name": "Ines Calder",
+      "title": "Partner"
+     },
+     "segment": "secondary_fund",
+     "eligibility": "qualified_purchaser",
+     "jurisdiction": "US",
+     "canadian_permitted_client": false,
+     "is_clarity_plus": true,
+     "closed_volume_12m_usd": 4200000.0,
+     "ticket_min_usd": 250000.0,
+     "ticket_max_usd": 1500000.0,
+     "watchlist": [
+      "OpenAI",
+      "Anthropic",
+      "Databricks"
+     ],
+     "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now.",
+     "rep_notes": [],
+     "synthetic": true
+    },
+    "indications": [
+     {
+      "indication_id": "SI-SC-01",
+      "issuer": "OpenAI",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 310.0,
+      "quantity": 5000,
+      "total_value_usd": 1550000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Still building AI sleeve. OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.047755,
+         "unknown": 0.052245
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "in_range",
+        "probabilities": {
+         "in_range": 0.9,
+         "borderline": 0.066151,
+         "out_of_range": 0.016905,
+         "no_price_stated": 0.016944
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "sizing $500k-1.5M.",
+        "top_probability": 0.9
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.061318,
+         "1": 0.04063,
+         "2": 0.108161,
+         "4": 0.069891
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Still building AI sleeve.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 88.65,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.67,
+       "price_fit": 18.82,
+       "share_type_fit": 7.2,
+       "ticket_fit": 7.2,
+       "readiness": 8.76,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 89 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1299830.0,
+      "rejudged_at": null,
+      "rank": 1
+     },
+     {
+      "indication_id": "SI-SC-03",
+      "issuer": "Anthropic",
+      "share_type": "preferred",
+      "transaction_type": "fund",
+      "pps": 210.0,
+      "quantity": 10500,
+      "total_value_usd": 2205000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-20",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.04644,
+         "unknown": 0.05356
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "\"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6815,
+         "no": 0.3185
+        },
+        "confidence": 0.6815,
+        "top_probability": 0.6815
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "no_price_stated": 0.9,
+         "in_range": 0.035215,
+         "borderline": 0.037298,
+         "out_of_range": 0.027487
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "not stated",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.065071,
+         "1": 0.030064,
+         "2": 0.147617,
+         "4": 0.037249
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 79.19,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.68,
+       "price_fit": 12.74,
+       "share_type_fit": 5.45,
+       "ticket_fit": 5.76,
+       "readiness": 8.56,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 79 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1499820.0,
+      "rejudged_at": null,
+      "rank": 2
+     },
+     {
+      "indication_id": "SI-SC-04",
+      "issuer": "Databricks",
+      "share_type": "rsu",
+      "transaction_type": "direct",
+      "pps": 95.0,
+      "quantity": 4400,
+      "total_value_usd": 418000.0,
+      "partial_fill_allowed": false,
+      "min_partial_usd": null,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.72
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.72,
+         "mismatch": 0.122927,
+         "unknown": 0.157073
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.72
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "borderline",
+        "probabilities": {
+         "borderline": 0.72,
+         "in_range": 0.017882,
+         "out_of_range": 0.022405,
+         "no_price_stated": 0.239713
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common",
+        "top_probability": 0.72
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.054938,
+         "1": 0.053168,
+         "2": 0.137345,
+         "4": 0.03455
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 70.41,
+      "score_parts": {
+       "issuer_interest": 21.6,
+       "structure_fit": 14.37,
+       "price_fit": 9.95,
+       "share_type_fit": 7.2,
+       "ticket_fit": 5.76,
+       "readiness": 8.53,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 70 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 418000.0,
+      "rejudged_at": null,
+      "rank": 3
+     },
+     {
+      "indication_id": "SI-T-01",
+      "issuer": "Lambda",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 38.0,
+      "quantity": 20000,
+      "total_value_usd": 760000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0891,
+         "no": 0.9109
+        },
+        "confidence": 0.9109,
+        "top_probability": 0.9109
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8409,
+         "mismatch": 0.0641,
+         "unknown": 0.095
+        },
+        "confidence": 0.5804,
+        "top_probability": 0.8409
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8508,
+         "no": 0.1492
+        },
+        "confidence": 0.8508,
+        "top_probability": 0.8508
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0593,
+         "borderline": 0.0781,
+         "out_of_range": 0.0473,
+         "no_price_stated": 0.8153
+        },
+        "confidence": 0.5688,
+        "top_probability": 0.8153
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8197,
+         "no": 0.1803
+        },
+        "confidence": 0.8197,
+        "top_probability": 0.8197
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1268,
+         "1": 0.0881,
+         "2": 0.3204,
+         "3": 0.3837,
+         "4": 0.081
+        },
+        "confidence": 0.1004,
+        "top_probability": 0.3837
+       }
+      },
+      "score": 54.68,
+      "score_parts": {
+       "issuer_interest": 2.67,
+       "structure_fit": 15.99,
+       "price_fit": 12.49,
+       "share_type_fit": 6.81,
+       "ticket_fit": 6.56,
+       "readiness": 7.16,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-05",
+      "issuer": "Anduril",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 48.0,
+      "quantity": 25000,
+      "total_value_usd": 1200000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 200000.0,
+      "expiry_date": "2027-01-10",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0861,
+         "no": 0.9139
+        },
+        "confidence": 0.9139,
+        "top_probability": 0.9139
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8267,
+         "mismatch": 0.0729,
+         "unknown": 0.1004
+        },
+        "confidence": 0.5482,
+        "top_probability": 0.8267
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8577,
+         "no": 0.1423
+        },
+        "confidence": 0.8577,
+        "top_probability": 0.8577
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0629,
+         "borderline": 0.0697,
+         "out_of_range": 0.065,
+         "no_price_stated": 0.8024
+        },
+        "confidence": 0.5425,
+        "top_probability": 0.8024
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8821,
+         "no": 0.1179
+        },
+        "confidence": 0.8821,
+        "top_probability": 0.8821
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1356,
+         "1": 0.1367,
+         "2": 0.3247,
+         "3": 0.3078,
+         "4": 0.0952
+        },
+        "confidence": 0.0578,
+        "top_probability": 0.3247
+       }
+      },
+      "score": 54.39,
+      "score_parts": {
+       "issuer_interest": 2.58,
+       "structure_fit": 15.78,
+       "price_fit": 12.32,
+       "share_type_fit": 6.86,
+       "ticket_fit": 7.06,
+       "readiness": 6.79,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-06",
+      "issuer": "Scale AI",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 27.0,
+      "quantity": 33300,
+      "total_value_usd": 899100.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-02-01",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.122,
+         "no": 0.878
+        },
+        "confidence": 0.878,
+        "top_probability": 0.878
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8548,
+         "mismatch": 0.0635,
+         "unknown": 0.0817
+        },
+        "confidence": 0.6121,
+        "top_probability": 0.8548
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6596,
+         "no": 0.3404
+        },
+        "confidence": 0.6596,
+        "top_probability": 0.6596
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0469,
+         "borderline": 0.053,
+         "out_of_range": 0.0511,
+         "no_price_stated": 0.849
+        },
+        "confidence": 0.6379,
+        "top_probability": 0.849
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.7918,
+         "no": 0.2082
+        },
+        "confidence": 0.7918,
+        "top_probability": 0.7918
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1293,
+         "1": 0.1824,
+         "2": 0.3329,
+         "3": 0.2792,
+         "4": 0.0762
+        },
+        "confidence": 0.0557,
+        "top_probability": 0.3329
+       }
+      },
+      "score": 53.31,
+      "score_parts": {
+       "issuer_interest": 3.66,
+       "structure_fit": 16.12,
+       "price_fit": 12.45,
+       "share_type_fit": 5.28,
+       "ticket_fit": 6.33,
+       "readiness": 6.47,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.88)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-T-02",
+      "issuer": "Kraken",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 55.0,
+      "quantity": 9000,
+      "total_value_usd": 495000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 50000.0,
+      "expiry_date": "2027-02-28",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0645,
+         "no": 0.9355
+        },
+        "confidence": 0.9355,
+        "top_probability": 0.9355
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8091,
+         "mismatch": 0.0876,
+         "unknown": 0.1033
+        },
+        "confidence": 0.5094,
+        "top_probability": 0.8091
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6056,
+         "no": 0.3944
+        },
+        "confidence": 0.6056,
+        "top_probability": 0.6056
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.058,
+         "borderline": 0.0657,
+         "out_of_range": 0.0519,
+         "no_price_stated": 0.8244
+        },
+        "confidence": 0.5866,
+        "top_probability": 0.8244
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8627,
+         "no": 0.1373
+        },
+        "confidence": 0.8627,
+        "top_probability": 0.8627
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1262,
+         "1": 0.1232,
+         "2": 0.307,
+         "3": 0.3492,
+         "4": 0.0944
+        },
+        "confidence": 0.0703,
+        "top_probability": 0.3492
+       }
+      },
+      "score": 51.67,
+      "score_parts": {
+       "issuer_interest": 1.94,
+       "structure_fit": 15.49,
+       "price_fit": 12.47,
+       "share_type_fit": 4.84,
+       "ticket_fit": 6.9,
+       "readiness": 7.03,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.94)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-02",
+      "issuer": "Stripe",
+      "share_type": "vested_options",
+      "transaction_type": "direct",
+      "pps": 42.0,
+      "quantity": 19000,
+      "total_value_usd": 798000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 100000.0,
+      "expiry_date": "2027-02-15",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0463,
+         "no": 0.9537
+        },
+        "confidence": 0.9537,
+        "top_probability": 0.9537
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.7179,
+         "mismatch": 0.1414,
+         "unknown": 0.1407
+        },
+        "confidence": 0.3328,
+        "top_probability": 0.7179
+       },
+       "share_type_fit": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.1911,
+         "no": 0.8089
+        },
+        "confidence": 0.8089,
+        "top_probability": 0.8089
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0513,
+         "borderline": 0.0612,
+         "out_of_range": 0.0492,
+         "no_price_stated": 0.8383
+        },
+        "confidence": 0.6155,
+        "top_probability": 0.8383
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.807,
+         "no": 0.193
+        },
+        "confidence": 0.807,
+        "top_probability": 0.807
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1818,
+         "1": 0.113,
+         "2": 0.4656,
+         "3": 0.1729,
+         "4": 0.0667
+        },
+        "confidence": 0.1212,
+        "top_probability": 0.4656
+       }
+      },
+      "score": 44.99,
+      "score_parts": {
+       "issuer_interest": 1.39,
+       "structure_fit": 14.19,
+       "price_fit": 12.47,
+       "share_type_fit": 1.53,
+       "ticket_fit": 6.46,
+       "readiness": 5.95,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "Will not take this share type (model probability 0.81)",
+       "No interest in this issuer (model probability 0.95)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     }
+    ]
+   }
+  },
+  {
+   "t": 37.743,
+   "status": "drafting",
+   "state": {
+    "run_id": "run-f274d0a7d4",
+    "scenario_id": null,
+    "message": null,
+    "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+    "mode": "interactive",
+    "client": null,
+    "assumptions": [],
+    "agent_readings": [],
+    "doubts_settled": true,
+    "status": "drafting",
+    "error": null,
+    "created_at": "2026-11-28T20:45:22.652Z",
+    "modes": {
+     "system_one": "live",
+     "system_two": "agent"
+    },
+    "indication": null,
+    "buyers": [],
+    "questions": [
+     {
+      "id": "Q-SI-SC-03-share_type_fit",
+      "account_id": "SI-SC-03",
+      "text": "Will Halvard Peak take Anthropic preferred (US$210, via Clarity fund)? Their notes accept fund units for AI names but don't say anything about preferred shares.",
+      "quote": "10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.",
+      "changes": "Now suggested, share type fit confidence 0.68. Will take this share type: suggested (score 82); Will not: not a fit (score 74)",
+      "options": [
+       "Will take this share type",
+       "Will not"
+      ],
+      "answer": "Will take this share type",
+      "asked_by": "agent",
+      "mapped_to": "Will take this share type",
+      "kind": "buyer",
+      "outcomes": null,
+      "indication_id": "SI-SC-03"
+     }
+    ],
+    "drafts": {},
+    "summary": null,
+    "usage": {
+     "system_one": {
+      "calls": 8,
+      "input_tokens": 12075,
+      "output_tokens": 0,
+      "cost_usd": 0.0005,
+      "seconds": 1.8,
+      "turns": 0
+     },
+     "system_two": {
+      "calls": 1,
+      "input_tokens": 57842,
+      "output_tokens": 828,
+      "cost_usd": 0.0361,
+      "seconds": 24.3,
+      "turns": 5
+     },
+     "reader": {
+      "calls": 1,
+      "input_tokens": 6417,
+      "output_tokens": 2028,
+      "cost_usd": 0.0459,
+      "seconds": 14.2,
+      "turns": 1
+     }
+    },
+    "notes": [],
+    "direction": "buyer",
+    "messages": [],
+    "what_ifs": [],
+    "rep_facts": [
+     {
+      "id": "F-1",
+      "account_id": "SF-ACC-001",
+      "account_name": "Halvard Peak Partners",
+      "text": "Halvard Peak Partners just told me they have $2M to put into AI names.",
+      "rep": null,
+      "at": "2026-11-28T20:45:24.927Z",
+      "message_id": "opening"
+     }
+    ],
+    "outcomes": [],
+    "reopened": 0,
+    "updated_at": "2026-11-28T20:46:00.396Z",
+    "failure": null,
+    "reader_reads": [
+     {
+      "where": "buyer run",
+      "at": "2026-11-28T20:45:41.616Z",
+      "read": 3,
+      "of": 8,
+      "answers_used": 17,
+      "answers_dropped": 0,
+      "changed": [
+       {
+        "key": "SI-SC-04",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "no_price_stated",
+        "to": "borderline",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common"
+       },
+       {
+        "key": "SI-SC-01",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "borderline",
+        "to": "in_range",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps"
+       }
+      ],
+      "usage": {
+       "calls": 1,
+       "turns": 1,
+       "input_tokens": 6417,
+       "output_tokens": 2028,
+       "cost_usd": 0.0459,
+       "seconds": 14.18
+      }
+     }
+    ],
+    "buyer": {
+     "account_id": "SF-ACC-001",
+     "account_name": "Halvard Peak Partners",
+     "contact": {
+      "name": "Ines Calder",
+      "title": "Partner"
+     },
+     "segment": "secondary_fund",
+     "eligibility": "qualified_purchaser",
+     "jurisdiction": "US",
+     "canadian_permitted_client": false,
+     "is_clarity_plus": true,
+     "closed_volume_12m_usd": 4200000.0,
+     "ticket_min_usd": 250000.0,
+     "ticket_max_usd": 1500000.0,
+     "watchlist": [
+      "OpenAI",
+      "Anthropic",
+      "Databricks"
+     ],
+     "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now.",
+     "rep_notes": [],
+     "synthetic": true
+    },
+    "indications": [
+     {
+      "indication_id": "SI-SC-01",
+      "issuer": "OpenAI",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 310.0,
+      "quantity": 5000,
+      "total_value_usd": 1550000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Still building AI sleeve. OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.047755,
+         "unknown": 0.052245
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "in_range",
+        "probabilities": {
+         "in_range": 0.9,
+         "borderline": 0.066151,
+         "out_of_range": 0.016905,
+         "no_price_stated": 0.016944
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "sizing $500k-1.5M.",
+        "top_probability": 0.9
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.061318,
+         "1": 0.04063,
+         "2": 0.108161,
+         "4": 0.069891
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Still building AI sleeve.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 88.65,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.67,
+       "price_fit": 18.82,
+       "share_type_fit": 7.2,
+       "ticket_fit": 7.2,
+       "readiness": 8.76,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 89 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1299830.0,
+      "rejudged_at": null,
+      "rank": 1
+     },
+     {
+      "indication_id": "SI-SC-03",
+      "issuer": "Anthropic",
+      "share_type": "preferred",
+      "transaction_type": "fund",
+      "pps": 210.0,
+      "quantity": 10500,
+      "total_value_usd": 2205000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-20",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.04644,
+         "unknown": 0.05356
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "\"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 1.0,
+         "no": 0.0
+        },
+        "confidence": 1.0,
+        "top_probability": 1.0
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "no_price_stated": 0.9,
+         "in_range": 0.035215,
+         "borderline": 0.037298,
+         "out_of_range": 0.027487
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "not stated",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.065071,
+         "1": 0.030064,
+         "2": 0.147617,
+         "4": 0.037249
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 81.74,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.68,
+       "price_fit": 12.74,
+       "share_type_fit": 8.0,
+       "ticket_fit": 5.76,
+       "readiness": 8.56,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 82 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1499820.0,
+      "rejudged_at": null,
+      "rank": 2
+     },
+     {
+      "indication_id": "SI-SC-04",
+      "issuer": "Databricks",
+      "share_type": "rsu",
+      "transaction_type": "direct",
+      "pps": 95.0,
+      "quantity": 4400,
+      "total_value_usd": 418000.0,
+      "partial_fill_allowed": false,
+      "min_partial_usd": null,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.72
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.72,
+         "mismatch": 0.122927,
+         "unknown": 0.157073
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.72
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "borderline",
+        "probabilities": {
+         "borderline": 0.72,
+         "in_range": 0.017882,
+         "out_of_range": 0.022405,
+         "no_price_stated": 0.239713
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common",
+        "top_probability": 0.72
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.054938,
+         "1": 0.053168,
+         "2": 0.137345,
+         "4": 0.03455
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 70.41,
+      "score_parts": {
+       "issuer_interest": 21.6,
+       "structure_fit": 14.37,
+       "price_fit": 9.95,
+       "share_type_fit": 7.2,
+       "ticket_fit": 5.76,
+       "readiness": 8.53,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 70 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 418000.0,
+      "rejudged_at": null,
+      "rank": 3
+     },
+     {
+      "indication_id": "SI-T-01",
+      "issuer": "Lambda",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 38.0,
+      "quantity": 20000,
+      "total_value_usd": 760000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0891,
+         "no": 0.9109
+        },
+        "confidence": 0.9109,
+        "top_probability": 0.9109
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8409,
+         "mismatch": 0.0641,
+         "unknown": 0.095
+        },
+        "confidence": 0.5804,
+        "top_probability": 0.8409
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8508,
+         "no": 0.1492
+        },
+        "confidence": 0.8508,
+        "top_probability": 0.8508
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0593,
+         "borderline": 0.0781,
+         "out_of_range": 0.0473,
+         "no_price_stated": 0.8153
+        },
+        "confidence": 0.5688,
+        "top_probability": 0.8153
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8197,
+         "no": 0.1803
+        },
+        "confidence": 0.8197,
+        "top_probability": 0.8197
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1268,
+         "1": 0.0881,
+         "2": 0.3204,
+         "3": 0.3837,
+         "4": 0.081
+        },
+        "confidence": 0.1004,
+        "top_probability": 0.3837
+       }
+      },
+      "score": 54.68,
+      "score_parts": {
+       "issuer_interest": 2.67,
+       "structure_fit": 15.99,
+       "price_fit": 12.49,
+       "share_type_fit": 6.81,
+       "ticket_fit": 6.56,
+       "readiness": 7.16,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-05",
+      "issuer": "Anduril",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 48.0,
+      "quantity": 25000,
+      "total_value_usd": 1200000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 200000.0,
+      "expiry_date": "2027-01-10",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0861,
+         "no": 0.9139
+        },
+        "confidence": 0.9139,
+        "top_probability": 0.9139
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8267,
+         "mismatch": 0.0729,
+         "unknown": 0.1004
+        },
+        "confidence": 0.5482,
+        "top_probability": 0.8267
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8577,
+         "no": 0.1423
+        },
+        "confidence": 0.8577,
+        "top_probability": 0.8577
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0629,
+         "borderline": 0.0697,
+         "out_of_range": 0.065,
+         "no_price_stated": 0.8024
+        },
+        "confidence": 0.5425,
+        "top_probability": 0.8024
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8821,
+         "no": 0.1179
+        },
+        "confidence": 0.8821,
+        "top_probability": 0.8821
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1356,
+         "1": 0.1367,
+         "2": 0.3247,
+         "3": 0.3078,
+         "4": 0.0952
+        },
+        "confidence": 0.0578,
+        "top_probability": 0.3247
+       }
+      },
+      "score": 54.39,
+      "score_parts": {
+       "issuer_interest": 2.58,
+       "structure_fit": 15.78,
+       "price_fit": 12.32,
+       "share_type_fit": 6.86,
+       "ticket_fit": 7.06,
+       "readiness": 6.79,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-06",
+      "issuer": "Scale AI",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 27.0,
+      "quantity": 33300,
+      "total_value_usd": 899100.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-02-01",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.122,
+         "no": 0.878
+        },
+        "confidence": 0.878,
+        "top_probability": 0.878
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8548,
+         "mismatch": 0.0635,
+         "unknown": 0.0817
+        },
+        "confidence": 0.6121,
+        "top_probability": 0.8548
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6596,
+         "no": 0.3404
+        },
+        "confidence": 0.6596,
+        "top_probability": 0.6596
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0469,
+         "borderline": 0.053,
+         "out_of_range": 0.0511,
+         "no_price_stated": 0.849
+        },
+        "confidence": 0.6379,
+        "top_probability": 0.849
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.7918,
+         "no": 0.2082
+        },
+        "confidence": 0.7918,
+        "top_probability": 0.7918
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1293,
+         "1": 0.1824,
+         "2": 0.3329,
+         "3": 0.2792,
+         "4": 0.0762
+        },
+        "confidence": 0.0557,
+        "top_probability": 0.3329
+       }
+      },
+      "score": 53.31,
+      "score_parts": {
+       "issuer_interest": 3.66,
+       "structure_fit": 16.12,
+       "price_fit": 12.45,
+       "share_type_fit": 5.28,
+       "ticket_fit": 6.33,
+       "readiness": 6.47,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.88)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-T-02",
+      "issuer": "Kraken",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 55.0,
+      "quantity": 9000,
+      "total_value_usd": 495000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 50000.0,
+      "expiry_date": "2027-02-28",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0645,
+         "no": 0.9355
+        },
+        "confidence": 0.9355,
+        "top_probability": 0.9355
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8091,
+         "mismatch": 0.0876,
+         "unknown": 0.1033
+        },
+        "confidence": 0.5094,
+        "top_probability": 0.8091
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6056,
+         "no": 0.3944
+        },
+        "confidence": 0.6056,
+        "top_probability": 0.6056
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.058,
+         "borderline": 0.0657,
+         "out_of_range": 0.0519,
+         "no_price_stated": 0.8244
+        },
+        "confidence": 0.5866,
+        "top_probability": 0.8244
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8627,
+         "no": 0.1373
+        },
+        "confidence": 0.8627,
+        "top_probability": 0.8627
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1262,
+         "1": 0.1232,
+         "2": 0.307,
+         "3": 0.3492,
+         "4": 0.0944
+        },
+        "confidence": 0.0703,
+        "top_probability": 0.3492
+       }
+      },
+      "score": 51.67,
+      "score_parts": {
+       "issuer_interest": 1.94,
+       "structure_fit": 15.49,
+       "price_fit": 12.47,
+       "share_type_fit": 4.84,
+       "ticket_fit": 6.9,
+       "readiness": 7.03,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.94)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-02",
+      "issuer": "Stripe",
+      "share_type": "vested_options",
+      "transaction_type": "direct",
+      "pps": 42.0,
+      "quantity": 19000,
+      "total_value_usd": 798000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 100000.0,
+      "expiry_date": "2027-02-15",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0463,
+         "no": 0.9537
+        },
+        "confidence": 0.9537,
+        "top_probability": 0.9537
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.7179,
+         "mismatch": 0.1414,
+         "unknown": 0.1407
+        },
+        "confidence": 0.3328,
+        "top_probability": 0.7179
+       },
+       "share_type_fit": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.1911,
+         "no": 0.8089
+        },
+        "confidence": 0.8089,
+        "top_probability": 0.8089
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0513,
+         "borderline": 0.0612,
+         "out_of_range": 0.0492,
+         "no_price_stated": 0.8383
+        },
+        "confidence": 0.6155,
+        "top_probability": 0.8383
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.807,
+         "no": 0.193
+        },
+        "confidence": 0.807,
+        "top_probability": 0.807
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1818,
+         "1": 0.113,
+         "2": 0.4656,
+         "3": 0.1729,
+         "4": 0.0667
+        },
+        "confidence": 0.1212,
+        "top_probability": 0.4656
+       }
+      },
+      "score": 44.99,
+      "score_parts": {
+       "issuer_interest": 1.39,
+       "structure_fit": 14.19,
+       "price_fit": 12.47,
+       "share_type_fit": 1.53,
+       "ticket_fit": 6.46,
+       "readiness": 5.95,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "Will not take this share type (model probability 0.81)",
+       "No interest in this issuer (model probability 0.95)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     }
+    ]
+   }
+  },
+  {
+   "t": 50.249,
+   "status": "done",
+   "state": {
+    "run_id": "run-f274d0a7d4",
+    "scenario_id": null,
+    "message": null,
+    "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+    "mode": "interactive",
+    "client": null,
+    "assumptions": [],
+    "agent_readings": [],
+    "doubts_settled": true,
+    "status": "done",
+    "error": null,
+    "created_at": "2026-11-28T20:45:22.652Z",
+    "modes": {
+     "system_one": "live",
+     "system_two": "agent"
+    },
+    "indication": null,
+    "buyers": [],
+    "questions": [
+     {
+      "id": "Q-SI-SC-03-share_type_fit",
+      "account_id": "SI-SC-03",
+      "text": "Will Halvard Peak take Anthropic preferred (US$210, via Clarity fund)? Their notes accept fund units for AI names but don't say anything about preferred shares.",
+      "quote": "10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.",
+      "changes": "Now suggested, share type fit confidence 0.68. Will take this share type: suggested (score 82); Will not: not a fit (score 74)",
+      "options": [
+       "Will take this share type",
+       "Will not"
+      ],
+      "answer": "Will take this share type",
+      "asked_by": "agent",
+      "mapped_to": "Will take this share type",
+      "kind": "buyer",
+      "outcomes": null,
+      "indication_id": "SI-SC-03"
+     }
+    ],
+    "drafts": {
+     "SI-SC-01": {
+      "brief": [
+       "Suggested, score 89, rank 1: OpenAI common, direct, at US$310. “11/18/26 - call w/ Ines. Still building AI sleeve.”",
+       "Their stated price ceiling and sizing cover these terms. “OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.”",
+       "Proposed piece US$1,299,830; the three suggested pieces together exceed the US$2M the rep reported, so confirm allocation."
+      ],
+      "subject": "OpenAI common shares: non-binding sell indication",
+      "body": "Hi Ines,\n\nWhen we spoke on 11/18/26 you said “OAI dir common fine up to ~$330 pps”. A seller on Clarity has placed a sell indication:\n\n- Issuer: OpenAI\n- Shares: 5,000 common\n- Price: US$310 per share\n- Structure: direct\n- Partial fills: allowed, minimum US$250,000\n- Expiry: January 31, 2027\n\nThis is a non-binding indication of interest. Agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nReply if you would like details.\n\n[Rep name]",
+      "checks": {
+       "no_advice": {
+        "pass": true,
+        "probability": 0.9484,
+        "source": "clef"
+       },
+       "no_projection": {
+        "pass": true,
+        "probability": 0.9343,
+        "source": "clef"
+       },
+       "seller_anonymous": {
+        "pass": true,
+        "probability": 0.9355,
+        "source": "clef"
+       },
+       "model_non_binding": {
+        "pass": true,
+        "probability": 0.9598,
+        "source": "clef"
+       },
+       "seller_not_named": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "terms_match": {
+        "pass": true,
+        "probability": 1.0,
+        "source": "code"
+       },
+       "non_binding": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "risk_line": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "no_other_buyer": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "quotes_verified": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       }
+      },
+      "for_status": "suggested",
+      "needs_look": false,
+      "flags": [],
+      "attempts": 1,
+      "checks_pass": true,
+      "stale": null
+     },
+     "SI-SC-03": {
+      "brief": [
+       "Suggested, score 82, rank 2: Anthropic preferred via Clarity fund at US$210; share type fit comes from your answer.",
+       "They accept fund units; the notes state no Anthropic price. “11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\".”",
+       "Proposed piece US$1,499,820; the three suggested pieces together exceed the US$2M you reported, so confirm allocation."
+      ],
+      "subject": "Anthropic preferred via Clarity fund: non-binding sell indication",
+      "body": "Hi Ines,\n\nOn 11/18/26 you told us on Anthropic that you prefer direct but “will take Clarity fund units for the AI names, no issue”. A seller on Clarity has placed a sell indication:\n\n- Issuer: Anthropic\n- Shares: 10,500 preferred\n- Price: US$210 per share\n- Structure: through a Clarity fund\n- Partial fills: allowed, minimum US$250,000\n- Expiry: January 20, 2027\n\nThis is a non-binding indication of interest. Agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nReply if you would like details.\n\n[Rep name]",
+      "checks": {
+       "no_advice": {
+        "pass": true,
+        "probability": 0.9377,
+        "source": "clef"
+       },
+       "no_projection": {
+        "pass": true,
+        "probability": 0.9338,
+        "source": "clef"
+       },
+       "seller_anonymous": {
+        "pass": true,
+        "probability": 0.8551,
+        "source": "clef"
+       },
+       "model_non_binding": {
+        "pass": true,
+        "probability": 0.9551,
+        "source": "clef"
+       },
+       "seller_not_named": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "terms_match": {
+        "pass": true,
+        "probability": 1.0,
+        "source": "code"
+       },
+       "non_binding": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "risk_line": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "no_other_buyer": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "quotes_verified": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       }
+      },
+      "for_status": "suggested",
+      "needs_look": false,
+      "flags": [],
+      "attempts": 1,
+      "checks_pass": true,
+      "stale": null
+     },
+     "SI-SC-04": {
+      "brief": [
+       "Suggested, score 70 (threshold 70), rank 3: Databricks RSUs, direct, at US$95, all or nothing. “10/02/26 - Databricks: they buy RSUs, typically 15-25% under common.”",
+       "Price fit is borderline (model confidence 0.72): no common price is in the notes to compare with. “typically 15-25% under common”",
+       "Piece US$418,000; check price, and whether this counts within the US$2M for AI names."
+      ],
+      "subject": "Databricks RSUs: non-binding sell indication",
+      "body": "Hi Ines,\n\nOur record from 10/02/26 is that you buy Databricks RSUs, typically 15-25% under common. A seller on Clarity has placed a sell indication:\n\n- Issuer: Databricks\n- Shares: 4,400 RSUs\n- Price: US$95 per share\n- Structure: direct\n- Partial fills: not allowed\n- Expiry: January 31, 2027\n\nThis is a non-binding indication of interest. Agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nReply if you would like details.\n\n[Rep name]",
+      "checks": {
+       "no_advice": {
+        "pass": true,
+        "probability": 0.9223,
+        "source": "clef"
+       },
+       "no_projection": {
+        "pass": true,
+        "probability": 0.8865,
+        "source": "clef"
+       },
+       "seller_anonymous": {
+        "pass": true,
+        "probability": 0.9302,
+        "source": "clef"
+       },
+       "model_non_binding": {
+        "pass": true,
+        "probability": 0.945,
+        "source": "clef"
+       },
+       "terms_match": {
+        "pass": true,
+        "probability": 1.0,
+        "source": "code"
+       },
+       "non_binding": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "risk_line": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "no_other_buyer": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "quotes_verified": {
+        "pass": true,
+        "probability": null,
+        "source": "code"
+       },
+       "seller_not_named": {
+        "pass": true,
+        "probability": null,
+        "source": "code",
+        "why": "no CRM client is tied to this sell indication"
+       }
+      },
+      "for_status": "suggested",
+      "needs_look": false,
+      "flags": [],
+      "attempts": 1,
+      "checks_pass": true,
+      "stale": null
+     }
+    },
+    "summary": "Suggested for Halvard Peak: OpenAI common, direct, US$310 (score 89, piece US$1,299,830); Anthropic preferred via Clarity fund, US$210 (82, US$1,499,820, share type fit from your answer); and Databricks RSUs, direct, US$95, all or nothing (70, US$418,000); all three drafts pass their checks, and I settled no doubts from the notes. Check allocation first: the pieces total US$3,217,650, above the US$2M you reported, and it is unclear whether Databricks counts as an \"AI name\" for that money. Databricks is the least certain: it sits right at the threshold, price fit is borderline (model confidence 0.72, no common price in the notes), and the structure-fit answer quotes an Anthropic note. Lambda, Anduril, Scale AI, Kraken and Stripe are not a fit, mainly for no stated issuer interest (Stripe also share type); also confirm the notes' QP and docs status, and note the 9/12 forward about not front-funding option exercise.",
+    "usage": {
+     "system_one": {
+      "calls": 11,
+      "input_tokens": 14347,
+      "output_tokens": 0,
+      "cost_usd": 0.001,
+      "seconds": 2.5,
+      "turns": 0
+     },
+     "system_two": {
+      "calls": 2,
+      "input_tokens": 160165,
+      "output_tokens": 4196,
+      "cost_usd": 0.1313,
+      "seconds": 48.9,
+      "turns": 17
+     },
+     "reader": {
+      "calls": 1,
+      "input_tokens": 6417,
+      "output_tokens": 2028,
+      "cost_usd": 0.0459,
+      "seconds": 14.2,
+      "turns": 1
+     }
+    },
+    "notes": [],
+    "direction": "buyer",
+    "messages": [],
+    "what_ifs": [],
+    "rep_facts": [
+     {
+      "id": "F-1",
+      "account_id": "SF-ACC-001",
+      "account_name": "Halvard Peak Partners",
+      "text": "Halvard Peak Partners just told me they have $2M to put into AI names.",
+      "rep": null,
+      "at": "2026-11-28T20:45:24.927Z",
+      "message_id": "opening"
+     }
+    ],
+    "outcomes": [],
+    "reopened": 0,
+    "updated_at": "2026-11-28T20:46:12.901Z",
+    "failure": null,
+    "reader_reads": [
+     {
+      "where": "buyer run",
+      "at": "2026-11-28T20:45:41.616Z",
+      "read": 3,
+      "of": 8,
+      "answers_used": 17,
+      "answers_dropped": 0,
+      "changed": [
+       {
+        "key": "SI-SC-04",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "no_price_stated",
+        "to": "borderline",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common"
+       },
+       {
+        "key": "SI-SC-01",
+        "name": "Halvard Peak Partners",
+        "question": "price_fit",
+        "from": "borderline",
+        "to": "in_range",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps"
+       }
+      ],
+      "usage": {
+       "calls": 1,
+       "turns": 1,
+       "input_tokens": 6417,
+       "output_tokens": 2028,
+       "cost_usd": 0.0459,
+       "seconds": 14.18
+      }
+     }
+    ],
+    "buyer": {
+     "account_id": "SF-ACC-001",
+     "account_name": "Halvard Peak Partners",
+     "contact": {
+      "name": "Ines Calder",
+      "title": "Partner"
+     },
+     "segment": "secondary_fund",
+     "eligibility": "qualified_purchaser",
+     "jurisdiction": "US",
+     "canadian_permitted_client": false,
+     "is_clarity_plus": true,
+     "closed_volume_12m_usd": 4200000.0,
+     "ticket_min_usd": 250000.0,
+     "ticket_max_usd": 1500000.0,
+     "watchlist": [
+      "OpenAI",
+      "Anthropic",
+      "Databricks"
+     ],
+     "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now.",
+     "rep_notes": [],
+     "synthetic": true
+    },
+    "indications": [
+     {
+      "indication_id": "SI-SC-01",
+      "issuer": "OpenAI",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 310.0,
+      "quantity": 5000,
+      "total_value_usd": 1550000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Still building AI sleeve. OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.047755,
+         "unknown": 0.052245
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "in_range",
+        "probabilities": {
+         "in_range": 0.9,
+         "borderline": 0.066151,
+         "out_of_range": 0.016905,
+         "no_price_stated": 0.016944
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "OAI dir common fine up to ~$330 pps",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "sizing $500k-1.5M.",
+        "top_probability": 0.9
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.061318,
+         "1": 0.04063,
+         "2": 0.108161,
+         "4": 0.069891
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Still building AI sleeve.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 88.65,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.67,
+       "price_fit": 18.82,
+       "share_type_fit": 7.2,
+       "ticket_fit": 7.2,
+       "readiness": 8.76,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 89 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1299830.0,
+      "rejudged_at": null,
+      "rank": 1
+     },
+     {
+      "indication_id": "SI-SC-03",
+      "issuer": "Anthropic",
+      "share_type": "preferred",
+      "transaction_type": "fund",
+      "pps": 210.0,
+      "quantity": 10500,
+      "total_value_usd": 2205000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 250000.0,
+      "expiry_date": "2027-01-20",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.9,
+         "mismatch": 0.04644,
+         "unknown": 0.05356
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "\"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.9
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 1.0,
+         "no": 0.0
+        },
+        "confidence": 1.0,
+        "top_probability": 1.0
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "no_price_stated": 0.9,
+         "in_range": 0.035215,
+         "borderline": 0.037298,
+         "out_of_range": 0.027487
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "not stated",
+        "top_probability": 0.9
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.065071,
+         "1": 0.030064,
+         "2": 0.147617,
+         "4": 0.037249
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 81.74,
+      "score_parts": {
+       "issuer_interest": 27.0,
+       "structure_fit": 16.68,
+       "price_fit": 12.74,
+       "share_type_fit": 8.0,
+       "ticket_fit": 5.76,
+       "readiness": 8.56,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 82 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 1499820.0,
+      "rejudged_at": null,
+      "rank": 2
+     },
+     {
+      "indication_id": "SI-SC-04",
+      "issuer": "Databricks",
+      "share_type": "rsu",
+      "transaction_type": "direct",
+      "pps": 95.0,
+      "quantity": 4400,
+      "total_value_usd": 418000.0,
+      "partial_fill_allowed": false,
+      "min_partial_usd": null,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.72
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.72,
+         "mismatch": 0.122927,
+         "unknown": 0.157073
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+        "top_probability": 0.72
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.9,
+         "no": 0.1
+        },
+        "confidence": 0.9,
+        "source": "reader",
+        "stated_confidence": "high",
+        "quote": "Databricks: they buy RSUs",
+        "top_probability": 0.9
+       },
+       "price_fit": {
+        "value": "borderline",
+        "probabilities": {
+         "borderline": 0.72,
+         "in_range": 0.017882,
+         "out_of_range": 0.022405,
+         "no_price_stated": 0.239713
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "typically 15-25% under common",
+        "top_probability": 0.72
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.72,
+         "no": 0.28
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "they have $2M to put into AI names.",
+        "top_probability": 0.72
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "3": 0.72,
+         "0": 0.054938,
+         "1": 0.053168,
+         "2": 0.137345,
+         "4": 0.03455
+        },
+        "confidence": 0.72,
+        "source": "reader",
+        "stated_confidence": "medium",
+        "quote": "IC said Q4 dry powder available now.",
+        "top_probability": 0.72
+       }
+      },
+      "score": 70.41,
+      "score_parts": {
+       "issuer_interest": 21.6,
+       "structure_fit": 14.37,
+       "price_fit": 9.95,
+       "share_type_fit": 7.2,
+       "ticket_fit": 5.76,
+       "readiness": 8.53,
+       "clarity_plus": 3
+      },
+      "status": "suggested",
+      "reasons": [
+       "Score 70 of 100 (threshold 70)"
+      ],
+      "flags": [],
+      "piece_usd": 418000.0,
+      "rejudged_at": null,
+      "rank": 3
+     },
+     {
+      "indication_id": "SI-T-01",
+      "issuer": "Lambda",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 38.0,
+      "quantity": 20000,
+      "total_value_usd": 760000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-01-31",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0891,
+         "no": 0.9109
+        },
+        "confidence": 0.9109,
+        "top_probability": 0.9109
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8409,
+         "mismatch": 0.0641,
+         "unknown": 0.095
+        },
+        "confidence": 0.5804,
+        "top_probability": 0.8409
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8508,
+         "no": 0.1492
+        },
+        "confidence": 0.8508,
+        "top_probability": 0.8508
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0593,
+         "borderline": 0.0781,
+         "out_of_range": 0.0473,
+         "no_price_stated": 0.8153
+        },
+        "confidence": 0.5688,
+        "top_probability": 0.8153
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8197,
+         "no": 0.1803
+        },
+        "confidence": 0.8197,
+        "top_probability": 0.8197
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1268,
+         "1": 0.0881,
+         "2": 0.3204,
+         "3": 0.3837,
+         "4": 0.081
+        },
+        "confidence": 0.1004,
+        "top_probability": 0.3837
+       }
+      },
+      "score": 54.68,
+      "score_parts": {
+       "issuer_interest": 2.67,
+       "structure_fit": 15.99,
+       "price_fit": 12.49,
+       "share_type_fit": 6.81,
+       "ticket_fit": 6.56,
+       "readiness": 7.16,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-05",
+      "issuer": "Anduril",
+      "share_type": "common",
+      "transaction_type": "direct",
+      "pps": 48.0,
+      "quantity": 25000,
+      "total_value_usd": 1200000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 200000.0,
+      "expiry_date": "2027-01-10",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0861,
+         "no": 0.9139
+        },
+        "confidence": 0.9139,
+        "top_probability": 0.9139
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8267,
+         "mismatch": 0.0729,
+         "unknown": 0.1004
+        },
+        "confidence": 0.5482,
+        "top_probability": 0.8267
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8577,
+         "no": 0.1423
+        },
+        "confidence": 0.8577,
+        "top_probability": 0.8577
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0629,
+         "borderline": 0.0697,
+         "out_of_range": 0.065,
+         "no_price_stated": 0.8024
+        },
+        "confidence": 0.5425,
+        "top_probability": 0.8024
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8821,
+         "no": 0.1179
+        },
+        "confidence": 0.8821,
+        "top_probability": 0.8821
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1356,
+         "1": 0.1367,
+         "2": 0.3247,
+         "3": 0.3078,
+         "4": 0.0952
+        },
+        "confidence": 0.0578,
+        "top_probability": 0.3247
+       }
+      },
+      "score": 54.39,
+      "score_parts": {
+       "issuer_interest": 2.58,
+       "structure_fit": 15.78,
+       "price_fit": 12.32,
+       "share_type_fit": 6.86,
+       "ticket_fit": 7.06,
+       "readiness": 6.79,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.91)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-06",
+      "issuer": "Scale AI",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 27.0,
+      "quantity": 33300,
+      "total_value_usd": 899100.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 150000.0,
+      "expiry_date": "2027-02-01",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.122,
+         "no": 0.878
+        },
+        "confidence": 0.878,
+        "top_probability": 0.878
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8548,
+         "mismatch": 0.0635,
+         "unknown": 0.0817
+        },
+        "confidence": 0.6121,
+        "top_probability": 0.8548
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6596,
+         "no": 0.3404
+        },
+        "confidence": 0.6596,
+        "top_probability": 0.6596
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0469,
+         "borderline": 0.053,
+         "out_of_range": 0.0511,
+         "no_price_stated": 0.849
+        },
+        "confidence": 0.6379,
+        "top_probability": 0.849
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.7918,
+         "no": 0.2082
+        },
+        "confidence": 0.7918,
+        "top_probability": 0.7918
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1293,
+         "1": 0.1824,
+         "2": 0.3329,
+         "3": 0.2792,
+         "4": 0.0762
+        },
+        "confidence": 0.0557,
+        "top_probability": 0.3329
+       }
+      },
+      "score": 53.31,
+      "score_parts": {
+       "issuer_interest": 3.66,
+       "structure_fit": 16.12,
+       "price_fit": 12.45,
+       "share_type_fit": 5.28,
+       "ticket_fit": 6.33,
+       "readiness": 6.47,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.88)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-T-02",
+      "issuer": "Kraken",
+      "share_type": "preferred",
+      "transaction_type": "direct",
+      "pps": 55.0,
+      "quantity": 9000,
+      "total_value_usd": 495000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 50000.0,
+      "expiry_date": "2027-02-28",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0645,
+         "no": 0.9355
+        },
+        "confidence": 0.9355,
+        "top_probability": 0.9355
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.8091,
+         "mismatch": 0.0876,
+         "unknown": 0.1033
+        },
+        "confidence": 0.5094,
+        "top_probability": 0.8091
+       },
+       "share_type_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.6056,
+         "no": 0.3944
+        },
+        "confidence": 0.6056,
+        "top_probability": 0.6056
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.058,
+         "borderline": 0.0657,
+         "out_of_range": 0.0519,
+         "no_price_stated": 0.8244
+        },
+        "confidence": 0.5866,
+        "top_probability": 0.8244
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.8627,
+         "no": 0.1373
+        },
+        "confidence": 0.8627,
+        "top_probability": 0.8627
+       },
+       "readiness": {
+        "value": 3,
+        "probabilities": {
+         "0": 0.1262,
+         "1": 0.1232,
+         "2": 0.307,
+         "3": 0.3492,
+         "4": 0.0944
+        },
+        "confidence": 0.0703,
+        "top_probability": 0.3492
+       }
+      },
+      "score": 51.67,
+      "score_parts": {
+       "issuer_interest": 1.94,
+       "structure_fit": 15.49,
+       "price_fit": 12.47,
+       "share_type_fit": 4.84,
+       "ticket_fit": 6.9,
+       "readiness": 7.03,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "No interest in this issuer (model probability 0.94)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     },
+     {
+      "indication_id": "SI-SC-02",
+      "issuer": "Stripe",
+      "share_type": "vested_options",
+      "transaction_type": "direct",
+      "pps": 42.0,
+      "quantity": 19000,
+      "total_value_usd": 798000.0,
+      "partial_fill_allowed": true,
+      "min_partial_usd": 100000.0,
+      "expiry_date": "2027-02-15",
+      "answers": {
+       "issuer_interest": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.0463,
+         "no": 0.9537
+        },
+        "confidence": 0.9537,
+        "top_probability": 0.9537
+       },
+       "structure_fit": {
+        "value": "fits",
+        "probabilities": {
+         "fits": 0.7179,
+         "mismatch": 0.1414,
+         "unknown": 0.1407
+        },
+        "confidence": 0.3328,
+        "top_probability": 0.7179
+       },
+       "share_type_fit": {
+        "value": false,
+        "probabilities": {
+         "yes": 0.1911,
+         "no": 0.8089
+        },
+        "confidence": 0.8089,
+        "top_probability": 0.8089
+       },
+       "price_fit": {
+        "value": "no_price_stated",
+        "probabilities": {
+         "in_range": 0.0513,
+         "borderline": 0.0612,
+         "out_of_range": 0.0492,
+         "no_price_stated": 0.8383
+        },
+        "confidence": 0.6155,
+        "top_probability": 0.8383
+       },
+       "ticket_fit": {
+        "value": true,
+        "probabilities": {
+         "yes": 0.807,
+         "no": 0.193
+        },
+        "confidence": 0.807,
+        "top_probability": 0.807
+       },
+       "readiness": {
+        "value": 2,
+        "probabilities": {
+         "0": 0.1818,
+         "1": 0.113,
+         "2": 0.4656,
+         "3": 0.1729,
+         "4": 0.0667
+        },
+        "confidence": 0.1212,
+        "top_probability": 0.4656
+       }
+      },
+      "score": 44.99,
+      "score_parts": {
+       "issuer_interest": 1.39,
+       "structure_fit": 14.19,
+       "price_fit": 12.47,
+       "share_type_fit": 1.53,
+       "ticket_fit": 6.46,
+       "readiness": 5.95,
+       "clarity_plus": 3
+      },
+      "status": "not_a_fit",
+      "reasons": [
+       "Will not take this share type (model probability 0.81)",
+       "No interest in this issuer (model probability 0.95)"
+      ],
+      "flags": [],
+      "piece_usd": null,
+      "rejudged_at": null
+     }
+    ]
+   }
+  }
+ ],
+ "answers": [
+  {
+   "t": 25.663,
+   "question_id": "Q-SI-SC-03-share_type_fit",
+   "answer": "Will take this share type",
+   "rep": "Jordan Reyes"
+  }
+ ],
+ "final": {
+  "run_id": "run-f274d0a7d4",
+  "scenario_id": null,
+  "message": null,
+  "opening": "Halvard Peak Partners just told me they have $2M to put into AI names. What do we have for them?",
+  "mode": "interactive",
+  "client": null,
+  "assumptions": [],
+  "agent_readings": [],
+  "doubts_settled": true,
+  "status": "done",
+  "error": null,
+  "created_at": "2026-11-28T20:45:22.652Z",
+  "modes": {
+   "system_one": "live",
+   "system_two": "agent"
+  },
+  "indication": null,
+  "buyers": [],
+  "questions": [
+   {
+    "id": "Q-SI-SC-03-share_type_fit",
+    "account_id": "SI-SC-03",
+    "text": "Will Halvard Peak take Anthropic preferred (US$210, via Clarity fund)? Their notes accept fund units for AI names but don't say anything about preferred shares.",
+    "quote": "10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.",
+    "changes": "Now suggested, share type fit confidence 0.68. Will take this share type: suggested (score 82); Will not: not a fit (score 74)",
+    "options": [
+     "Will take this share type",
+     "Will not"
+    ],
+    "answer": "Will take this share type",
+    "asked_by": "agent",
+    "mapped_to": "Will take this share type",
+    "kind": "buyer",
+    "outcomes": null,
+    "indication_id": "SI-SC-03"
+   }
+  ],
+  "drafts": {
+   "SI-SC-01": {
+    "brief": [
+     "Suggested, score 89, rank 1: OpenAI common, direct, at US$310. “11/18/26 - call w/ Ines. Still building AI sleeve.”",
+     "Their stated price ceiling and sizing cover these terms. “OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.”",
+     "Proposed piece US$1,299,830; the three suggested pieces together exceed the US$2M the rep reported, so confirm allocation."
+    ],
+    "subject": "OpenAI common shares: non-binding sell indication",
+    "body": "Hi Ines,\n\nWhen we spoke on 11/18/26 you said “OAI dir common fine up to ~$330 pps”. A seller on Clarity has placed a sell indication:\n\n- Issuer: OpenAI\n- Shares: 5,000 common\n- Price: US$310 per share\n- Structure: direct\n- Partial fills: allowed, minimum US$250,000\n- Expiry: January 31, 2027\n\nThis is a non-binding indication of interest. Agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nReply if you would like details.\n\n[Rep name]",
+    "checks": {
+     "no_advice": {
+      "pass": true,
+      "probability": 0.9484,
+      "source": "clef"
+     },
+     "no_projection": {
+      "pass": true,
+      "probability": 0.9343,
+      "source": "clef"
+     },
+     "seller_anonymous": {
+      "pass": true,
+      "probability": 0.9355,
+      "source": "clef"
+     },
+     "model_non_binding": {
+      "pass": true,
+      "probability": 0.9598,
+      "source": "clef"
+     },
+     "seller_not_named": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "terms_match": {
+      "pass": true,
+      "probability": 1.0,
+      "source": "code"
+     },
+     "non_binding": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "risk_line": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "no_other_buyer": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "quotes_verified": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     }
+    },
+    "for_status": "suggested",
+    "needs_look": false,
+    "flags": [],
+    "attempts": 1,
+    "checks_pass": true,
+    "stale": null
+   },
+   "SI-SC-03": {
+    "brief": [
+     "Suggested, score 82, rank 2: Anthropic preferred via Clarity fund at US$210; share type fit comes from your answer.",
+     "They accept fund units; the notes state no Anthropic price. “11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\".”",
+     "Proposed piece US$1,499,820; the three suggested pieces together exceed the US$2M you reported, so confirm allocation."
+    ],
+    "subject": "Anthropic preferred via Clarity fund: non-binding sell indication",
+    "body": "Hi Ines,\n\nOn 11/18/26 you told us on Anthropic that you prefer direct but “will take Clarity fund units for the AI names, no issue”. A seller on Clarity has placed a sell indication:\n\n- Issuer: Anthropic\n- Shares: 10,500 preferred\n- Price: US$210 per share\n- Structure: through a Clarity fund\n- Partial fills: allowed, minimum US$250,000\n- Expiry: January 20, 2027\n\nThis is a non-binding indication of interest. Agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nReply if you would like details.\n\n[Rep name]",
+    "checks": {
+     "no_advice": {
+      "pass": true,
+      "probability": 0.9377,
+      "source": "clef"
+     },
+     "no_projection": {
+      "pass": true,
+      "probability": 0.9338,
+      "source": "clef"
+     },
+     "seller_anonymous": {
+      "pass": true,
+      "probability": 0.8551,
+      "source": "clef"
+     },
+     "model_non_binding": {
+      "pass": true,
+      "probability": 0.9551,
+      "source": "clef"
+     },
+     "seller_not_named": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "terms_match": {
+      "pass": true,
+      "probability": 1.0,
+      "source": "code"
+     },
+     "non_binding": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "risk_line": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "no_other_buyer": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "quotes_verified": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     }
+    },
+    "for_status": "suggested",
+    "needs_look": false,
+    "flags": [],
+    "attempts": 1,
+    "checks_pass": true,
+    "stale": null
+   },
+   "SI-SC-04": {
+    "brief": [
+     "Suggested, score 70 (threshold 70), rank 3: Databricks RSUs, direct, at US$95, all or nothing. “10/02/26 - Databricks: they buy RSUs, typically 15-25% under common.”",
+     "Price fit is borderline (model confidence 0.72): no common price is in the notes to compare with. “typically 15-25% under common”",
+     "Piece US$418,000; check price, and whether this counts within the US$2M for AI names."
+    ],
+    "subject": "Databricks RSUs: non-binding sell indication",
+    "body": "Hi Ines,\n\nOur record from 10/02/26 is that you buy Databricks RSUs, typically 15-25% under common. A seller on Clarity has placed a sell indication:\n\n- Issuer: Databricks\n- Shares: 4,400 RSUs\n- Price: US$95 per share\n- Structure: direct\n- Partial fills: not allowed\n- Expiry: January 31, 2027\n\nThis is a non-binding indication of interest. Agreeing terms does not guarantee a completed transaction. Private securities are speculative and illiquid, and an investor can lose the whole amount. Nothing here is a recommendation or investment advice.\n\nReply if you would like details.\n\n[Rep name]",
+    "checks": {
+     "no_advice": {
+      "pass": true,
+      "probability": 0.9223,
+      "source": "clef"
+     },
+     "no_projection": {
+      "pass": true,
+      "probability": 0.8865,
+      "source": "clef"
+     },
+     "seller_anonymous": {
+      "pass": true,
+      "probability": 0.9302,
+      "source": "clef"
+     },
+     "model_non_binding": {
+      "pass": true,
+      "probability": 0.945,
+      "source": "clef"
+     },
+     "terms_match": {
+      "pass": true,
+      "probability": 1.0,
+      "source": "code"
+     },
+     "non_binding": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "risk_line": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "no_other_buyer": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "quotes_verified": {
+      "pass": true,
+      "probability": null,
+      "source": "code"
+     },
+     "seller_not_named": {
+      "pass": true,
+      "probability": null,
+      "source": "code",
+      "why": "no CRM client is tied to this sell indication"
+     }
+    },
+    "for_status": "suggested",
+    "needs_look": false,
+    "flags": [],
+    "attempts": 1,
+    "checks_pass": true,
+    "stale": null
+   }
+  },
+  "summary": "Suggested for Halvard Peak: OpenAI common, direct, US$310 (score 89, piece US$1,299,830); Anthropic preferred via Clarity fund, US$210 (82, US$1,499,820, share type fit from your answer); and Databricks RSUs, direct, US$95, all or nothing (70, US$418,000); all three drafts pass their checks, and I settled no doubts from the notes. Check allocation first: the pieces total US$3,217,650, above the US$2M you reported, and it is unclear whether Databricks counts as an \"AI name\" for that money. Databricks is the least certain: it sits right at the threshold, price fit is borderline (model confidence 0.72, no common price in the notes), and the structure-fit answer quotes an Anthropic note. Lambda, Anduril, Scale AI, Kraken and Stripe are not a fit, mainly for no stated issuer interest (Stripe also share type); also confirm the notes' QP and docs status, and note the 9/12 forward about not front-funding option exercise.",
+  "usage": {
+   "system_one": {
+    "calls": 11,
+    "input_tokens": 14347,
+    "output_tokens": 0,
+    "cost_usd": 0.001,
+    "seconds": 2.5,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 2,
+    "input_tokens": 160165,
+    "output_tokens": 4196,
+    "cost_usd": 0.1313,
+    "seconds": 48.9,
+    "turns": 17
+   },
+   "reader": {
+    "calls": 1,
+    "input_tokens": 6417,
+    "output_tokens": 2028,
+    "cost_usd": 0.0459,
+    "seconds": 14.2,
+    "turns": 1
+   }
+  },
+  "notes": [],
+  "direction": "buyer",
+  "messages": [],
+  "what_ifs": [],
+  "rep_facts": [
+   {
+    "id": "F-1",
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "text": "Halvard Peak Partners just told me they have $2M to put into AI names.",
+    "rep": null,
+    "at": "2026-11-28T20:45:24.927Z",
+    "message_id": "opening"
+   }
+  ],
+  "outcomes": [],
+  "reopened": 0,
+  "updated_at": "2026-11-28T20:46:12.902Z",
+  "failure": null,
+  "reader_reads": [
+   {
+    "where": "buyer run",
+    "at": "2026-11-28T20:45:41.616Z",
+    "read": 3,
+    "of": 8,
+    "answers_used": 17,
+    "answers_dropped": 0,
+    "changed": [
+     {
+      "key": "SI-SC-04",
+      "name": "Halvard Peak Partners",
+      "question": "price_fit",
+      "from": "no_price_stated",
+      "to": "borderline",
+      "stated_confidence": "medium",
+      "quote": "typically 15-25% under common"
+     },
+     {
+      "key": "SI-SC-01",
+      "name": "Halvard Peak Partners",
+      "question": "price_fit",
+      "from": "borderline",
+      "to": "in_range",
+      "stated_confidence": "high",
+      "quote": "OAI dir common fine up to ~$330 pps"
+     }
+    ],
+    "usage": {
+     "calls": 1,
+     "turns": 1,
+     "input_tokens": 6417,
+     "output_tokens": 2028,
+     "cost_usd": 0.0459,
+     "seconds": 14.18
+    }
+   }
+  ],
+  "buyer": {
+   "account_id": "SF-ACC-001",
+   "account_name": "Halvard Peak Partners",
+   "contact": {
+    "name": "Ines Calder",
+    "title": "Partner"
+   },
+   "segment": "secondary_fund",
+   "eligibility": "qualified_purchaser",
+   "jurisdiction": "US",
+   "canadian_permitted_client": false,
+   "is_clarity_plus": true,
+   "closed_volume_12m_usd": 4200000.0,
+   "ticket_min_usd": 250000.0,
+   "ticket_max_usd": 1500000.0,
+   "watchlist": [
+    "OpenAI",
+    "Anthropic",
+    "Databricks"
+   ],
+   "crm_notes": "11/18/26 - call w/ Ines. Still building AI sleeve. OAI dir common fine up to ~$330 pps, sizing $500k-1.5M.\n11/18/26 - Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\". QP entity, docs on file.\n10/02/26 - Databricks: they buy RSUs, typically 15-25% under common. Have done 3 RSU deals w/ double-trigger language, legal knows the drill.\nFWD (Ines, 9/12): \"we don't do options that need us to front exercise $$, too much admin\"\nQ1 deployment window opens Jan, but IC said Q4 dry powder available now.",
+   "rep_notes": [],
+   "synthetic": true
+  },
+  "indications": [
+   {
+    "indication_id": "SI-SC-01",
+    "issuer": "OpenAI",
+    "share_type": "common",
+    "transaction_type": "direct",
+    "pps": 310.0,
+    "quantity": 5000,
+    "total_value_usd": 1550000.0,
+    "partial_fill_allowed": true,
+    "min_partial_usd": 250000.0,
+    "expiry_date": "2027-01-31",
+    "answers": {
+     "issuer_interest": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.9,
+       "no": 0.1
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "Still building AI sleeve. OAI dir common fine up to ~$330 pps",
+      "top_probability": 0.9
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.9,
+       "mismatch": 0.047755,
+       "unknown": 0.052245
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "OAI dir common fine",
+      "top_probability": 0.9
+     },
+     "share_type_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.9,
+       "no": 0.1
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "OAI dir common fine",
+      "top_probability": 0.9
+     },
+     "price_fit": {
+      "value": "in_range",
+      "probabilities": {
+       "in_range": 0.9,
+       "borderline": 0.066151,
+       "out_of_range": 0.016905,
+       "no_price_stated": 0.016944
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "OAI dir common fine up to ~$330 pps",
+      "top_probability": 0.9
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.9,
+       "no": 0.1
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "sizing $500k-1.5M.",
+      "top_probability": 0.9
+     },
+     "readiness": {
+      "value": 3,
+      "probabilities": {
+       "3": 0.72,
+       "0": 0.061318,
+       "1": 0.04063,
+       "2": 0.108161,
+       "4": 0.069891
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "Still building AI sleeve.",
+      "top_probability": 0.72
+     }
+    },
+    "score": 88.65,
+    "score_parts": {
+     "issuer_interest": 27.0,
+     "structure_fit": 16.67,
+     "price_fit": 18.82,
+     "share_type_fit": 7.2,
+     "ticket_fit": 7.2,
+     "readiness": 8.76,
+     "clarity_plus": 3
+    },
+    "status": "suggested",
+    "reasons": [
+     "Score 89 of 100 (threshold 70)"
+    ],
+    "flags": [],
+    "piece_usd": 1299830.0,
+    "rejudged_at": null,
+    "rank": 1
+   },
+   {
+    "indication_id": "SI-SC-03",
+    "issuer": "Anthropic",
+    "share_type": "preferred",
+    "transaction_type": "fund",
+    "pps": 210.0,
+    "quantity": 10500,
+    "total_value_usd": 2205000.0,
+    "partial_fill_allowed": true,
+    "min_partial_usd": 250000.0,
+    "expiry_date": "2027-01-20",
+    "answers": {
+     "issuer_interest": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.9,
+       "no": 0.1
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+      "top_probability": 0.9
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.9,
+       "mismatch": 0.04644,
+       "unknown": 0.05356
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "\"will take Clarity fund units for the AI names, no issue\"",
+      "top_probability": 0.9
+     },
+     "share_type_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 1.0,
+       "no": 0.0
+      },
+      "confidence": 1.0,
+      "top_probability": 1.0
+     },
+     "price_fit": {
+      "value": "no_price_stated",
+      "probabilities": {
+       "no_price_stated": 0.9,
+       "in_range": 0.035215,
+       "borderline": 0.037298,
+       "out_of_range": 0.027487
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "not stated",
+      "top_probability": 0.9
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.72,
+       "no": 0.28
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "they have $2M to put into AI names.",
+      "top_probability": 0.72
+     },
+     "readiness": {
+      "value": 3,
+      "probabilities": {
+       "3": 0.72,
+       "0": 0.065071,
+       "1": 0.030064,
+       "2": 0.147617,
+       "4": 0.037249
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "IC said Q4 dry powder available now.",
+      "top_probability": 0.72
+     }
+    },
+    "score": 81.74,
+    "score_parts": {
+     "issuer_interest": 27.0,
+     "structure_fit": 16.68,
+     "price_fit": 12.74,
+     "share_type_fit": 8.0,
+     "ticket_fit": 5.76,
+     "readiness": 8.56,
+     "clarity_plus": 3
+    },
+    "status": "suggested",
+    "reasons": [
+     "Score 82 of 100 (threshold 70)"
+    ],
+    "flags": [],
+    "piece_usd": 1499820.0,
+    "rejudged_at": null,
+    "rank": 2
+   },
+   {
+    "indication_id": "SI-SC-04",
+    "issuer": "Databricks",
+    "share_type": "rsu",
+    "transaction_type": "direct",
+    "pps": 95.0,
+    "quantity": 4400,
+    "total_value_usd": 418000.0,
+    "partial_fill_allowed": false,
+    "min_partial_usd": null,
+    "expiry_date": "2027-01-31",
+    "answers": {
+     "issuer_interest": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.72,
+       "no": 0.28
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "Databricks: they buy RSUs",
+      "top_probability": 0.72
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.72,
+       "mismatch": 0.122927,
+       "unknown": 0.157073
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "Anthropic: prefer direct but \"will take Clarity fund units for the AI names, no issue\"",
+      "top_probability": 0.72
+     },
+     "share_type_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.9,
+       "no": 0.1
+      },
+      "confidence": 0.9,
+      "source": "reader",
+      "stated_confidence": "high",
+      "quote": "Databricks: they buy RSUs",
+      "top_probability": 0.9
+     },
+     "price_fit": {
+      "value": "borderline",
+      "probabilities": {
+       "borderline": 0.72,
+       "in_range": 0.017882,
+       "out_of_range": 0.022405,
+       "no_price_stated": 0.239713
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "typically 15-25% under common",
+      "top_probability": 0.72
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.72,
+       "no": 0.28
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "they have $2M to put into AI names.",
+      "top_probability": 0.72
+     },
+     "readiness": {
+      "value": 3,
+      "probabilities": {
+       "3": 0.72,
+       "0": 0.054938,
+       "1": 0.053168,
+       "2": 0.137345,
+       "4": 0.03455
+      },
+      "confidence": 0.72,
+      "source": "reader",
+      "stated_confidence": "medium",
+      "quote": "IC said Q4 dry powder available now.",
+      "top_probability": 0.72
+     }
+    },
+    "score": 70.41,
+    "score_parts": {
+     "issuer_interest": 21.6,
+     "structure_fit": 14.37,
+     "price_fit": 9.95,
+     "share_type_fit": 7.2,
+     "ticket_fit": 5.76,
+     "readiness": 8.53,
+     "clarity_plus": 3
+    },
+    "status": "suggested",
+    "reasons": [
+     "Score 70 of 100 (threshold 70)"
+    ],
+    "flags": [],
+    "piece_usd": 418000.0,
+    "rejudged_at": null,
+    "rank": 3
+   },
+   {
+    "indication_id": "SI-T-01",
+    "issuer": "Lambda",
+    "share_type": "common",
+    "transaction_type": "direct",
+    "pps": 38.0,
+    "quantity": 20000,
+    "total_value_usd": 760000.0,
+    "partial_fill_allowed": true,
+    "min_partial_usd": 150000.0,
+    "expiry_date": "2027-01-31",
+    "answers": {
+     "issuer_interest": {
+      "value": false,
+      "probabilities": {
+       "yes": 0.0891,
+       "no": 0.9109
+      },
+      "confidence": 0.9109,
+      "top_probability": 0.9109
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.8409,
+       "mismatch": 0.0641,
+       "unknown": 0.095
+      },
+      "confidence": 0.5804,
+      "top_probability": 0.8409
+     },
+     "share_type_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.8508,
+       "no": 0.1492
+      },
+      "confidence": 0.8508,
+      "top_probability": 0.8508
+     },
+     "price_fit": {
+      "value": "no_price_stated",
+      "probabilities": {
+       "in_range": 0.0593,
+       "borderline": 0.0781,
+       "out_of_range": 0.0473,
+       "no_price_stated": 0.8153
+      },
+      "confidence": 0.5688,
+      "top_probability": 0.8153
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.8197,
+       "no": 0.1803
+      },
+      "confidence": 0.8197,
+      "top_probability": 0.8197
+     },
+     "readiness": {
+      "value": 3,
+      "probabilities": {
+       "0": 0.1268,
+       "1": 0.0881,
+       "2": 0.3204,
+       "3": 0.3837,
+       "4": 0.081
+      },
+      "confidence": 0.1004,
+      "top_probability": 0.3837
+     }
+    },
+    "score": 54.68,
+    "score_parts": {
+     "issuer_interest": 2.67,
+     "structure_fit": 15.99,
+     "price_fit": 12.49,
+     "share_type_fit": 6.81,
+     "ticket_fit": 6.56,
+     "readiness": 7.16,
+     "clarity_plus": 3
+    },
+    "status": "not_a_fit",
+    "reasons": [
+     "No interest in this issuer (model probability 0.91)"
+    ],
+    "flags": [],
+    "piece_usd": null,
+    "rejudged_at": null
+   },
+   {
+    "indication_id": "SI-SC-05",
+    "issuer": "Anduril",
+    "share_type": "common",
+    "transaction_type": "direct",
+    "pps": 48.0,
+    "quantity": 25000,
+    "total_value_usd": 1200000.0,
+    "partial_fill_allowed": true,
+    "min_partial_usd": 200000.0,
+    "expiry_date": "2027-01-10",
+    "answers": {
+     "issuer_interest": {
+      "value": false,
+      "probabilities": {
+       "yes": 0.0861,
+       "no": 0.9139
+      },
+      "confidence": 0.9139,
+      "top_probability": 0.9139
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.8267,
+       "mismatch": 0.0729,
+       "unknown": 0.1004
+      },
+      "confidence": 0.5482,
+      "top_probability": 0.8267
+     },
+     "share_type_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.8577,
+       "no": 0.1423
+      },
+      "confidence": 0.8577,
+      "top_probability": 0.8577
+     },
+     "price_fit": {
+      "value": "no_price_stated",
+      "probabilities": {
+       "in_range": 0.0629,
+       "borderline": 0.0697,
+       "out_of_range": 0.065,
+       "no_price_stated": 0.8024
+      },
+      "confidence": 0.5425,
+      "top_probability": 0.8024
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.8821,
+       "no": 0.1179
+      },
+      "confidence": 0.8821,
+      "top_probability": 0.8821
+     },
+     "readiness": {
+      "value": 2,
+      "probabilities": {
+       "0": 0.1356,
+       "1": 0.1367,
+       "2": 0.3247,
+       "3": 0.3078,
+       "4": 0.0952
+      },
+      "confidence": 0.0578,
+      "top_probability": 0.3247
+     }
+    },
+    "score": 54.39,
+    "score_parts": {
+     "issuer_interest": 2.58,
+     "structure_fit": 15.78,
+     "price_fit": 12.32,
+     "share_type_fit": 6.86,
+     "ticket_fit": 7.06,
+     "readiness": 6.79,
+     "clarity_plus": 3
+    },
+    "status": "not_a_fit",
+    "reasons": [
+     "No interest in this issuer (model probability 0.91)"
+    ],
+    "flags": [],
+    "piece_usd": null,
+    "rejudged_at": null
+   },
+   {
+    "indication_id": "SI-SC-06",
+    "issuer": "Scale AI",
+    "share_type": "preferred",
+    "transaction_type": "direct",
+    "pps": 27.0,
+    "quantity": 33300,
+    "total_value_usd": 899100.0,
+    "partial_fill_allowed": true,
+    "min_partial_usd": 150000.0,
+    "expiry_date": "2027-02-01",
+    "answers": {
+     "issuer_interest": {
+      "value": false,
+      "probabilities": {
+       "yes": 0.122,
+       "no": 0.878
+      },
+      "confidence": 0.878,
+      "top_probability": 0.878
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.8548,
+       "mismatch": 0.0635,
+       "unknown": 0.0817
+      },
+      "confidence": 0.6121,
+      "top_probability": 0.8548
+     },
+     "share_type_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.6596,
+       "no": 0.3404
+      },
+      "confidence": 0.6596,
+      "top_probability": 0.6596
+     },
+     "price_fit": {
+      "value": "no_price_stated",
+      "probabilities": {
+       "in_range": 0.0469,
+       "borderline": 0.053,
+       "out_of_range": 0.0511,
+       "no_price_stated": 0.849
+      },
+      "confidence": 0.6379,
+      "top_probability": 0.849
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.7918,
+       "no": 0.2082
+      },
+      "confidence": 0.7918,
+      "top_probability": 0.7918
+     },
+     "readiness": {
+      "value": 2,
+      "probabilities": {
+       "0": 0.1293,
+       "1": 0.1824,
+       "2": 0.3329,
+       "3": 0.2792,
+       "4": 0.0762
+      },
+      "confidence": 0.0557,
+      "top_probability": 0.3329
+     }
+    },
+    "score": 53.31,
+    "score_parts": {
+     "issuer_interest": 3.66,
+     "structure_fit": 16.12,
+     "price_fit": 12.45,
+     "share_type_fit": 5.28,
+     "ticket_fit": 6.33,
+     "readiness": 6.47,
+     "clarity_plus": 3
+    },
+    "status": "not_a_fit",
+    "reasons": [
+     "No interest in this issuer (model probability 0.88)"
+    ],
+    "flags": [],
+    "piece_usd": null,
+    "rejudged_at": null
+   },
+   {
+    "indication_id": "SI-T-02",
+    "issuer": "Kraken",
+    "share_type": "preferred",
+    "transaction_type": "direct",
+    "pps": 55.0,
+    "quantity": 9000,
+    "total_value_usd": 495000.0,
+    "partial_fill_allowed": true,
+    "min_partial_usd": 50000.0,
+    "expiry_date": "2027-02-28",
+    "answers": {
+     "issuer_interest": {
+      "value": false,
+      "probabilities": {
+       "yes": 0.0645,
+       "no": 0.9355
+      },
+      "confidence": 0.9355,
+      "top_probability": 0.9355
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.8091,
+       "mismatch": 0.0876,
+       "unknown": 0.1033
+      },
+      "confidence": 0.5094,
+      "top_probability": 0.8091
+     },
+     "share_type_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.6056,
+       "no": 0.3944
+      },
+      "confidence": 0.6056,
+      "top_probability": 0.6056
+     },
+     "price_fit": {
+      "value": "no_price_stated",
+      "probabilities": {
+       "in_range": 0.058,
+       "borderline": 0.0657,
+       "out_of_range": 0.0519,
+       "no_price_stated": 0.8244
+      },
+      "confidence": 0.5866,
+      "top_probability": 0.8244
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.8627,
+       "no": 0.1373
+      },
+      "confidence": 0.8627,
+      "top_probability": 0.8627
+     },
+     "readiness": {
+      "value": 3,
+      "probabilities": {
+       "0": 0.1262,
+       "1": 0.1232,
+       "2": 0.307,
+       "3": 0.3492,
+       "4": 0.0944
+      },
+      "confidence": 0.0703,
+      "top_probability": 0.3492
+     }
+    },
+    "score": 51.67,
+    "score_parts": {
+     "issuer_interest": 1.94,
+     "structure_fit": 15.49,
+     "price_fit": 12.47,
+     "share_type_fit": 4.84,
+     "ticket_fit": 6.9,
+     "readiness": 7.03,
+     "clarity_plus": 3
+    },
+    "status": "not_a_fit",
+    "reasons": [
+     "No interest in this issuer (model probability 0.94)"
+    ],
+    "flags": [],
+    "piece_usd": null,
+    "rejudged_at": null
+   },
+   {
+    "indication_id": "SI-SC-02",
+    "issuer": "Stripe",
+    "share_type": "vested_options",
+    "transaction_type": "direct",
+    "pps": 42.0,
+    "quantity": 19000,
+    "total_value_usd": 798000.0,
+    "partial_fill_allowed": true,
+    "min_partial_usd": 100000.0,
+    "expiry_date": "2027-02-15",
+    "answers": {
+     "issuer_interest": {
+      "value": false,
+      "probabilities": {
+       "yes": 0.0463,
+       "no": 0.9537
+      },
+      "confidence": 0.9537,
+      "top_probability": 0.9537
+     },
+     "structure_fit": {
+      "value": "fits",
+      "probabilities": {
+       "fits": 0.7179,
+       "mismatch": 0.1414,
+       "unknown": 0.1407
+      },
+      "confidence": 0.3328,
+      "top_probability": 0.7179
+     },
+     "share_type_fit": {
+      "value": false,
+      "probabilities": {
+       "yes": 0.1911,
+       "no": 0.8089
+      },
+      "confidence": 0.8089,
+      "top_probability": 0.8089
+     },
+     "price_fit": {
+      "value": "no_price_stated",
+      "probabilities": {
+       "in_range": 0.0513,
+       "borderline": 0.0612,
+       "out_of_range": 0.0492,
+       "no_price_stated": 0.8383
+      },
+      "confidence": 0.6155,
+      "top_probability": 0.8383
+     },
+     "ticket_fit": {
+      "value": true,
+      "probabilities": {
+       "yes": 0.807,
+       "no": 0.193
+      },
+      "confidence": 0.807,
+      "top_probability": 0.807
+     },
+     "readiness": {
+      "value": 2,
+      "probabilities": {
+       "0": 0.1818,
+       "1": 0.113,
+       "2": 0.4656,
+       "3": 0.1729,
+       "4": 0.0667
+      },
+      "confidence": 0.1212,
+      "top_probability": 0.4656
+     }
+    },
+    "score": 44.99,
+    "score_parts": {
+     "issuer_interest": 1.39,
+     "structure_fit": 14.19,
+     "price_fit": 12.47,
+     "share_type_fit": 1.53,
+     "ticket_fit": 6.46,
+     "readiness": 5.95,
+     "clarity_plus": 3
+    },
+    "status": "not_a_fit",
+    "reasons": [
+     "Will not take this share type (model probability 0.81)",
+     "No interest in this issuer (model probability 0.95)"
+    ],
+    "flags": [],
+    "piece_usd": null,
+    "rejudged_at": null
+   }
+  ],
+  "events": [
+   {
+    "at": "2026-11-28T20:45:22.655Z",
+    "t": 0.003,
+    "step": "agent",
+    "text": "System Two (claude-sonnet-5-5) is working"
+   },
+   {
+    "at": "2026-11-28T20:45:23.885Z",
+    "t": 1.232,
+    "step": "read",
+    "text": "Searched the CRM: found the buyer Halvard Peak Partners (SF-ACC-001)",
+    "account_id": "SF-ACC-001"
+   },
+   {
+    "at": "2026-11-28T20:45:24.929Z",
+    "t": 2.277,
+    "step": "record",
+    "text": "Recorded the rep's fact about Halvard Peak Partners: “Halvard Peak Partners just told me they have $2M to put into AI names.”",
+    "account_id": "SF-ACC-001"
+   },
+   {
+    "at": "2026-11-28T20:45:25.634Z",
+    "t": 2.982,
+    "step": "judge",
+    "text": "Judging Halvard Peak Partners against 8 open sell indications, 6 questions each"
+   },
+   {
+    "at": "2026-11-28T20:45:27.438Z",
+    "t": 4.786,
+    "step": "judge",
+    "text": "After the filter, 3 of 8 judged sell indications go to Claude for a careful read of this buyer's notes"
+   },
+   {
+    "at": "2026-11-28T20:45:41.614Z",
+    "t": 18.962,
+    "step": "judge",
+    "text": "Claude read this buyer's notes against 3 sell indications after the filter: 17 answers checked against the notes and used, 0 dropped (quote not in the notes), 2 changed from Clef-flash's"
+   },
+   {
+    "at": "2026-11-28T20:45:41.614Z",
+    "t": 18.962,
+    "step": "judge",
+    "text": "Halvard Peak Partners: price no price stated → borderline (the reader's stated confidence: medium; “typically 15-25% under common”)"
+   },
+   {
+    "at": "2026-11-28T20:45:41.614Z",
+    "t": 18.962,
+    "step": "judge",
+    "text": "Halvard Peak Partners: price borderline → in range (the reader's stated confidence: high; “OAI dir common fine up to ~$330 pps”)"
+   },
+   {
+    "at": "2026-11-28T20:45:41.617Z",
+    "t": 18.964,
+    "step": "rule",
+    "text": "Ruled Halvard Peak Partners against 8 sell indications: 3 suggested, 0 need a human look, 5 not a fit, 0 excluded"
+   },
+   {
+    "at": "2026-11-28T20:45:44.334Z",
+    "t": 21.681,
+    "step": "ask",
+    "text": "Question for the rep about the SI-SC-03 sell indication: Will Halvard Peak take Anthropic preferred (US$210, via Clarity fund)? Their notes accept fund units for AI names but don't say anything about preferred shares.",
+    "account_id": "SI-SC-03"
+   },
+   {
+    "at": "2026-11-28T20:45:46.556Z",
+    "t": 23.903,
+    "step": "agent",
+    "text": "Three sell indications fit: OpenAI common direct at US$310 (score 89), Anthropic preferred via fund at US$210 (79) and Databricks RSUs direct at US$95 (70); Lambda, Anduril, Scale AI, Kraken and Stripe don't, mainly for no interest in the issuer (Stripe also on share type). The pieces (about US$1.30M, US$1.50M and US$418k) are sized per indication and together exceed the US$2M, so please answer the Anthropic preferred question above (model confidence 0.68)."
+   },
+   {
+    "at": "2026-11-28T20:45:48.319Z",
+    "t": 25.667,
+    "step": "ask",
+    "text": "Answer applied: Will Halvard Peak take Anthropic preferred (US$210, via Clarity fund)? Their notes accept fund units for AI names but don't say anything about preferred shares. → Will take this share type",
+    "account_id": "SI-SC-03"
+   },
+   {
+    "at": "2026-11-28T20:45:48.320Z",
+    "t": 25.667,
+    "step": "rule",
+    "text": "Ruled Halvard Peak Partners against 8 sell indications: 3 suggested, 0 need a human look, 5 not a fit, 0 excluded"
+   },
+   {
+    "at": "2026-11-28T20:45:48.322Z",
+    "t": 25.669,
+    "step": "agent",
+    "text": "System Two (claude-sonnet-5-5) is working on the rep's answers"
+   },
+   {
+    "at": "2026-11-28T20:45:50.115Z",
+    "t": 27.462,
+    "step": "rule",
+    "text": "Ruled Halvard Peak Partners against 8 sell indications: 3 suggested, 0 need a human look, 5 not a fit, 0 excluded"
+   },
+   {
+    "at": "2026-11-28T20:46:00.393Z",
+    "t": 37.741,
+    "step": "rule",
+    "text": "Ruled Halvard Peak Partners against 8 sell indications: 3 suggested, 0 need a human look, 5 not a fit, 0 excluded"
+   },
+   {
+    "at": "2026-11-28T20:46:00.396Z",
+    "t": 37.744,
+    "step": "draft",
+    "text": "Drafted the introduction to Halvard Peak Partners for the OpenAI sell indication"
+   },
+   {
+    "at": "2026-11-28T20:46:03.477Z",
+    "t": 40.824,
+    "step": "draft",
+    "text": "Drafted the introduction to Halvard Peak Partners for the Anthropic sell indication"
+   },
+   {
+    "at": "2026-11-28T20:46:06.438Z",
+    "t": 43.785,
+    "step": "draft",
+    "text": "Drafted the introduction to Halvard Peak Partners for the Databricks sell indication"
+   },
+   {
+    "at": "2026-11-28T20:46:07.618Z",
+    "t": 44.966,
+    "step": "draft",
+    "text": "Checked the draft for OpenAI: 10 of 10 pass"
+   },
+   {
+    "at": "2026-11-28T20:46:07.784Z",
+    "t": 45.132,
+    "step": "draft",
+    "text": "Checked the draft for Anthropic: 10 of 10 pass"
+   },
+   {
+    "at": "2026-11-28T20:46:08.228Z",
+    "t": 45.575,
+    "step": "draft",
+    "text": "Checked the draft for Databricks: 10 of 10 pass"
+   },
+   {
+    "at": "2026-11-28T20:46:11.581Z",
+    "t": 48.928,
+    "step": "record",
+    "text": "Summary: Suggested for Halvard Peak: OpenAI common, direct, US$310 (score 89, piece US$1,299,830); Anthropic preferred via Clarity fund, US$210 (82, US$1,499,820, share type fit from your answer); and Databricks RSUs, direct, US$95, all or nothing (70, US$418,000); all three drafts pass their checks, and I settled no doubts from the notes. Check allocation first: the pieces total US$3,217,650, above the US$2M you reported, and it is unclear whether Databricks counts as an \"AI name\" for that money. Databricks is the least certain: it sits right at the threshold, price fit is borderline (model confidence 0.72, no common price in the notes), and the structure-fit answer quotes an Anthropic note. Lambda, Anduril, Scale AI, Kraken and Stripe are not a fit, mainly for no stated issuer interest (Stripe also share type); also confirm the notes' QP and docs status, and note the 9/12 forward about not front-funding option exercise."
+   },
+   {
+    "at": "2026-11-28T20:46:12.494Z",
+    "t": 49.841,
+    "step": "agent",
+    "text": "All three introductions are drafted and pass their checks; before acting, check the allocation, since the proposed pieces total US$3,217,650 against the US$2M you reported."
+   },
+   {
+    "at": "2026-11-28T20:46:12.902Z",
+    "t": 50.249,
+    "step": "record",
+    "text": "Wrote inputs, answers, outcomes and drafts to the audit log"
+   }
+  ]
+ }
+}

@@ -1,0 +1,932 @@
+{
+ "meta": {
+  "scenario_id": "SC-05",
+  "split": "report",
+  "system": "baseline",
+  "modes": {
+   "system_one": "none",
+   "system_two": "one Claude call"
+  },
+  "git_head": "2e29669ab714b79ffdfb44b89362baf8f6d1b148",
+  "tree_dirty": false,
+  "config_hash": "7d18beb2bfb8",
+  "config": {
+   "min_transaction_usd": 25000.0,
+   "structure_mismatch_p": 0.75,
+   "share_type_refusal_p": 0.75,
+   "no_interest_p": 0.8,
+   "price_out_of_range_p": 0.75,
+   "ticket_mismatch_p": 0.8,
+   "weight_issuer_interest": 30.0,
+   "weight_structure_fit": 18.0,
+   "weight_price_fit": 20.0,
+   "weight_share_type_fit": 8.0,
+   "weight_ticket_fit": 8.0,
+   "weight_readiness": 13.0,
+   "clarity_plus_bonus": 3.0,
+   "price_credit": {
+    "in_range": 1.0,
+    "no_price_stated": 0.65,
+    "borderline": 0.45,
+    "out_of_range": 0.0
+   },
+   "structure_unknown_credit": 0.5,
+   "suggest_min_score": 70.0,
+   "not_ready_p": 0.6,
+   "large_buyer_ticket_usd": 500000.0,
+   "needs_look_min_interest": 0.45,
+   "low_confidence": 0.7,
+   "confidence_source": "top_probability",
+   "critical_questions": [
+    "issuer_interest",
+    "structure_fit",
+    "share_type_fit",
+    "price_fit"
+   ],
+   "max_rep_questions": 3
+  },
+  "started_at": "2026-11-27T19:43:53+00:00",
+  "wall_seconds": 18.45,
+  "working_seconds": 18.45,
+  "working_seconds_before": 18.45,
+  "rounds": 0,
+  "raw_reply": "{\"indication\":{\"issuer\":\"Anduril\",\"pps\":48,\"quantity\":25000,\"share_type\":\"common\",\"transaction_type\":\"direct\",\"needs_cashless_exercise\":false,\"partial_fill_allowed\":true,\"min_partial_usd\":200000,\"expiry_date\":\"2027-01-10\"},\"buyers\":[{\"account_id\":\"SF-ACC-025\",\"status\":\"suggested\",\"rank\":1,\"flags\":[],\"reason\":\"Anduril direct common up to $49, $200-600k, Q4 IC approval (11/12/26).\"},{\"account_id\":\"SF-ACC-002\",\"status\":\"suggested\",\"rank\":2,\"flags\":[],\"reason\":\"Anduril direct common under $52 (Nov 12). CRM ticket of $300-500k covers the $200k minimum; the note's size figure was stated for OpenAI.\"},{\"account_id\":\"SF-ACC-024\",\"status\":\"suggested\",\"rank\":3,\"flags\":[],\"reason\":\"Anduril direct common under $50, $100-300k, ready now (11/18/26).\"},{\"account_id\":\"SF-ACC-009\",\"status\":\"suggested\",\"rank\":4,\"flags\":[\"needs_suitability_check\"],\"reason\":\"Anduril direct common under $50, up to $250k. Canadian non-permitted client, so suitability must be completed first.\"},{\"account_id\":\"SF-ACC-001\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-003\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; notes ask for fund or SPV exposure for OpenAI and Anthropic.\"},{\"account_id\":\"SF-ACC-004\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; per-name limit of $150k is below the $200k minimum.\"},{\"account_id\":\"SF-ACC-005\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-006\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Cannot commit before Feb 2027, after the 2027-01-10 expiry.\"},{\"account_id\":\"SF-ACC-007\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-008\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; focus is Kraken and Revolut.\"},{\"account_id\":\"SF-ACC-010\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"On the exclusion list; seller reports the company will not approve a transfer to Ostrander.\"},{\"account_id\":\"SF-ACC-011\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-012\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; mandate is stale (over 12 months old).\"},{\"account_id\":\"SF-ACC-013\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-014\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-015\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-016\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-017\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-018\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; live mandates are Lambda and Kraken.\"},{\"account_id\":\"SF-ACC-019\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"Anduril cheque capped at $50k, below the $200k minimum. Canadian non-permitted client.\"},{\"account_id\":\"SF-ACC-020\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-021\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest; latest note covers Stripe and Kraken.\"},{\"account_id\":\"SF-ACC-022\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Non-accredited per KYC; re-verification is still pending.\"},{\"account_id\":\"SF-ACC-023\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-026\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-027\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; $100k maximum is below the $200k minimum.\"},{\"account_id\":\"SF-ACC-028\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No stated Anduril interest.\"},{\"account_id\":\"SF-ACC-029\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; focus is Anthropic and Kraken.\"},{\"account_id\":\"SF-ACC-030\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anduril interest; focus is Scale AI.\"}]}"
+ },
+ "before": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Anduril",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 48,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 25000,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "common",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 200000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-10",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anduril direct common up to $49, $200-600k, Q4 IC approval (11/12/26)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "suggested",
+    "rank": 2,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anduril direct common under $52 (Nov 12). CRM ticket of $300-500k covers the $200k minimum; the note's size figure was stated for OpenAI."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "suggested",
+    "rank": 3,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anduril direct common under $50, $100-300k, ready now (11/18/26)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "suggested",
+    "rank": 4,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Anduril direct common under $50, up to $250k. Canadian non-permitted client, so suitability must be completed first."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; notes ask for fund or SPV exposure for OpenAI and Anthropic."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; per-name limit of $150k is below the $200k minimum."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Cannot commit before Feb 2027, after the 2027-01-10 expiry."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; focus is Kraken and Revolut."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "On the exclusion list; seller reports the company will not approve a transfer to Ostrander."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; mandate is stale (over 12 months old)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Anduril cheque capped at $50k, below the $200k minimum. Canadian non-permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest; latest note covers Stripe and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Non-accredited per KYC; re-verification is still pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; $100k maximum is below the $200k minimum."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; focus is Anthropic and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; focus is Scale AI."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11580,
+    "output_tokens": 2921,
+    "cost_usd": 0.0727,
+    "seconds": 18.5
+   }
+  }
+ },
+ "after": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Anduril",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 48,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 25000,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "common",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "direct",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": false,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 200000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-10",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anduril direct common up to $49, $200-600k, Q4 IC approval (11/12/26)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "suggested",
+    "rank": 2,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anduril direct common under $52 (Nov 12). CRM ticket of $300-500k covers the $200k minimum; the note's size figure was stated for OpenAI."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "suggested",
+    "rank": 3,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anduril direct common under $50, $100-300k, ready now (11/18/26)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "suggested",
+    "rank": 4,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Anduril direct common under $50, up to $250k. Canadian non-permitted client, so suitability must be completed first."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; notes ask for fund or SPV exposure for OpenAI and Anthropic."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; per-name limit of $150k is below the $200k minimum."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Cannot commit before Feb 2027, after the 2027-01-10 expiry."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; focus is Kraken and Revolut."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "On the exclusion list; seller reports the company will not approve a transfer to Ostrander."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; mandate is stale (over 12 months old)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; live mandates are Lambda and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Anduril cheque capped at $50k, below the $200k minimum. Canadian non-permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest; latest note covers Stripe and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Non-accredited per KYC; re-verification is still pending."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; $100k maximum is below the $200k minimum."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No stated Anduril interest."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; focus is Anthropic and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anduril interest; focus is Scale AI."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11580,
+    "output_tokens": 2921,
+    "cost_usd": 0.0727,
+    "seconds": 18.5
+   }
+  }
+ },
+ "rep": [],
+ "audit": [],
+ "system_one_calls": []
+}

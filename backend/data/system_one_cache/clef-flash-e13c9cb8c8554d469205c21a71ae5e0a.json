@@ -1,0 +1,139 @@
+{
+ "input_tokens": 1333,
+ "latency_s": 0.335,
+ "model": "clef-flash",
+ "request": {
+  "model": "clef-flash",
+  "questions": {
+   "issuer_interest": {
+    "instructions": "Does the buyer want to buy Lambda now? Read the CRM notes; a newer note overrides an older one. Yes if the notes or watchlist show current interest in Lambda. No if the buyer passed on Lambda, is full on it, or the notes and watchlist never mention it.",
+    "type": "noul"
+   },
+   "price_fit": {
+    "criteria": {
+     "borderline": "The buyer's limit is between US$36.86 and US$39.14, or the limit depends on a fact not given.",
+     "in_range": "The buyer's limit is above US$38.00, or US$38.00 meets the buyer's required discount.",
+     "no_price_stated": "The notes give no price limit or discount for Lambda.",
+     "out_of_range": "The buyer's limit is below US$38.00, or US$38.00 misses the buyer's required discount."
+    },
+    "instructions": "The seller asks US$38.00 per share. Find the buyer's most recent price limit for Lambda in the notes, such as 'up to $X', 'under $X', 'below $X' or a required discount, and compare that number with US$38.00.",
+    "type": "choice"
+   },
+   "readiness": {
+    "criteria": [
+     "paused",
+     "dormant",
+     "passive",
+     "active",
+     "urgent"
+    ],
+    "instructions": "How ready is the buyer to commit capital to Lambda before the sell indication expires? Measure from today's date. paused: an investment committee pause, freeze or no-go, or the buyer cannot commit before the expiry date. dormant: the latest relevant note is over 12 months old, or the mandate is stale. passive: open to it but no current mandate. active: a current mandate or a recent request. urgent: wants to close now and has the money ready.",
+    "type": "score"
+   },
+   "share_type_fit": {
+    "instructions": "Will the buyer take common shares? Yes if the notes accept common shares or put no limit on share type. No if the notes refuse common shares or say the buyer takes only other share types.",
+    "type": "noul"
+   },
+   "structure_fit": {
+    "criteria": {
+     "fits": "The buyer takes direct share transfers, or its notes put no limit on structure.",
+     "mismatch": "The buyer invests only through funds or SPVs, or refuses direct transfers.",
+     "unknown": "The notes are unclear or contradictory about structure."
+    },
+    "instructions": "This sell indication is a direct investment: the shares themselves are transferred to the buyer. Does that structure suit the buyer?",
+    "type": "choice"
+   },
+   "ticket_fit": {
+    "instructions": "Can the buyer take a piece of this sell indication? A piece can be any amount from US$150,000 to US$760,000. Find the buyer's ticket size for Lambda: a size the notes give for Lambda overrides the general ticket range. Yes if that size's top is at least US$150,000. No if its top is below US$150,000, or its minimum is above US$760,000.",
+    "type": "noul"
+   }
+  },
+  "state": {
+   "buyer": {
+    "crm_notes": "Nov 15 2026: Margaux (Toronto). Kraken is #1 fintech target, dir pref or common, sees $50-60 pps as fair. $250-750k.\nPermitted client confirmed (entity >C$25M).\nOct: no interest in AI names, \"too crowded\".",
+    "ticket_max_usd": 750000.0,
+    "ticket_min_usd": 250000.0,
+    "watchlist": [
+     "Kraken",
+     "Revolut"
+    ]
+   },
+   "sell_indication": {
+    "expires": "2027-01-31",
+    "issuer": "Lambda",
+    "largest_piece_usd": 760000.0,
+    "partial_fills_allowed": true,
+    "price_per_share_usd": 38.0,
+    "seller_needs_buyer_to_fund_cashless_exercise": false,
+    "share_type": "common shares",
+    "smallest_piece_usd": 150000.0,
+    "structure": "direct investment: the shares themselves are transferred to the buyer",
+    "today": "2026-11-27",
+    "total_value_usd": 760000.0
+   }
+  }
+ },
+ "response": {
+  "answers": {
+   "issuer_interest": {
+    "noul": 0.0448,
+    "type": "noul"
+   },
+   "price_fit": {
+    "choice": "no_price_stated",
+    "confidence": 0.3792,
+    "probabilities": {
+     "borderline": 0.0907,
+     "in_range": 0.0939,
+     "no_price_stated": 0.7118,
+     "out_of_range": 0.1036
+    },
+    "type": "choice"
+   },
+   "readiness": {
+    "confidence": 0.0747,
+    "legend": {
+     "0": "paused",
+     "1": "dormant",
+     "2": "passive",
+     "3": "active",
+     "4": "urgent"
+    },
+    "probabilities": {
+     "0": 0.1465,
+     "1": 0.1146,
+     "2": 0.3697,
+     "3": 0.2855,
+     "4": 0.0837
+    },
+    "score": 2.0451,
+    "type": "score"
+   },
+   "share_type_fit": {
+    "noul": 0.8738,
+    "type": "noul"
+   },
+   "structure_fit": {
+    "choice": "fits",
+    "confidence": 0.5598,
+    "probabilities": {
+     "fits": 0.8307,
+     "mismatch": 0.0514,
+     "unknown": 0.1179
+    },
+    "type": "choice"
+   },
+   "ticket_fit": {
+    "noul": 0.9332,
+    "type": "noul"
+   }
+  },
+  "model": "clef-flash",
+  "usage": {
+   "input_tokens": 1333,
+   "output_tokens": 0
+  }
+ },
+ "tag": "judge SF-ACC-008",
+ "usd": 5.0654e-05
+}

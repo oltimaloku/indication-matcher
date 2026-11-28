@@ -1,0 +1,932 @@
+{
+ "meta": {
+  "scenario_id": "SC-03",
+  "split": "report",
+  "system": "baseline",
+  "modes": {
+   "system_one": "none",
+   "system_two": "one Claude call"
+  },
+  "git_head": "2e29669ab714b79ffdfb44b89362baf8f6d1b148",
+  "tree_dirty": false,
+  "config_hash": "7d18beb2bfb8",
+  "config": {
+   "min_transaction_usd": 25000.0,
+   "structure_mismatch_p": 0.75,
+   "share_type_refusal_p": 0.75,
+   "no_interest_p": 0.8,
+   "price_out_of_range_p": 0.75,
+   "ticket_mismatch_p": 0.8,
+   "weight_issuer_interest": 30.0,
+   "weight_structure_fit": 18.0,
+   "weight_price_fit": 20.0,
+   "weight_share_type_fit": 8.0,
+   "weight_ticket_fit": 8.0,
+   "weight_readiness": 13.0,
+   "clarity_plus_bonus": 3.0,
+   "price_credit": {
+    "in_range": 1.0,
+    "no_price_stated": 0.65,
+    "borderline": 0.45,
+    "out_of_range": 0.0
+   },
+   "structure_unknown_credit": 0.5,
+   "suggest_min_score": 70.0,
+   "not_ready_p": 0.6,
+   "large_buyer_ticket_usd": 500000.0,
+   "needs_look_min_interest": 0.45,
+   "low_confidence": 0.7,
+   "confidence_source": "top_probability",
+   "critical_questions": [
+    "issuer_interest",
+    "structure_fit",
+    "share_type_fit",
+    "price_fit"
+   ],
+   "max_rep_questions": 3
+  },
+  "started_at": "2026-11-27T19:43:14+00:00",
+  "wall_seconds": 20.06,
+  "working_seconds": 20.06,
+  "working_seconds_before": 20.06,
+  "rounds": 0,
+  "raw_reply": "{\"indication\":{\"issuer\":\"Anthropic\",\"pps\":210,\"quantity\":10500,\"share_type\":\"common\",\"transaction_type\":\"fund\",\"needs_cashless_exercise\":null,\"partial_fill_allowed\":true,\"min_partial_usd\":250000,\"expiry_date\":\"2027-01-20\"},\"buyers\":[{\"account_id\":\"SF-ACC-001\",\"status\":\"suggested\",\"rank\":1,\"flags\":[],\"reason\":\"QP. On 11/18 said Clarity fund units are fine for AI names. $250k-1.5M ticket fits the $250k minimum, and Q4 capital is available. No Anthropic price limit is noted. Share type is not stated in the indication (common assumed).\"},{\"account_id\":\"SF-ACC-002\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted, and takes direct only with no funds.\"},{\"account_id\":\"SF-ACC-003\",\"status\":\"needs_look\",\"rank\":null,\"flags\":[],\"reason\":\"Large QP buyer that accepts fund units, $1-3M. Price must be at or under the last round, and the notes do not show whether $210 meets that.\"},{\"account_id\":\"SF-ACC-004\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser (accredited only).\"},{\"account_id\":\"SF-ACC-005\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-006\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-007\",\"status\":\"needs_look\",\"rank\":null,\"flags\":[],\"reason\":\"Large QP buyer, fund is fine, $1-5M. New AI exposure is paused unless priced at least 15% below the last round, and the notes do not show whether $210 meets that.\"},{\"account_id\":\"SF-ACC-008\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Stated no interest in AI names.\"},{\"account_id\":\"SF-ACC-009\",\"status\":\"excluded\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"Not a qualified purchaser. Also a Canadian non-permitted client.\"},{\"account_id\":\"SF-ACC-010\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-011\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-012\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-013\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-014\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-015\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-016\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser (confirmed).\"},{\"account_id\":\"SF-ACC-017\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-018\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-019\",\"status\":\"excluded\",\"rank\":null,\"flags\":[\"needs_suitability_check\"],\"reason\":\"Not a qualified purchaser. Also a Canadian non-permitted client.\"},{\"account_id\":\"SF-ACC-020\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"Anthropic direct only; will not do fund units or SPVs.\"},{\"account_id\":\"SF-ACC-021\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted; current notes concern Stripe and Kraken.\"},{\"account_id\":\"SF-ACC-022\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Flagged non-accredited pending re-verification, and not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-023\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-024\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-025\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-026\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-027\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"},{\"account_id\":\"SF-ACC-028\",\"status\":\"not_a_fit\",\"rank\":null,\"flags\":[],\"reason\":\"No Anthropic interest noted.\"},{\"account_id\":\"SF-ACC-029\",\"status\":\"needs_look\",\"rank\":null,\"flags\":[],\"reason\":\"Large QP and Canadian permitted client; Clarity fund units fine, $500k-2M. Price must be at or below the last round, and the notes do not show whether $210 meets that.\"},{\"account_id\":\"SF-ACC-030\",\"status\":\"excluded\",\"rank\":null,\"flags\":[],\"reason\":\"Not a qualified purchaser.\"}]}"
+ },
+ "before": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Anthropic",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 210,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 10500,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "common",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "fund",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": null,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 250000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-20",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "QP. On 11/18 said Clarity fund units are fine for AI names. $250k-1.5M ticket fits the $250k minimum, and Q4 capital is available. No Anthropic price limit is noted. Share type is not stated in the indication (common assumed)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted, and takes direct only with no funds."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Large QP buyer that accepts fund units, $1-3M. Price must be at or under the last round, and the notes do not show whether $210 meets that."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser (accredited only)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Large QP buyer, fund is fine, $1-5M. New AI exposure is paused unless priced at least 15% below the last round, and the notes do not show whether $210 meets that."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Stated no interest in AI names."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Not a qualified purchaser. Also a Canadian non-permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser (confirmed)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Not a qualified purchaser. Also a Canadian non-permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anthropic direct only; will not do fund units or SPVs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted; current notes concern Stripe and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Flagged non-accredited pending re-verification, and not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Large QP and Canadian permitted client; Clarity fund units fine, $500k-2M. Price must be at or below the last round, and the notes do not show whether $210 meets that."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11571,
+    "output_tokens": 3143,
+    "cost_usd": 0.0749,
+    "seconds": 20.1
+   }
+  }
+ },
+ "after": {
+  "status": "done",
+  "error": null,
+  "indication": {
+   "issuer": {
+    "value": "Anthropic",
+    "confidence": null,
+    "span": null
+   },
+   "pps": {
+    "value": 210,
+    "confidence": null,
+    "span": null
+   },
+   "quantity": {
+    "value": 10500,
+    "confidence": null,
+    "span": null
+   },
+   "share_type": {
+    "value": "common",
+    "confidence": null,
+    "span": null
+   },
+   "transaction_type": {
+    "value": "fund",
+    "confidence": null,
+    "span": null
+   },
+   "needs_cashless_exercise": {
+    "value": null,
+    "confidence": null,
+    "span": null
+   },
+   "partial_fill_allowed": {
+    "value": true,
+    "confidence": null,
+    "span": null
+   },
+   "min_partial_usd": {
+    "value": 250000,
+    "confidence": null,
+    "span": null
+   },
+   "expiry_date": {
+    "value": "2027-01-20",
+    "confidence": null,
+    "span": null
+   }
+  },
+  "buyers": [
+   {
+    "account_id": "SF-ACC-001",
+    "account_name": "Halvard Peak Partners",
+    "status": "suggested",
+    "rank": 1,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "QP. On 11/18 said Clarity fund units are fine for AI names. $250k-1.5M ticket fits the $250k minimum, and Q4 capital is available. No Anthropic price limit is noted. Share type is not stated in the indication (common assumed)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-002",
+    "account_name": "Northlake Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted, and takes direct only with no funds."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-003",
+    "account_name": "Cobalt Ridge Capital",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Large QP buyer that accepts fund units, $1-3M. Price must be at or under the last round, and the notes do not show whether $210 meets that."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-004",
+    "account_name": "Tamsin Ord",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser (accredited only)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-005",
+    "account_name": "Brightwater Secondaries LP",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-006",
+    "account_name": "Kestrel Lane Ventures",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-007",
+    "account_name": "Aldermoor Capital Partners",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Large QP buyer, fund is fine, $1-5M. New AI exposure is paused unless priced at least 15% below the last round, and the notes do not show whether $210 meets that."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-008",
+    "account_name": "Pinecrest Hollow Family Office",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Stated no interest in AI names."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-009",
+    "account_name": "Mireille Beaulac",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Not a qualified purchaser. Also a Canadian non-permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-010",
+    "account_name": "Ostrander Growth Equity",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-011",
+    "account_name": "Vantage Row Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-012",
+    "account_name": "Larkspur Ventures",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-013",
+    "account_name": "Greywater Opportunities Fund",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-014",
+    "account_name": "Sorrel Bay Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-015",
+    "account_name": "Juniper Arc Partners",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-016",
+    "account_name": "Whitcombe Family Trust",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser (confirmed)."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-017",
+    "account_name": "Corvid Hill Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-018",
+    "account_name": "Elm & Ostrow Holdings",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-019",
+    "account_name": "Rowan Tessier",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [
+     "needs_suitability_check"
+    ],
+    "reasons": [
+     "Not a qualified purchaser. Also a Canadian non-permitted client."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-020",
+    "account_name": "Quillfeather Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Anthropic direct only; will not do fund units or SPVs."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-021",
+    "account_name": "Ashgrove Endowment Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted; current notes concern Stripe and Kraken."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-022",
+    "account_name": "Dex Halloran",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Flagged non-accredited pending re-verification, and not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-023",
+    "account_name": "Tidewell Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-024",
+    "account_name": "Bramblecote Partners",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-025",
+    "account_name": "Saltmarsh Ventures",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-026",
+    "account_name": "Harrow Point Capital",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-027",
+    "account_name": "Fenwick Lowe",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-028",
+    "account_name": "Ironbark Secondary Partners",
+    "status": "not_a_fit",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "No Anthropic interest noted."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-029",
+    "account_name": "Calloway Crest Fund",
+    "status": "needs_look",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Large QP and Canadian permitted client; Clarity fund units fine, $500k-2M. Price must be at or below the last round, and the notes do not show whether $210 meets that."
+    ],
+    "answers": {}
+   },
+   {
+    "account_id": "SF-ACC-030",
+    "account_name": "Duskfield Capital",
+    "status": "excluded",
+    "rank": null,
+    "score": null,
+    "flags": [],
+    "reasons": [
+     "Not a qualified purchaser."
+    ],
+    "answers": {}
+   }
+  ],
+  "questions": [],
+  "drafts": {},
+  "usage": {
+   "system_one": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "turns": 0
+   },
+   "system_two": {
+    "calls": 1,
+    "turns": 1,
+    "input_tokens": 11571,
+    "output_tokens": 3143,
+    "cost_usd": 0.0749,
+    "seconds": 20.1
+   }
+  }
+ },
+ "rep": [],
+ "audit": [],
+ "system_one_calls": []
+}

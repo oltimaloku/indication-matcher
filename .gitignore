@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+
+# Backend runtime files: runs store, CRM overlay (git-ignored)
+backend/data/runtime/

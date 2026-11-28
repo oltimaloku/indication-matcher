@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sell-indication-matcher": {
+      "command": "uv",
+      "args": ["run", "--directory", "backend", "python", "-m", "app.mcp_server"],
+      "env": { "MATCHER_API_URL": "http://localhost:8107" }
+    }
+  }
+}
