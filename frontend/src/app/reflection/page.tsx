@@ -3,7 +3,8 @@ import { readCopy } from "@/content/load";
 import { Markdown } from "@/components/presentation/Markdown";
 import { ArticleBody, PresentationFrame } from "@/components/presentation/PresentationFrame";
 import { StepNav } from "@/components/presentation/StepNav";
-import { pageTitle } from "@/lib/product";
+import { GitHubButton } from "@/components/presentation/GitHubButton";
+import { pageTitle, REPO_NAME, REPO_URL } from "@/lib/product";
 
 export const metadata: Metadata = {
   title: pageTitle("Write-up"),
@@ -21,6 +22,9 @@ export default function ReflectionPage() {
         <Markdown source={writeup} size="article" />
         <section className="mt-16">
           <Markdown source={"## Reflection\n\n" + (parts[0] ?? "")} size="article" />
+        </section>
+        <section aria-label="The code" className="mt-12 border-t border-zinc pt-8">
+          <GitHubButton href={REPO_URL} repo={REPO_NAME} />
         </section>
       </ArticleBody>
     </PresentationFrame>

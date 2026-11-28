@@ -8,3 +8,7 @@ export const PRODUCT_LINE = "Matches sell indications to buyers, and buyers to o
 
 /** A page title: "The desk · Indication Matcher (prototype)". */
 export const pageTitle = (page?: string) => `${page ? `${page} · ` : ""}${PRODUCT_NAME} (prototype)`;
+
+/** The public code. The last page links to it. */
+export const REPO_URL = "https://github.com/oltimaloku/indication-matcher";
+export const REPO_NAME = "oltimaloku/indication-matcher";
